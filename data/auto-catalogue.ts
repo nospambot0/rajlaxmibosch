@@ -417,5 +417,437 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "wga2740sin",
+    "name": "Series 6 washing machine, front loader 12 kg 1400 rpmWGA2740SIN2.5 (2)",
+    "model": "WGA2740SIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA2740SIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28622194_WGA2740SIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpmWGA2740SIN2.5 (2)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 66 l",
+      "Net weight: 73.6 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "66 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.6 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 89190,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga254irin",
+    "name": "Series 6 washing machine, front loader 10 kg , Cast iron greyWGA254IRIN0.0 (0)",
+    "model": "WGA254IRIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA254IRIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/27234481_WGA254IRIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg , Cast iron greyWGA254IRIN0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Main colour of product: Cast iron grey",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Cast iron grey"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 75790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga254isin",
+    "name": "Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ISIN5.0 (1)",
+    "model": "WGA254ISIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA254ISIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/26943401_WGA254ISIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ISIN5.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 74790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga254zpin",
+    "name": "Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ZPIN3.4 (12)",
+    "model": "WGA254ZPIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA254ZPIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25796552_WGA254ZPIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ZPIN3.4 (12)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 79890,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga254zsin",
+    "name": "Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ZSIN4.0 (1)",
+    "model": "WGA254ZSIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA254ZSIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25838191_WGA254ZSIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpmWGA254ZSIN4.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 69690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga244zpin",
+    "name": "Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZPIN4.0 (10)",
+    "model": "WGA244ZPIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA244ZPIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/24491170_WGA244ZPIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZPIN4.0 (10)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 75790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga244ztin",
+    "name": "Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZTIN3.8 (17)",
+    "model": "WGA244ZTIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA244ZTIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/24511598_WGA244ZTIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZTIN3.8 (17)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 67590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga244zsin",
+    "name": "Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZSIN3.0 (6)",
+    "model": "WGA244ZSIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA244ZSIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/24491172_WGA244ZSIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpmWGA244ZSIN3.0 (6)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 67590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
+    "manufacturerMrpCheckedAt": "2026-12-02",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
