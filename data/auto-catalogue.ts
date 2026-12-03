@@ -849,5 +849,489 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "hjg852yg0i",
+    "name": "Series 6 Bosch Built-in Oven 60 x 60 cm Dark grey metallicHJG852YG0I0.0 (0)",
+    "model": "HJG852YG0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH HJG852YG0I Series 6 Bosch Built-in Oven | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25868807_HJG852YG0I_PGA3_def.webp",
+    "imageAlt": "Bosch HJG852YG0I Series 6 Bosch Built-in Oven 60 x 60 cm Dark grey metallicHJG852YG0I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Number of automatic programmes: 30",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "30"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "35.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3600 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 148990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "hjg852yb0i",
+    "name": "Series 6 Bosch Built-in Oven 60 x 60 cm BlackHJG852YB0I0.0 (0)",
+    "model": "HJG852YB0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH HJG852YB0I Series 6 Bosch Built-in Oven | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25861894_HJG852YB0I_PGA_1_def.webp",
+    "imageAlt": "Bosch HJG852YB0I Series 6 Bosch Built-in Oven 60 x 60 cm BlackHJG852YB0I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Number of automatic programmes: 30",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "30"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "35.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3600 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 145990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "hua716eg0i",
+    "name": "Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallicHUA716EG0I0.0 (0)",
+    "model": "HUA716EG0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "BOSCH HUA716EG0I Series 4 Built-in oven with added steam function | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25862471_HUA716EG0I_PGA_1_def.webp",
+    "imageAlt": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallicHUA716EG0I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Number of automatic programmes: 10",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "10"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "32.9 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3400 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 132990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "hbf532ba0i",
+    "name": "Series 2 Bosch Built-in Oven 60 x 60 cm BlackHBF532BA0I0.0 (0)",
+    "model": "HBF532BA0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 2",
+    "summary": "BOSCH HBF532BA0I Series 2 Bosch Built-in Oven | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/16134473_HBF512BA0R_PGA1_def.webp",
+    "imageAlt": "Bosch HBF532BA0I Series 2 Bosch Built-in Oven 60 x 60 cm BlackHBF532BA0I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Cooking method: Hotair gentle, Hot Air, Conventional heat, Hot air grilling, Full width variable grill",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 66 l",
+      "Dimensions: 595x594x548 mm",
+      "Net weight: 31.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Hotair gentle, Hot Air, Conventional heat, Hot air grilling, Full width variable grill"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "66 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "31.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3300 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 98490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dib128g50i",
+    "name": "Series 4 island cooker hood 120 cm Stainless SteelDIB128G50I0.0 (0)",
+    "model": "DIB128G50I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "BOSCH DIB128G50I Series 4 island cooker hood | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA01858395_DIB098G50I_ChimneyHood_Bosch_PGA1_def.webp",
+    "imageAlt": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless SteelDIB128G50I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
+    "highlights": [
+      "Colour: Stainless Steel",
+      "Width: 120 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 29.4 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Width",
+        "value": "120 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "29.4 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 83990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "bel554mh2i",
+    "name": "Series 6 Built-In Microwave with grill Dark grey metallicBEL554MH2I0.0 (0)",
+    "model": "BEL554MH2I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH BEL554MH2I Series 6 Built-In Microwave with grill | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/26319482_BEL554MH2I_PGA1_def.webp",
+    "imageAlt": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallicBEL554MH2I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Cavity capacity: 25 l",
+      "Number of automatic programmes: 8",
+      "Cooking method: Microwave, Quartz grill",
+      "Dimensions: 382x594x388 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Cavity capacity",
+        "value": "25 l"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "8"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Microwave, Quartz grill"
+      },
+      {
+        "label": "Dimensions",
+        "value": "382x594x388 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.3 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1450 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 79990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "bel554mb2i",
+    "name": "Series 6 Built-In Microwave with grill BlackBEL554MB2I0.0 (0)",
+    "model": "BEL554MB2I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH BEL554MB2I Series 6 Built-In Microwave with grill | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/26319480_BEL554MB2I_PGA1_def.webp",
+    "imageAlt": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill BlackBEL554MB2I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Cavity capacity: 25 l",
+      "Number of automatic programmes: 8",
+      "Cooking method: Microwave, Quartz grill",
+      "Dimensions: 382x594x388 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Cavity capacity",
+        "value": "25 l"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "8"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Microwave, Quartz grill"
+      },
+      {
+        "label": "Dimensions",
+        "value": "382x594x388 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.3 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1450 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 78990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dib098g50i",
+    "name": "Series 4 island cooker hood 90 cm Stainless SteelDIB098G50I0.0 (0)",
+    "model": "DIB098G50I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "BOSCH DIB098G50I Series 4 island cooker hood | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA01858395_DIB098G50I_ChimneyHood_Bosch_PGA1_def.webp",
+    "imageAlt": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless SteelDIB098G50I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
+    "highlights": [
+      "Colour: Stainless Steel",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 26.8 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "26.8 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 75990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
