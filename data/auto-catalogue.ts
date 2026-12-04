@@ -1549,5 +1549,198 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "pnf9b6f20i",
+    "name": "Series 4 Gas hob 90 cm Tempered glass, BlackPNF9B6F20I0.0 (0)",
+    "model": "PNF9B6F20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "BOSCH PNF9B6F20I Series 4 Gas hob | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/20630920_PNF9B6F20I_PGA1_def.webp",
+    "imageAlt": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, BlackPNF9B6F20I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 65490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "pnd7b6g20i",
+    "name": "Series 6 Gas hob 75 cm Tempered glass, BlackPND7B6G20I0.0 (0)",
+    "model": "PND7B6G20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH PND7B6G20I Series 6 Gas hob | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/20790467_PND7B6G20I_PGA2_def.webp",
+    "imageAlt": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, BlackPND7B6G20I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 75 cm",
+      "Dimensions: 45x752x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "75 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x752x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 58990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "pnd7b6f20i",
+    "name": "Series 6 Gas hob 75 cm Tempered glass, BlackPND7B6F20I1.0 (1)",
+    "model": "PND7B6F20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "BOSCH PND7B6F20I Series 6 Gas hob | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/20790600_PND7B6F20I_PGA4_def.webp",
+    "imageAlt": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, BlackPND7B6F20I1.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 75 cm",
+      "Dimensions: 45x752x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "75 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x752x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 52990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dwk98ij60i",
+    "name": "Series 4 Wall-Mounted Cooker Hood 90 cm BlackDWK98IJ60I3.0 (2)",
+    "model": "DWK98IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "BOSCH DWK98IJ60I Series 4 Wall-Mounted Cooker Hood | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/26060188_DWK98IJ60I_PGA3_def.webp",
+    "imageAlt": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm BlackDWK98IJ60I3.0 (2)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 18.6 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.6 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 41990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
