@@ -1333,5 +1333,221 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "wga242isin",
+    "name": "Series 6 washing machine, front loader 9 kg 1200 rpmWGA242ISIN0.0 (0)",
+    "model": "WGA242ISIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA242ISIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28764073_WGA242ISIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpmWGA242ISIN0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 67590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga1420pin",
+    "name": "Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420PIN4.0 (17)",
+    "model": "WGA1420PIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA1420PIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23188982_WGA1420PIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420PIN4.0 (17)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 70690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga1420sin",
+    "name": "Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420SIN3.3 (7)",
+    "model": "WGA1420SIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA1420SIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23143961_WGA1420SIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420SIN3.3 (7)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 66590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga1420tin",
+    "name": "Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420TIN3.5 (16)",
+    "model": "WGA1420TIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "BOSCH WGA1420TIN Series 6 washing machine, front loader | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/24731108_WGA1420TIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpmWGA1420TIN3.5 (16)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 68690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
+    "manufacturerMrpCheckedAt": "2026-12-04",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
