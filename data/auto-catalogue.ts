@@ -1742,5 +1742,394 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "kif81hd31i",
+    "name": "Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hingeKIF81HD31I0.0 (0)",
+    "model": "KIF81HD31I",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 8",
+    "summary": "BOSCH KIF81HD31I Series 8 built-in fridge | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/22116782_KIF81HD31I_PGA1_def.webp",
+    "imageAlt": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hingeKIF81HD31I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridges/built-in-fridges/KIF81HD31I",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 190000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridges/built-in-fridges/KIF81HD31I",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "kcp88e256i",
+    "name": "French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No FrostKCP88E256I0.0 (0)",
+    "model": "KCP88E256I",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Bosch",
+    "summary": "BOSCH KCP88E256I French Door Bottom freezer, multi door | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28771632_KCP88E256I_PGA1_def.webp",
+    "imageAlt": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No FrostKCP88E256I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
+    "highlights": [
+      "Main colour of product: Dark lake",
+      "Home Connect: No",
+      "Noise level: 36 dB(A) re 1 pW",
+      "Dimensions: 1925x842x594 mm",
+      "Net weight: 105.7 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "36 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1925x842x594 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "105.7 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 140500,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc39s22vi",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No FrostCTC39S22VI0.0 (0)",
+    "model": "CTC39S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "BOSCH CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28043035_CTC39S22VI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No FrostCTC39S22VI0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
+    "highlights": [
+      "Main colour of product: Fine steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x678 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Fine steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x678 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 71390,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc39k21ai",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No FrostCTC39K21AI5.0 (1)",
+    "model": "CTC39K21AI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "BOSCH CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28043021_CTC39K21AI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No FrostCTC39K21AI5.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
+    "highlights": [
+      "Main colour of product: Black pearl",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x678 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black pearl"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x678 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 70790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "cmc36k23vi",
+    "name": "Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No FrostCMC36K23VI0.0 (0)",
+    "model": "CMC36K23VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 6",
+    "summary": "BOSCH CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28465633_CMC36K23VI_PGA3_def.webp",
+    "imageAlt": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No FrostCMC36K23VI0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
+    "highlights": [
+      "Main colour of product: Black pearl",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x680 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black pearl"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 69190,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctn35l01pi",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No FrostCTN35L01PI5.0 (1)",
+    "model": "CTN35L01PI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "BOSCH CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28043165_CTN35L01PI_PGA3_def.webp",
+    "imageAlt": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No FrostCTN35L01PI5.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 65790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc35u12ai",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No FrostCTC35U12AI0.0 (0)",
+    "model": "CTC35U12AI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "BOSCH CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28779728_CTC35U12AI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No FrostCTC35U12AI0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
+    "highlights": [
+      "Main colour of product: Dark lake",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 65190,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc35s22vi",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No FrostCTC35S22VI4.0 (1)",
+    "model": "CTC35S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "BOSCH CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28043007_CTC35S22VI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No FrostCTC35S22VI4.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
+    "highlights": [
+      "Main colour of product: Fine steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Fine steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 63690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-05",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
