@@ -2131,5 +2131,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "bcs71petin",
+    "name": "Cordless Vacuum Cleaner Unlimited 7 ProAnimal RedBCS71PETIN5.0 (1)",
+    "model": "BCS71PETIN",
+    "category": "Vacuum cleaners",
+    "categoryLabel": "Floor care",
+    "series": "Bosch",
+    "summary": "BOSCH BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23365338_BSH-EN-BO_HC_T17_BCS71PETIN_General_SecImg-07_plain_3200x1800_def.webp",
+    "imageAlt": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal RedBCS71PETIN5.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS71PETIN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-06",
+    "manufacturerMrp": 58900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS71PETIN",
+    "manufacturerMrpCheckedAt": "2026-12-06",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "bcs711ain",
+    "name": "Cordless Vacuum Cleaner Unlimited 7 SilverBCS711AIN4.4 (11)",
+    "model": "BCS711AIN",
+    "category": "Vacuum cleaners",
+    "categoryLabel": "Floor care",
+    "series": "Bosch",
+    "summary": "BOSCH BCS711AIN Cordless Vacuum Cleaner Unlimited 7 | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23587125_BSH-EN-BO_HC_T17_BCS711AIN_General_SecImg-13_plain_3200x1800_def.webp",
+    "imageAlt": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 SilverBCS711AIN4.4 (11)",
+    "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS711AIN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-06",
+    "manufacturerMrp": 41900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS711AIN",
+    "manufacturerMrpCheckedAt": "2026-12-06",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
