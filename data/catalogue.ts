@@ -629,7 +629,7 @@ function cleanSyncedProduct(product: CatalogueProduct): CatalogueProduct {
   const name = product.name
     .replace(modelPattern, " ")
     .replace(/\bBOSCH\b/gi, " ")
-    .replace(/\b\d(?:\.\d+)?\s*\(\d+\)/g, " ")
+    .replace(/\d(?:\.\d+)?\s*\(\d+\)/g, " ")
     .replace(/\s+/g, " ")
     .trim();
   const summary = product.summary
