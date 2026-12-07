@@ -27,20 +27,20 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
   const product = findProduct(model);
   if (!product) return { title: "Product not found" };
 
-  const title = `Bosch ${product.model} ${product.category}`;
-  const description = `Bosch ${product.model} ${product.category.toLowerCase()} at Rajlaxmi Bosch, Bhubaneswar. Explore verified features; enquire for price and availability.`;
+  const title = `Bosch ${product.model} | RAJLAXMI ENTERPRISES`;
+  const description = `Explore Bosch ${product.model} ${product.category.toLowerCase()} at RAJLAXMI ENTERPRISES, Bhubaneswar. View features and enquire for price and availability.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       `Bosch ${product.model}`,
       product.name,
       `Bosch ${product.categoryLabel}`,
       "Bosch appliances Bhubaneswar",
-      "Rajlaxmi Enterprises",
-      "Bosch authorised retailer Odisha",
+      "RAJLAXMI ENTERPRISES",
+      "Bosch Home Appliances Bhubaneswar",
     ],
     alternates: { canonical },
     openGraph: {
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
       url: canonical,
       title,
       description,
-      siteName: "Rajlaxmi Enterprises",
+      siteName: "RAJLAXMI ENTERPRISES",
       locale: "en_IN",
       images: [{ url: product.image, alt: product.imageAlt }],
     },
