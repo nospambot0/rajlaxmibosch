@@ -63,7 +63,7 @@ export default function HomePage() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow"><span className="eyebrow-line" /> A BETTER WAY TO LIVE</p>
-          <h1>Thoughtful living.<br /><em>German engineering.</em></h1>
+          <h1>Bosch Home Appliances<br /><em>in Bhubaneswar.</em></h1>
           <p className="hero-description">
             Discover the world of Bosch home appliances with Rajlaxmi Enterprises.
             Personal guidance, considered choices and a more confident way to choose for your home.
