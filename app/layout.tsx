@@ -4,15 +4,15 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://rajlaxmibosch.com"),
   title: {
-    default: "Rajlaxmi Enterprises | Bosch Home Appliances | Bhubaneswar & Cuttack",
+    default: "Rajlaxmi Bosch | Authorised Bosch Home Appliances Retailer",
     template: "%s | Rajlaxmi Enterprises",
   },
   description:
-    "Explore genuine Bosch home appliances at Rajlaxmi Enterprises, serving Bhubaneswar and Cuttack, Odisha. Visit our Bhubaneswar showroom or enquire about product pricing, delivery and availability.",
+    "Explore Bosch home appliances at Rajlaxmi Bosch in Bhubaneswar. Browse verified products and enquire about pricing, stock and delivery across Bhubaneswar and Cuttack.",
   openGraph: {
-    title: "Rajlaxmi Enterprises | Bosch Home Appliances",
+    title: "Rajlaxmi Bosch | Bosch Home Appliances in Bhubaneswar",
     description:
-      "Discover Bosch home appliances with guidance from Rajlaxmi Enterprises, a Bosch Brand Store serving Bhubaneswar and Cuttack, Odisha.",
+      "Explore Bosch home appliances with Rajlaxmi Bosch, an independently owned authorised retailer serving Bhubaneswar and Cuttack, Odisha.",
     url: "https://rajlaxmibosch.com",
     siteName: "Rajlaxmi Enterprises",
     locale: "en_IN",
