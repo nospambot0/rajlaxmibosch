@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://rajlaxmibosch.com"),
   title: "Rajlaxmi Bosch | Authorised Bosch Home Appliances Retailer",
   description:
-    "Explore Bosch home appliances at Rajlaxmi Bosch in Bhubaneswar. Browse verified products and enquire about pricing, stock and delivery across Bhubaneswar and Cuttack.",
+    "Bosch home appliances at Rajlaxmi Bosch, Bhubaneswar. Browse verified products and enquire about prices, stock and delivery in Bhubaneswar and Cuttack.",
   openGraph: {
     title: "Rajlaxmi Bosch | Bosch Home Appliances in Bhubaneswar",
     description:
