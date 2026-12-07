@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bosch Home Appliances Catalogue",
+  title: { absolute: "Bosch Home Appliances Catalogue | RAJLAXMI ENTERPRISES" },
   description:
-    "Browse Bosch refrigerators, dishwashers, ovens, chimneys and washing machines at Rajlaxmi Bosch in Bhubaneswar. Enquire for price and availability.",
+    "Browse BOSCH HOME appliances at RAJLAXMI ENTERPRISES in Bhubaneswar. Compare models and enquire for current prices and availability.",
   alternates: { canonical: "/catalogue" },
   openGraph: {
-    title: "Bosch Home Appliances Catalogue | Rajlaxmi Bosch",
+    title: "Bosch Home Appliances Catalogue | RAJLAXMI ENTERPRISES",
     description:
-      "Explore selected Bosch Home Appliances models at Rajlaxmi Bosch in Bhubaneswar. Enquire for current prices and availability.",
+      "Explore selected BOSCH HOME models at RAJLAXMI ENTERPRISES in Bhubaneswar. Enquire for prices and availability.",
     url: "/catalogue",
     type: "website",
   },
