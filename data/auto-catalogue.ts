@@ -2181,5 +2181,265 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "smd6zcx50e",
+    "name": "Series 6 fully-integrated dishwasher 60 cmSMD6ZCX50E0.0 (0)",
+    "model": "SMD6ZCX50E",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH SMD6ZCX50E Series 6 fully-integrated dishwasher | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/15902188_SMD6ZCX50E_PGA1_def.webp",
+    "imageAlt": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cmSMD6ZCX50E0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
+    "highlights": [
+      "Main colour of product: Not applicable",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 815x598x550 mm",
+      "Net weight: 47.6 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Not applicable"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x550 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "47.6 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 163090,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "sms6zcw37q",
+    "name": "Series 6 Bosch free-standing dishwasher 60 cm WhiteSMS6ZCW37Q1.0 (1)",
+    "model": "SMS6ZCW37Q",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH SMS6ZCW37Q Series 6 Bosch free-standing dishwasher | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23587426_SMS6ZCW37Q_PGA1_def.webp",
+    "imageAlt": "Bosch SMS6ZCW37Q Series 6 Bosch free-standing dishwasher 60 cm WhiteSMS6ZCW37Q1.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
+    "highlights": [
+      "Main colour of product: White",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 51.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "White"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "51.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 125990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "smv6hmx01i",
+    "name": "Series 6 fully-integrated dishwasher 60 cmSMV6HMX01I2.3 (3)",
+    "model": "SMV6HMX01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH SMV6HMX01I Series 6 fully-integrated dishwasher | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/23548829_SMV6HMX01I_PGA1_def.webp",
+    "imageAlt": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cmSMV6HMX01I2.3 (3)",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
+    "highlights": [
+      "Main colour of product: Not applicable",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 815x598x550 mm",
+      "Net weight: 34.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Not applicable"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x550 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "34.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 92490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "sms4hmb62t",
+    "name": "Series 6 Bosch free-standing dishwasher 60 cm BlackSMS4HMB62T2.9 (12)",
+    "model": "SMS4HMB62T",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH SMS4HMB62T Series 6 Bosch free-standing dishwasher | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/27677670_SMS4HMB62T_PGA1_def.webp",
+    "imageAlt": "Bosch SMS4HMB62T Series 6 Bosch free-standing dishwasher 60 cm BlackSMS4HMB62T2.9 (12)",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS4HMB62T",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 53.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "53.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 88990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS4HMB62T",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "sms6hmb00i",
+    "name": "Series 6 Bosch free-standing dishwasher 60 cm BlackSMS6HMB00I0.0 (0)",
+    "model": "SMS6HMB00I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH SMS6HMB00I Series 6 Bosch free-standing dishwasher | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/27731136_SMS6HMB00I_STP_def.webp",
+    "imageAlt": "Bosch SMS6HMB00I Series 6 Bosch free-standing dishwasher 60 cm BlackSMS6HMB00I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 50.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "50.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 88990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
