@@ -115,7 +115,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
       name: `Bosch ${product.name}`,
       model: product.model,
       sku: product.model,
-      brand: { "@type": "Brand", name: "Bosch" },
+      brand: { "@type": "Brand", name: "BOSCH HOME" },
       category: product.category,
       description: product.summary,
       image: galleryImages,
@@ -162,7 +162,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
             <div className="detail-price-row"><span>Rajlaxmi Enterprise offer price</span><strong>Enquire for price</strong></div>
             <p>Ask Rajlaxmi Enterprises for our current offer, stock and delivery details.</p>
           </section>
-          <div className="product-detail-actions"><button className="button button-dark" type="button" disabled>Enquire for Price</button><a className="text-link" href="/catalogue">Explore more models →</a></div>
+          <div className="product-detail-actions"><a className="button button-dark" href="/#contact">Enquire for Price <span aria-hidden="true">↗</span></a><a className="text-link" href="/catalogue">Explore more models →</a></div>
           <p className="product-source-note">Rajlaxmi stock &amp; delivery: {product.retailer.availability === "enquiry" ? "Please enquire for local availability." : product.retailer.availability}</p>
           <p className="product-source-note">Product information checked against Bosch Home Appliances India on {product.sourceChecked}. Specifications shown are those published for this model; contact Rajlaxmi for clarification or current availability.</p>
         </div>
