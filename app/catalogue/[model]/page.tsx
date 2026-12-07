@@ -27,8 +27,8 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
   const product = findProduct(model);
   if (!product) return { title: "Product not found" };
 
-  const title = `Bosch ${product.model} ${product.category} | Rajlaxmi Bosch`;
-  const description = `Explore Bosch ${product.model} at Rajlaxmi Bosch, Bhubaneswar. View verified specifications and enquire about current price, availability and delivery in Cuttack.`;
+  const title = `Bosch ${product.model} ${product.category}`;
+  const description = `Bosch ${product.model} ${product.category.toLowerCase()} at Rajlaxmi Bosch, Bhubaneswar. Explore verified features; enquire for price and availability.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
