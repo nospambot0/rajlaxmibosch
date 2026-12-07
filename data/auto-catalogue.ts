@@ -2441,5 +2441,157 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "ctl7181b0",
+    "name": "Series 8 Built-In Fully Automatic Coffee Machine BlackCTL7181B00.0 (0)",
+    "model": "CTL7181B0",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 8",
+    "summary": "BOSCH CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/28967678_CTL7181B0_flatwhite_display_PGA-D_3200x1800_def.webp",
+    "imageAlt": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine BlackCTL7181B00.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/built-in-fully-automatic-coffee-machines/CTL7181B0",
+    "highlights": [
+      "Home Connect: Yes",
+      "Main colour of product: Black",
+      "Connection rating: 1500 W",
+      "Dimensions: 455x594x385 mm",
+      "Net weight: 21.5 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1500 W"
+      },
+      {
+        "label": "Dimensions",
+        "value": "455x594x385 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "21.5 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 349990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/built-in-fully-automatic-coffee-machines/CTL7181B0",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "tis65621in",
+    "name": "Series 6 Fully automatic coffee machine Vero Barista 600 SilverTIS65621IN1.0 (1)",
+    "model": "TIS65621IN",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "BOSCH TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/25870535_BSH-EN_BO_FAEM_812_TIS65621IN_General_Sec_Img-04_plain_3200x1800px_def.webp",
+    "imageAlt": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 SilverTIS65621IN1.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series6verocafe/TIS65621IN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 175000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series6verocafe/TIS65621IN",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "tie20301in",
+    "name": "Series 2 Fully automatic coffee machine VeroCafe Silk SilverTIE20301IN3.0 (1)",
+    "model": "TIE20301IN",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 2",
+    "summary": "BOSCH TIE20301IN Series 2 Fully automatic coffee machine VeroCafe | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/21861515_BSH-EN_BO_FAEM_812_TIE20301_General_SecImg-02_3200x1800px_def.webp",
+    "imageAlt": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk SilverTIE20301IN3.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series2verocafe/TIE20301IN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 110000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series2verocafe/TIE20301IN",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "tka3a034",
+    "name": "Coffee maker CompactClass Extra RedTKA3A0340.0 (0)",
+    "model": "TKA3A034",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "BOSCH TKA3A034 Coffee maker CompactClass Extra | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/19070977_website_FP_K11_TKA3A034_SecondaryImage01_def.webp",
+    "imageAlt": "Bosch TKA3A034 Coffee maker CompactClass Extra RedTKA3A0340.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA3A034",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 3209,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA3A034",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "tka6a643",
+    "name": "Coffee maker ComfortLine Dark grey metallicTKA6A6430.0 (0)",
+    "model": "TKA6A643",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "BOSCH TKA6A643 Coffee maker ComfortLine | Buy at Bosch!",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA01743847_BO_K_11_KF6_ComfortLine_TKA6A643_picture_KF2_front_ENG_210416_def.webp",
+    "imageAlt": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallicTKA6A6430.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 4299,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
