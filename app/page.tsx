@@ -101,9 +101,9 @@ export default function HomePage() {
       </section>
 
       <section className="trust-strip" aria-label="Store highlights">
-        <div><span className="trust-mark">✳</span><p>Independently owned<br />authorised retailer</p></div>
+        <div><span className="trust-mark">✳</span><p>Bosch Brand Store</p></div>
         <div><span className="trust-mark">⌖</span><p>Showroom in<br />Bhubaneswar</p></div>
-        <div><span className="trust-mark">↗</span><p>Serving Bhubaneswar<br />&amp; Cuttack</p></div>
+        <div><span className="trust-mark">↗</span><p>Experience Zone</p></div>
         <div><span className="trust-mark">＋</span><p>Personal product<br />guidance</p></div>
       </section>
 
