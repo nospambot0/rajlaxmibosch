@@ -42,6 +42,55 @@ const categoryPages = [
   },
 ] as const;
 
+const categoryGuides: Record<string, { heading: string; intro: string; points: string[]; faqs: { question: string; answer: string }[] }> = {
+  "Washing machines": {
+    heading: "Choose a Bosch washing machine with the right capacity",
+    intro: "Compare front-load Bosch washing machines by household load, spin speed, wash programmes and the features you will actually use. The models listed above include 8 kg, 9 kg and 10 kg options, subject to the current catalogue.",
+    points: [
+      "8 kg: a useful starting point for smaller or average laundry loads",
+      "9 kg: consider this when you regularly wash larger loads or bulky garments",
+      "10 kg: useful when you want more capacity for larger weekly loads",
+      "Compare spin speed, dimensions, Reload, Anti Stain and SpeedPerfect across the individual model specifications"
+    ],
+    faqs: [
+      { question: "Where can I buy Bosch washing machines in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery before visiting." },
+      { question: "Which Bosch washing machine capacity should I choose?", answer: "The catalogue includes 8 kg, 9 kg and 10 kg front-loading options. Compare your usual laundry load and the dimensions of the installation space; the product pages list model-specific specifications." },
+      { question: "Can I get the current price of a Bosch washing machine in Bhubaneswar?", answer: "Verified Bosch-published MRP is shown where available. RAJLAXMI ENTERPRISES confirms its current offer price, stock and delivery details directly on enquiry." },
+      { question: "Do you serve Cuttack for Bosch washing machine enquiries?", answer: "Yes. RAJLAXMI ENTERPRISES is based in Bhubaneswar and serves customers in both Bhubaneswar and Cuttack. Confirm delivery and availability for your location with the team." }
+    ]
+  },
+  "Refrigerators": {
+    heading: "Compare Bosch refrigerators for your kitchen",
+    intro: "When choosing a Bosch refrigerator, compare the available capacity and dimensions with your kitchen space, then review the cooling system, freshness features, finish and model-specific specifications.",
+    points: [
+      "Check refrigerator height and width against the available installation space",
+      "Compare Total No Frost models and the freshness features listed on each product page",
+      "Review the product details for compressor technology, finish and energy information where published",
+      "Confirm the exact model, stock and delivery before arranging a visit"
+    ],
+    faqs: [
+      { question: "Where can I buy Bosch refrigerators in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a Bhubaneswar showroom serving Bhubaneswar and Cuttack." },
+      { question: "Are Bosch refrigerator prices shown online?", answer: "The catalogue displays Bosch-published MRP where verified. Contact RAJLAXMI ENTERPRISES for the current offer price, availability and delivery details." },
+      { question: "Can I check refrigerator availability before visiting?", answer: "Yes. Contact the team with the Bosch model number to confirm stock and whether the model is available to view at the showroom." }
+    ]
+  },
+  "Dishwashers": {
+    heading: "Find the right Bosch dishwasher installation type",
+    intro: "Bosch dishwashers can differ by installation format, width, place settings and wash programmes. Compare the individual product specifications carefully, especially if you are planning a built-in kitchen.",
+    points: [
+      "Freestanding models can be positioned independently where the required connections are available",
+      "Fully integrated and semi-integrated models are designed for fitted-kitchen installations",
+      "Check width, place settings, water connection and installation requirements before purchase",
+      "Ask the retailer about installation support and local availability for the exact model"
+    ],
+    faqs: [
+      { question: "Where can I buy Bosch dishwashers in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar and service coverage for Bhubaneswar and Cuttack." },
+      { question: "What is the difference between freestanding and built-in Bosch dishwashers?", answer: "Freestanding dishwashers are designed to stand independently, while fully integrated and semi-integrated models are intended for fitted-kitchen cabinetry. Check each model's installation details before choosing." },
+      { question: "How can I confirm Bosch dishwasher price and availability?", answer: "Use the model details on this page and enquire with RAJLAXMI ENTERPRISES for the current offer price, stock and delivery information." }
+    ]
+  }
+};
+
 const formatRupees = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
 
 function getCategory(slug: string) {
@@ -102,7 +151,17 @@ export default async function BoschCategoryPage({
     (product) => product.category === page.category,
   );
 
+  const guide = categoryGuides[page.category];
   const structuredData = [
+    ...(guide ? [{
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: guide.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    }] : []),
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -195,6 +254,27 @@ export default async function BoschCategoryPage({
           ))}
         </div>
       </section>
+      {guide && (
+        <section className="catalogue-note-panel">
+          <div>
+            <p className="eyebrow"><span className="eyebrow-line" /> BUYING GUIDE · {page.category.toUpperCase()}</p>
+            <h2>{guide.heading}</h2>
+          </div>
+          <div>
+            <p>{guide.intro}</p>
+            <ul>{guide.points.map((point) => <li key={point}>{point}</li>)}</ul>
+          </div>
+          <div>
+            <p className="eyebrow"><span className="eyebrow-line" /> COMMON QUESTIONS</p>
+            {guide.faqs.map((faq) => (
+              <details key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
       <section className="catalogue-note-panel">
         <div>
           <p className="eyebrow"><span className="eyebrow-line" /> LOCAL BOSCH HOME APPLIANCE ENQUIRIES</p>
