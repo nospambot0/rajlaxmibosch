@@ -628,15 +628,15 @@ function cleanSyncedProduct(product: CatalogueProduct): CatalogueProduct {
   const modelPattern = new RegExp(product.model, "gi");
   const name = product.name
     .replace(modelPattern, " ")
-    .replace(/\\bBOSCH\\b/gi, " ")
-    .replace(/\\b\\d(?:\\.\\d+)?\\s*\\(\\d+\\)/g, " ")
-    .replace(/\\s+/g, " ")
+    .replace(/\bBOSCH\b/gi, " ")
+    .replace(/\b\d(?:\.\d+)?\s*\(\d+\)/g, " ")
+    .replace(/\s+/g, " ")
     .trim();
   const summary = product.summary
     .replace(modelPattern, " ")
-    .replace(/\\bBOSCH\\b/gi, " ")
-    .replace(/\\s*\\|\\s*Buy at Bosch!?/gi, "")
-    .replace(/\\s+/g, " ")
+    .replace(/\bBOSCH\b/gi, " ")
+    .replace(/\s*\|\s*Buy at Bosch!?/gi, "")
+    .replace(/\s+/g, " ")
     .trim();
   return {
     ...product,
