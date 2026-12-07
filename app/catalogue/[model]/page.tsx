@@ -242,7 +242,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
       <section className="rajlaxmi-reasons" aria-labelledby="rajlaxmi-reasons-title">
         <div className="rajlaxmi-reasons-heading">
           <p className="eyebrow"><span className="eyebrow-line" /> THE RAJLAXMI PROMISE</p>
-          <h2 id="rajlaxmi-reasons-title">Why buy from<br /><em>Rajlaxmi Bosch Brand Store?</em></h2>
+          <h2 id="rajlaxmi-reasons-title">Why buy from<br /><em>RAJLAXMI ENTERPRISES?</em></h2>
           <p>More than appliances. A trusted local team to help you choose with confidence.</p>
         </div>
         <div className="rajlaxmi-reasons-grid">
