@@ -623,12 +623,37 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   },
 ];
 
+// Clean text fields from the scheduled Bosch sync before they reach pages or metadata.
+function cleanSyncedProduct(product: CatalogueProduct): CatalogueProduct {
+  const modelPattern = new RegExp(product.model, "gi");
+  const name = product.name
+    .replace(modelPattern, " ")
+    .replace(/\\bBOSCH\\b/gi, " ")
+    .replace(/\\b\\d(?:\\.\\d+)?\\s*\\(\\d+\\)/g, " ")
+    .replace(/\\s+/g, " ")
+    .trim();
+  const summary = product.summary
+    .replace(modelPattern, " ")
+    .replace(/\\bBOSCH\\b/gi, " ")
+    .replace(/\\s*\\|\\s*Buy at Bosch!?/gi, "")
+    .replace(/\\s+/g, " ")
+    .trim();
+  return {
+    ...product,
+    name: name || `${product.category} appliance`,
+    summary: summary.length >= 35
+      ? summary
+      : `Bosch ${product.category.toLowerCase()} from the ${product.series} range. Enquire with Rajlaxmi Enterprises for current price and availability.`,
+    imageAlt: `Bosch ${product.model} ${name || product.category}`,
+  };
+}
+
 // Keep hand-curated product records authoritative; append only new Bosch models
 // discovered and validated by the scheduled official-catalogue sync.
 const curatedModelNumbers = new Set(manuallyCuratedCatalogueProducts.map((product) => product.model.toUpperCase()));
 export const catalogueProducts: CatalogueProduct[] = [
   ...manuallyCuratedCatalogueProducts,
-  ...autoCatalogueProducts.filter((product) => !curatedModelNumbers.has(product.model.toUpperCase())),
+  ...autoCatalogueProducts.filter((product) => !curatedModelNumbers.has(product.model.toUpperCase())).map(cleanSyncedProduct),
 ];
 
 export const catalogueCategories = [
