@@ -24,7 +24,7 @@ const businessStructuredData = {
       description:
         "Independently owned authorised retailer of BOSCH HOME appliances, with a showroom in Bhubaneswar and service coverage in Bhubaneswar and Cuttack, Odisha.",
       parentOrganization: { "@id": `${siteUrl}/#organization` },
-      brand: { "@type": "Brand", name: "Bosch" },
+      brand: { "@type": "Brand", name: "BOSCH HOME" },
       areaServed: [
         { "@type": "City", name: "Bhubaneswar" },
         { "@type": "City", name: "Cuttack" },
