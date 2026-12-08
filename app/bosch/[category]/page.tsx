@@ -36,16 +36,16 @@ const categoryPages = [
   {
     slug: "chimneys-bhubaneswar",
     category: "Chimneys",
-    title: "Bosch Chimneys in Bhubaneswar",
+    title: "Bosch Chimneys & Cooker Hoods in Bhubaneswar",
     intro: "Explore Bosch kitchen chimneys and cooker hoods at RAJLAXMI ENTERPRISES. Compare wall-mounted and island hood designs, available widths, finishes and model specifications, then enquire for the current offer price and availability in Bhubaneswar or Cuttack.",
-    localCopy: "Looking for a Bosch chimney in Bhubaneswar or Cuttack? RAJLAXMI ENTERPRISES is an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Share your kitchen layout and preferred model with the team to confirm product suitability, current offer price, stock and delivery before visiting.",
+    localCopy: "Looking for a Bosch kitchen chimney or cooker hood in Bhubaneswar or Cuttack? RAJLAXMI ENTERPRISES is an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Share your kitchen layout and preferred model with the team to confirm product suitability, current offer price, stock and delivery before visiting.",
   },
   {
     slug: "gas-hobs-bhubaneswar",
     category: "Gas hobs",
-    title: "Bosch Gas Hobs in Bhubaneswar",
+    title: "Bosch Gas Hobs & Stoves in Bhubaneswar",
     intro: "Compare Bosch built-in gas hobs at RAJLAXMI ENTERPRISES, including Series 4 and Series 6 models listed in 75 cm and 90 cm widths. Review the model dimensions and product details, then enquire for current pricing and availability in Bhubaneswar and Cuttack.",
-    localCopy: "Searching for a Bosch gas hob or built-in gas stove in Bhubaneswar or Cuttack? Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a Bhubaneswar showroom. Confirm the exact model, countertop cut-out, gas connection compatibility, current offer price and availability with the team before purchase.",
+    localCopy: "Searching for a Bosch gas stove, built-in gas hob or cooktop in Bhubaneswar or Cuttack? Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a Bhubaneswar showroom. Confirm the exact model, countertop cut-out, gas connection compatibility, current offer price and availability with the team before purchase.",
   },
   {
     slug: "vacuum-cleaners-bhubaneswar",
