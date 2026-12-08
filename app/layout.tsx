@@ -51,6 +51,7 @@ export const metadata: Metadata = {
   description:
     "Shop BOSCH HOME appliances at RAJLAXMI ENTERPRISES in Bhubaneswar. Serving Cuttack too. Explore models and enquire for price and availability.",
   alternates: { canonical: "/" },
+  verification: { google: "97Q7YWUF2MzlQnEH-LH5F8VyE3Z2r1Y-3BhClkbL6MU" },
   robots: {
     index: true,
     follow: true,
