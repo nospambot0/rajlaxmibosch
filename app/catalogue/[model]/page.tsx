@@ -107,6 +107,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
     : catalogueProducts.filter((item) => item.model !== product.model && item.categoryLabel === product.categoryLabel)
   ).slice(0, 4);
 
+  const categoryLanding = product.officialUrl.includes("/gas-hobs/")
+    ? { href: "/bosch/gas-hobs-bhubaneswar", label: "Explore Bosch gas hobs and gas stoves in Bhubaneswar & Cuttack" }
+    : product.officialUrl.includes("/built-in-hoods/")
+      ? { href: "/bosch/chimneys-bhubaneswar", label: "Explore Bosch kitchen chimneys and cooker hoods in Bhubaneswar & Cuttack" }
+      : null;
+
   const productUrl = `${siteUrl}/catalogue/${product.model.toLowerCase()}`;
   const structuredData = [
     {
@@ -165,6 +171,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
           <div className="product-detail-actions"><a className="button button-dark" href="/#contact">Enquire for Price <span aria-hidden="true">↗</span></a><a className="text-link" href="/catalogue">Explore more models →</a></div>
           <p className="product-source-note">Rajlaxmi stock &amp; delivery: {product.retailer.availability === "enquiry" ? "Please enquire for local availability." : product.retailer.availability}</p>
           <p className="product-source-note">Product information checked against Bosch Home Appliances India on {product.sourceChecked}. Specifications shown are those published for this model; contact Rajlaxmi for clarification or current availability.</p>
+          {categoryLanding && <p className="product-source-note"><a href={categoryLanding.href}>{categoryLanding.label} →</a></p>}
         </div>
       </section>
       <section className="product-spec-section" aria-labelledby="product-specs-title">
@@ -251,7 +258,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
           <article><span aria-hidden="true">🧾</span><div><h3>GST invoice available</h3><p>Get a GST invoice for eligible purchases, including business requirements.</p></div></article>
           <article><span aria-hidden="true">💯</span><div><h3>100% genuine Bosch products</h3><p>Shop genuine Bosch home appliances with applicable manufacturer warranty support.</p></div></article>
           <article><span aria-hidden="true">🏬</span><div><h3>Visit our Bhubaneswar store</h3><p>Visit us for product guidance, questions and in-person support before or after your purchase.</p></div></article>
-          <article><span aria-hidden="true">⭐</span><div><h3>Rated 4.7★ on Google</h3><p>A trusted local name serving customers across Bhubaneswar for over 30 years.</p></div></article>
+          <article><span aria-hidden="true">💬</span><div><h3>Personal product guidance</h3><p>Ask our team to compare model features, dimensions, installation requirements and local availability.</p></div></article>
         </div>
       </section>
       <style>{`
