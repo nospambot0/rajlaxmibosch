@@ -81,7 +81,11 @@ async function readProduct(page, item, category) {
   const specs = await collectSpecs(page);
   const series = details.h1.match(/Series\s*\d+/i)?.[0] || details.text.slice(0, 1200).match(/Series\s*\d+/i)?.[0] || "Bosch";
   const highlights = specs.slice(0, 5).map((s) => `${s.label}: ${s.value}`);
-  const summary = details.description || `${details.h1}. Explore official Bosch product information and specifications at Rajlaxmi Bosch Brand Store.`;
+  const rawDescription = (details.description || "").replace(/\s+/g, " ").trim();
+  const hasBadDescription = !rawDescription || /buy at|buy now|\|\s*!?\s*$/i.test(rawDescription) || rawDescription.length < 35;
+  const summary = hasBadDescription
+    ? `${details.h1}. Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.`
+    : rawDescription.slice(0, 320);
   const officialUrl = new URL(item.url).href;
   return {
     id: model.toLowerCase(),
@@ -90,7 +94,7 @@ async function readProduct(page, item, category) {
     category: category.name,
     categoryLabel: category.label,
     series,
-    summary: summary.slice(0, 320),
+    summary,
     image: details.image,
     imageAlt: `Bosch ${model} ${details.h1}`,
     officialUrl,
