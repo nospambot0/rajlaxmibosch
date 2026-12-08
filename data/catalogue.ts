@@ -635,19 +635,25 @@ function cleanSyncedProduct(product: CatalogueProduct): CatalogueProduct {
   const summary = product.summary
     .replace(modelPattern, " ")
     .replace(/\bBOSCH\b/gi, " ")
-    .replace(/\s*\|\s*Buy at Bosch!?/gi, "")
+    .replace(/\|?\s*Buy at\b.*$/i, "")
+    .replace(/[|!]+\s*$/g, "")
     .replace(/\s+/g, " ")
     .trim();
   const cleanName = name || `${product.category} appliance`;
   const isChimney = product.officialUrl.includes("/built-in-hoods/");
   const isGasHob = product.officialUrl.includes("/gas-hobs/");
+  const hasMarketingDebris = /buy at|buy now|\|\s*$|!\s*$/i.test(product.summary);
+  const verifiedHighlights = product.highlights
+    .filter((item) => item && !/^(list of programmes|not applicable)$/i.test(item.split(": ").slice(1).join(": ").trim()))
+    .slice(0, 2)
+    .map((item) => item.replace(/\s+/g, " ").trim());
   const usefulSummary = isChimney
     ? `Bosch ${cleanName}. Compare the listed width, finish and model specifications, then confirm installation suitability and availability for your kitchen.`
     : isGasHob
       ? `Bosch ${cleanName}. Review the appliance dimensions and official gas connection requirements before planning the countertop cut-out or installation.`
-      : summary.length >= 35
+      : !hasMarketingDebris && summary.length >= 35
         ? summary
-        : `Bosch ${product.category.toLowerCase()} from the ${product.series} range. Enquire with Rajlaxmi Enterprises for current price and availability.`;
+        : `Bosch ${product.series} ${product.category.toLowerCase()} — ${cleanName}. ${verifiedHighlights.length ? `Key details: ${verifiedHighlights.join(", ")}.` : "View verified model specifications and enquire for current price and availability."}`;
   return {
     ...product,
     name: cleanName,
