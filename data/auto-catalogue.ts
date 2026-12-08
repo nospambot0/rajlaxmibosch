@@ -906,7 +906,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 148990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -970,7 +970,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 145990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1094,7 +1094,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 98490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1146,7 +1146,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 83990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1210,7 +1210,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 79990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1274,7 +1274,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 78990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1326,7 +1326,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 75990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
-    "manufacturerMrpCheckedAt": "2026-12-03",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1589,7 +1589,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 65490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1636,7 +1636,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 58990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1683,7 +1683,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 52990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1735,7 +1735,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 41990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2587,6 +2587,53 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 4299,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
     "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ppq9b6o90i",
+    "name": "Series 6 Gas hob 90 cm Tempered glass, BlackPPQ9B6O90I5.0 (1)",
+    "model": "PPQ9B6O90I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Series 6 Gas hob 90 cm Tempered glass, BlackPPQ9B6O90I5.0 (1). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02415261_PPQ9B6O90_GasHob_build-in_Bosch_PGA1_def.webp",
+    "imageAlt": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, BlackPPQ9B6O90I5.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPQ9B6O90I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-08",
+    "manufacturerMrp": 53490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPQ9B6O90I",
+    "manufacturerMrpCheckedAt": "2026-12-08",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
