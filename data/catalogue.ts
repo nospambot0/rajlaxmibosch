@@ -638,13 +638,21 @@ function cleanSyncedProduct(product: CatalogueProduct): CatalogueProduct {
     .replace(/\s*\|\s*Buy at Bosch!?/gi, "")
     .replace(/\s+/g, " ")
     .trim();
+  const cleanName = name || `${product.category} appliance`;
+  const isChimney = product.officialUrl.includes("/built-in-hoods/");
+  const isGasHob = product.officialUrl.includes("/gas-hobs/");
+  const usefulSummary = isChimney
+    ? `Bosch ${cleanName}. Compare the listed width, finish and model specifications, then confirm installation suitability and availability for your kitchen.`
+    : isGasHob
+      ? `Bosch ${cleanName}. Review the appliance dimensions and official gas connection requirements before planning the countertop cut-out or installation.`
+      : summary.length >= 35
+        ? summary
+        : `Bosch ${product.category.toLowerCase()} from the ${product.series} range. Enquire with Rajlaxmi Enterprises for current price and availability.`;
   return {
     ...product,
-    name: name || `${product.category} appliance`,
-    summary: summary.length >= 35
-      ? summary
-      : `Bosch ${product.category.toLowerCase()} from the ${product.series} range. Enquire with Rajlaxmi Enterprises for current price and availability.`,
-    imageAlt: `Bosch ${product.model} ${name || product.category}`,
+    name: cleanName,
+    summary: usefulSummary,
+    imageAlt: `Bosch ${product.model} ${cleanName}`,
   };
 }
 
