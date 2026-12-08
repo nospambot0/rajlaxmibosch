@@ -162,8 +162,8 @@ export async function generateMetadata({
   const page = getCategory(category);
   if (!page) return { title: "Category not found" };
 
-  const title = `${page.title} | RAJLAXMI ENTERPRISES`;
-  const description = `${page.intro} Serving Bhubaneswar and Cuttack, Odisha.`;
+  const title = `${page.title.replace(" in Bhubaneswar", "")} Bhubaneswar | Rajlaxmi`;
+  const description = `Bosch ${page.category.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. Serving Cuttack too. Enquire for current price and availability.`;
   const canonical = `/bosch/${page.slug}`;
 
   return {
@@ -179,7 +179,7 @@ export async function generateMetadata({
     alternates: { canonical },
     openGraph: {
       type: "website",
-      url: canonical,
+      url: `${siteUrl}${canonical}`,
       title,
       description,
       siteName: "RAJLAXMI ENTERPRISES",
