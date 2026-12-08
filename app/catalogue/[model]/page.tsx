@@ -27,8 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
   const product = findProduct(model);
   if (!product) return { title: "Product not found" };
 
-  const title = `Bosch ${product.model} | RAJLAXMI ENTERPRISES`;
-  const description = `Explore Bosch ${product.model} ${product.category.toLowerCase()} at RAJLAXMI ENTERPRISES, Bhubaneswar. View features and enquire for price and availability.`;
+  const productType = product.officialUrl.includes("/gas-hobs/")
+    ? "Gas Hob"
+    : product.officialUrl.includes("/built-in-hoods/")
+      ? "Chimney"
+      : product.category.replace("& cooking", "appliances").replace(/s$/i, "");
+  const title = `Bosch ${product.model} ${productType} | Rajlaxmi Enterprises`;
+  const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View model specifications and Bosch MRP; enquire for current offer price and availability in Cuttack too.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -153,7 +158,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
         <div className="product-detail-copy">
           <p className="eyebrow"><span className="eyebrow-line" /> {product.categoryLabel} / {product.series}</p>
           <p className="product-model">BOSCH MODEL {product.model}</p>
-          <h1 id="product-title">{product.name}</h1>
+          <h1 id="product-title">Bosch {product.name}</h1>
           <p className="product-detail-summary">{product.summary}</p>
           <section className="product-classification" aria-label="Product series and category">
             <div><span>Series</span><strong>{product.series}</strong></div>
