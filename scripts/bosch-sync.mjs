@@ -20,6 +20,7 @@ const known = new Set(existing.map((p) => String(p.model).toUpperCase()));
 const curatedPath = "data/catalogue.ts";
 let curatedText = readFileSync(curatedPath, "utf8");
 const originalCuratedText = curatedText;
+for (const modelMatch of curatedText.matchAll(/model\\s*:\\s*"([A-Z0-9]{7,12})"/g)) known.add(modelMatch[1].toUpperCase());
 
 function modelFromUrl(raw) {
   try {
