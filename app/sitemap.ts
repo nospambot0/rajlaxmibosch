@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "refrigerators-bhubaneswar",
       "dishwashers-bhubaneswar",
       "ovens-cooking-bhubaneswar",
+      "chimneys-bhubaneswar",
+      "gas-hobs-bhubaneswar",
       "vacuum-cleaners-bhubaneswar",
     ].map((category) => ({
       url: `${siteUrl}/bosch/${category}`,
