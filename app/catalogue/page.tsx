@@ -77,6 +77,8 @@ export default function CataloguePage() {
           <a href="/bosch/refrigerators-bhubaneswar"><span>Bosch Refrigerators · Bhubaneswar</span><strong>Explore ↗</strong></a>
           <a href="/bosch/dishwashers-bhubaneswar"><span>Bosch Dishwashers · Bhubaneswar</span><strong>Explore ↗</strong></a>
           <a href="/bosch/ovens-cooking-bhubaneswar"><span>Bosch Ovens &amp; Cooking · Bhubaneswar</span><strong>Explore ↗</strong></a>
+          <a href="/bosch/chimneys-bhubaneswar"><span>Bosch Chimneys · Bhubaneswar &amp; Cuttack</span><strong>Explore ↗</strong></a>
+          <a href="/bosch/gas-hobs-bhubaneswar"><span>Bosch Gas Hobs · Bhubaneswar &amp; Cuttack</span><strong>Explore ↗</strong></a>
           <a href="/bosch/vacuum-cleaners-bhubaneswar"><span>Bosch Vacuum Cleaners · Bhubaneswar</span><strong>Explore ↗</strong></a>
         </div>
       </section>
