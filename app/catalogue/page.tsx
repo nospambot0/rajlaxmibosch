@@ -15,7 +15,9 @@ export default function CataloguePage() {
     return catalogueProducts.filter((product) => {
       // Category membership is determined only by the canonical category field.
       const productCategory = product.category.trim().toLocaleLowerCase();
-      const matchesCategory = selectedCategory === "all products" || productCategory === selectedCategory;
+      const isHobOrChimney = product.officialUrl.includes("/gas-hobs/") || product.officialUrl.includes("/built-in-hoods/");
+      const matchesCategory = selectedCategory === "all products"
+        || (selectedCategory === "hobs & chimneys" ? isHobOrChimney : productCategory === selectedCategory);
       const matchesSearch = !query || [product.name, product.model, product.category, product.summary]
         .join(" ")
         .toLocaleLowerCase()
