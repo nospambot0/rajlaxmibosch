@@ -13,7 +13,7 @@ const businessStructuredData = {
       legalName: "RAJLAXMI ENTERPRISES",
       url: siteUrl,
       description:
-        "RAJLAXMI ENTERPRISES is an independently owned authorised retailer of BOSCH HOME appliances, with a showroom in Bhubaneswar and service coverage in Bhubaneswar and Cuttack, Odisha.",
+        "RAJLAXMI ENTERPRISES is a BOSCH BRAND STORE for BOSCH HOME appliances, with a showroom in Bhubaneswar and service coverage in Bhubaneswar and Cuttack, Odisha.",
       brand: { "@type": "Brand", name: "BOSCH HOME" },
     },
     {
@@ -22,7 +22,7 @@ const businessStructuredData = {
       name: "RAJLAXMI ENTERPRISES",
       url: siteUrl,
       description:
-        "Independently owned authorised retailer of BOSCH HOME appliances, with a showroom in Bhubaneswar and service coverage in Bhubaneswar and Cuttack, Odisha.",
+        "BOSCH BRAND STORE for BOSCH HOME appliances, with a showroom in Bhubaneswar and service coverage in Bhubaneswar and Cuttack, Odisha.",
       parentOrganization: { "@id": `${siteUrl}/#organization` },
       brand: { "@type": "Brand", name: "BOSCH HOME" },
       areaServed: [
