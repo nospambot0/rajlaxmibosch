@@ -43,6 +43,42 @@ const categoryPages = [
 ] as const;
 
 const categoryGuides: Record<string, { heading: string; intro: string; points: string[]; faqs: { question: string; answer: string }[] }> = {
+  "Chimneys": {
+    heading: "Choose a Bosch kitchen chimney for your kitchen layout",
+    intro: "Start with the layout above your cooktop. Bosch cooker hoods in the current catalogue include wall-mounted and island designs, so the right format depends on where the hob sits and how the kitchen is planned. Compare the exact model dimensions and installation requirements before deciding.",
+    points: [
+      "Wall-mounted cooker hoods are intended for a cooking area positioned against a wall; check the DWK98IJ60I product details.",
+      "Island cooker hoods are designed for a hob positioned on a kitchen island; the catalogue lists DIB098G50I at 90 cm and DIB128G50I at 120 cm.",
+      "Measure the available width and ceiling or wall clearances, then compare them with the exact product dimensions and installation instructions.",
+      "Confirm ducting or recirculation options, filter requirements, extraction performance and installation support from the official model documentation before purchase.",
+      "Ask RAJLAXMI ENTERPRISES to confirm current price, stock and whether the model can be viewed at the Bhubaneswar showroom."
+    ],
+    faqs: [
+      { question: "Where can I buy a Bosch chimney in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery." },
+      { question: "Does the Bosch chimney range include wall-mounted and island models?", answer: "The current catalogue includes a wall-mounted cooker hood model, DWK98IJ60I, and island cooker hood models DIB098G50I and DIB128G50I. Check each product page for exact dimensions and installation details." },
+      { question: "What width Bosch chimney should I choose?", answer: "The listed island cooker hood models include 90 cm and 120 cm widths. Choose only after measuring the cooktop area and checking the exact installation dimensions and manufacturer guidance." },
+      { question: "Can I enquire about Bosch chimney price in Cuttack?", answer: "Yes. RAJLAXMI ENTERPRISES is based in Bhubaneswar and serves customers in Cuttack too. Enquire with the exact model number for current offer pricing, stock and delivery details." },
+      { question: "Can I check chimney installation requirements before buying?", answer: "Yes. Share your kitchen layout and model number with the team, and review the official Bosch installation instructions. Ducting, clearances and suitability should be confirmed for the specific model and kitchen." }
+    ]
+  },
+  "Gas hobs": {
+    heading: "Find the right Bosch built-in gas hob for your kitchen",
+    intro: "A built-in gas hob should fit the worktop opening and suit the gas connection available at home. The current RAJLAXMI ENTERPRISES catalogue lists Bosch Series 4 and Series 6 gas hob models in 75 cm and 90 cm widths. Compare exact model specifications before planning the cut-out.",
+    points: [
+      "The Series 4 PNF9B6F20I is listed as a 90 cm gas hob, with stated dimensions of 45 × 915 × 520 mm.",
+      "The Series 6 PND7B6G20I and PND7B6F20I are listed as 75 cm gas hobs, with stated dimensions of 45 × 752 × 520 mm.",
+      "Measure the countertop and check the manufacturer's cut-out dimensions; overall appliance dimensions are not the same as the cut-out size.",
+      "Confirm whether the exact model is compatible with your household LPG or PNG supply and whether any conversion or special installation is required.",
+      "Compare finish, controls, burner configuration and safety details on the official model page rather than relying on a generic range description."
+    ],
+    faqs: [
+      { question: "Where can I buy a Bosch gas stove in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. The team can help you enquire about Bosch built-in gas hobs, current pricing and availability." },
+      { question: "What Bosch gas hob widths are listed?", answer: "The current catalogue lists a 90 cm Series 4 model, PNF9B6F20I, and 75 cm Series 6 models, PND7B6G20I and PND7B6F20I. Confirm the latest specifications and availability for each model." },
+      { question: "How do I choose the correct size gas hob?", answer: "Measure the available countertop space and compare the exact appliance and cut-out dimensions in the official installation instructions. Ask for confirmation before modifying the worktop." },
+      { question: "Are Bosch gas hobs compatible with LPG and PNG?", answer: "Gas compatibility can vary by model and configuration. Confirm the exact model's preset gas type and any approved conversion requirements with Bosch documentation or an authorised service professional before installation." },
+      { question: "Can I get Bosch gas hob pricing in Cuttack?", answer: "RAJLAXMI ENTERPRISES serves customers in Bhubaneswar and Cuttack from its Bhubaneswar showroom. Enquire with the model number for the current offer price, stock and delivery details." }
+    ]
+  },
   "Washing machines": {
     heading: "Choose a Bosch washing machine with the right capacity",
     intro: "Compare front-load Bosch washing machines by household load, spin speed, wash programmes and the features you will actually use. The models listed above include 8 kg, 9 kg and 10 kg options, subject to the current catalogue.",
