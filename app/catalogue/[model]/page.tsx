@@ -30,8 +30,14 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
   const productType = product.officialUrl.includes("/gas-hobs/")
     ? "Gas Hob"
     : product.officialUrl.includes("/built-in-hoods/")
-      ? "Chimney"
-      : product.category.replace("& cooking", "appliances").replace(/s$/i, "");
+      ? "Kitchen Chimney"
+      : ({
+          "Washing machines": "Washing Machine",
+          "Refrigerators": "Refrigerator",
+          "Dishwashers": "Dishwasher",
+          "Ovens & cooking": "Cooking Appliance",
+          "Vacuum cleaners": "Vacuum Cleaner",
+        }[product.category] || "Home Appliance");
   const title = `Bosch ${product.model} ${productType} | Rajlaxmi Enterprises`;
   const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View model specifications and Bosch MRP; enquire for current offer price and availability in Cuttack too.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
