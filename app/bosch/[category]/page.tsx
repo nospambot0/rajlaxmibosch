@@ -10,7 +10,7 @@ const categoryPages = [
     category: "Washing machines",
     title: "Bosch Washing Machines in Bhubaneswar",
     intro: "Explore Bosch front-loading washing machines at RAJLAXMI ENTERPRISES in Bhubaneswar. Compare verified model details, capacities and Bosch-published MRPs, then enquire for the current offer price and local availability.",
-    localCopy: "RAJLAXMI ENTERPRISES is an independently owned authorised retailer of BOSCH HOME appliances, with a showroom in Bhubaneswar and customer coverage across Bhubaneswar and Cuttack, Odisha. Contact the team for model guidance, offer pricing, stock confirmation and delivery details.",
+    localCopy: "RAJLAXMI ENTERPRISES is a BOSCH BRAND STORE for BOSCH HOME appliances, with a showroom in Bhubaneswar and customer coverage across Bhubaneswar and Cuttack, Odisha. Contact the team for model guidance, offer pricing, stock confirmation and delivery details.",
   },
   {
     slug: "refrigerators-bhubaneswar",
@@ -24,7 +24,7 @@ const categoryPages = [
     category: "Dishwashers",
     title: "Bosch Dishwashers in Bhubaneswar",
     intro: "Compare Bosch freestanding and built-in dishwashers listed by RAJLAXMI ENTERPRISES. Explore available model details, place settings and installation formats, and enquire for current pricing and availability in Bhubaneswar and Cuttack.",
-    localCopy: "RAJLAXMI ENTERPRISES is an independently owned authorised retailer of BOSCH HOME appliances with a showroom in Bhubaneswar. Contact the team for dishwasher selection guidance, current offer prices, stock and delivery information across Bhubaneswar and Cuttack.",
+    localCopy: "RAJLAXMI ENTERPRISES is a BOSCH BRAND STORE for BOSCH HOME appliances with a showroom in Bhubaneswar. Contact the team for dishwasher selection guidance, current offer prices, stock and delivery information across Bhubaneswar and Cuttack.",
   },
   {
     slug: "ovens-cooking-bhubaneswar",
@@ -38,14 +38,14 @@ const categoryPages = [
     category: "Chimneys",
     title: "Bosch Chimneys & Cooker Hoods in Bhubaneswar",
     intro: "Explore Bosch kitchen chimneys and cooker hoods at RAJLAXMI ENTERPRISES. Compare wall-mounted and island hood designs, available widths, finishes and model specifications, then enquire for the current offer price and availability in Bhubaneswar or Cuttack.",
-    localCopy: "Looking for a Bosch kitchen chimney or cooker hood in Bhubaneswar or Cuttack? RAJLAXMI ENTERPRISES is an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Share your kitchen layout and preferred model with the team to confirm product suitability, current offer price, stock and delivery before visiting.",
+    localCopy: "Looking for a Bosch kitchen chimney or cooker hood in Bhubaneswar or Cuttack? RAJLAXMI ENTERPRISES is a BOSCH BRAND STORE with a showroom in Bhubaneswar. Share your kitchen layout and preferred model with the team to confirm product suitability, current offer price, stock and delivery before visiting.",
   },
   {
     slug: "gas-hobs-bhubaneswar",
     category: "Gas hobs",
     title: "Bosch Gas Hobs & Stoves in Bhubaneswar",
     intro: "Compare Bosch built-in gas hobs at RAJLAXMI ENTERPRISES, including Series 4 and Series 6 models listed in 75 cm and 90 cm widths. Review the model dimensions and product details, then enquire for current pricing and availability in Bhubaneswar and Cuttack.",
-    localCopy: "Searching for a Bosch gas stove, built-in gas hob or cooktop in Bhubaneswar or Cuttack? Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a Bhubaneswar showroom. Confirm the exact model, countertop cut-out, gas connection compatibility, current offer price and availability with the team before purchase.",
+    localCopy: "Searching for a Bosch gas stove, built-in gas hob or cooktop in Bhubaneswar or Cuttack? Contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a Bhubaneswar showroom. Confirm the exact model, countertop cut-out, gas connection compatibility, current offer price and availability with the team before purchase.",
   },
   {
     slug: "vacuum-cleaners-bhubaneswar",
@@ -68,7 +68,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       "Ask RAJLAXMI ENTERPRISES to confirm current price, stock and whether the model can be viewed at the Bhubaneswar showroom."
     ],
     faqs: [
-      { question: "Where can I buy a Bosch chimney in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery." },
+      { question: "Where can I buy a Bosch chimney in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery." },
       { question: "Does the Bosch chimney range include wall-mounted and island models?", answer: "The current catalogue includes a wall-mounted cooker hood model, DWK98IJ60I, and island cooker hood models DIB098G50I and DIB128G50I. Check each product page for exact dimensions and installation details." },
       { question: "What width Bosch chimney should I choose?", answer: "The listed island cooker hood models include 90 cm and 120 cm widths. Choose only after measuring the cooktop area and checking the exact installation dimensions and manufacturer guidance." },
       { question: "Can I enquire about Bosch chimney price in Cuttack?", answer: "Yes. RAJLAXMI ENTERPRISES is based in Bhubaneswar and serves customers in Cuttack too. Enquire with the exact model number for current offer pricing, stock and delivery details." },
@@ -86,7 +86,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       "Compare finish, controls, burner configuration and safety details on the official model page rather than relying on a generic range description."
     ],
     faqs: [
-      { question: "Where can I buy a Bosch gas stove in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. The team can help you enquire about Bosch built-in gas hobs, current pricing and availability." },
+      { question: "Where can I buy a Bosch gas stove in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. The team can help you enquire about Bosch built-in gas hobs, current pricing and availability." },
       { question: "What Bosch gas hob widths are listed?", answer: "The current catalogue lists a 90 cm Series 4 model, PNF9B6F20I, and 75 cm Series 6 models, PND7B6G20I and PND7B6F20I. Confirm the latest specifications and availability for each model." },
       { question: "How do I choose the correct size gas hob?", answer: "Measure the available countertop space and compare the exact appliance and cut-out dimensions in the official installation instructions. Ask for confirmation before modifying the worktop." },
       { question: "Are Bosch gas hobs compatible with LPG and PNG?", answer: "Gas compatibility can vary by model and configuration. Confirm the exact model's preset gas type and any approved conversion requirements with Bosch documentation or an authorised service professional before installation." },
@@ -103,7 +103,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       "Compare spin speed, dimensions, Reload, Anti Stain and SpeedPerfect across the individual model specifications"
     ],
     faqs: [
-      { question: "Where can I buy Bosch washing machines in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery before visiting." },
+      { question: "Where can I buy Bosch washing machines in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery before visiting." },
       { question: "Which Bosch washing machine capacity should I choose?", answer: "The catalogue includes 8 kg, 9 kg and 10 kg front-loading options. Compare your usual laundry load and the dimensions of the installation space; the product pages list model-specific specifications." },
       { question: "Can I get the current price of a Bosch washing machine in Bhubaneswar?", answer: "Verified Bosch-published MRP is shown where available. RAJLAXMI ENTERPRISES confirms its current offer price, stock and delivery details directly on enquiry." },
       { question: "Do you serve Cuttack for Bosch washing machine enquiries?", answer: "Yes. RAJLAXMI ENTERPRISES is based in Bhubaneswar and serves customers in both Bhubaneswar and Cuttack. Confirm delivery and availability for your location with the team." }
@@ -119,7 +119,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       "Confirm the exact model, stock and delivery before arranging a visit"
     ],
     faqs: [
-      { question: "Where can I buy Bosch refrigerators in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a Bhubaneswar showroom serving Bhubaneswar and Cuttack." },
+      { question: "Where can I buy Bosch refrigerators in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a Bhubaneswar showroom serving Bhubaneswar and Cuttack." },
       { question: "Are Bosch refrigerator prices shown online?", answer: "The catalogue displays Bosch-published MRP where verified. Contact RAJLAXMI ENTERPRISES for the current offer price, availability and delivery details." },
       { question: "Can I check refrigerator availability before visiting?", answer: "Yes. Contact the team with the Bosch model number to confirm stock and whether the model is available to view at the showroom." }
     ]
@@ -134,7 +134,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       "Ask the retailer about installation support and local availability for the exact model"
     ],
     faqs: [
-      { question: "Where can I buy Bosch dishwashers in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, an independently owned authorised BOSCH HOME retailer with a showroom in Bhubaneswar and service coverage for Bhubaneswar and Cuttack." },
+      { question: "Where can I buy Bosch dishwashers in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar and service coverage for Bhubaneswar and Cuttack." },
       { question: "What is the difference between freestanding and built-in Bosch dishwashers?", answer: "Freestanding dishwashers are designed to stand independently, while fully integrated and semi-integrated models are intended for fitted-kitchen cabinetry. Check each model's installation details before choosing." },
       { question: "How can I confirm Bosch dishwasher price and availability?", answer: "Use the model details on this page and enquire with RAJLAXMI ENTERPRISES for the current offer price, stock and delivery information." }
     ]
@@ -251,7 +251,7 @@ export default async function BoschCategoryPage({
       />
       <div className="catalogue-topline">
         <a className="catalogue-back" href="/">← RAJLAXMI ENTERPRISES</a>
-        <span>INDEPENDENTLY OWNED AUTHORISED BOSCH HOME RETAILER</span>
+        <span>BOSCH BRAND STORE</span>
       </div>
       <section className="catalogue-hero">
         <p className="eyebrow"><span className="eyebrow-line" /> BOSCH HOME · {page.category.toUpperCase()}</p>
