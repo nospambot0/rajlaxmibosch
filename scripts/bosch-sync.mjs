@@ -31,7 +31,7 @@ function modelFromUrl(raw) {
 }
 
 function priceFromText(text) {
-  const m = text.match(/MRP\s*₹\s*([\d,]+)(?:\.\d{2})?/i) || text.match(/₹\s*([\d,]+)(?:\.\d{2})?/);
+  const m = text.match(/MRP\s*[:：]?\s*₹\s*([\d,]+)(?:\.\d{2})?/i);
   if (!m) return null;
   const value = Number(m[1].replace(/,/g, ""));
   return Number.isFinite(value) && value > 0 ? value : null;
@@ -159,15 +159,15 @@ async function main() {
           autoProduct.manufacturerMrpCheckedAt = date;
         }
       }
-      const recordPattern = new RegExp("(\\\\{[^}]*?model\\\\s*:\\\\s*\\\\\\" + model + "\\\\\"[\\\\s\\\\S]*?manufacturerMrp\\\\s*:\\\\s*)(?:\\\\d+|null)", "m");
+      const recordPattern = new RegExp('(\\{[\\s\\S]*?model\\s*:\\s*"' + model + '"[\\s\\S]*?manufacturerMrp\\s*:\\s*)(?:\\d+|null)', "m");
       const match = curatedText.match(recordPattern);
       if (match) {
         const replacement = match[1] + update.mrp;
         if (match[0] !== replacement) pricesUpdated++;
         curatedText = curatedText.replace(recordPattern, replacement);
-        const sourcePattern = new RegExp("(model\\\\s*:\\\\s*\\\\\\" + model + "\\\\\"[\\\\s\\\\S]*?manufacturerMrpSourceUrl\\\\s*:\\\\s*)\\\\\\"[^\\\\\\"\\\\n]*\\\\\\"");
-        const checkedPattern = new RegExp("(model\\\\s*:\\\\s*\\\\\\" + model + "\\\\\"[\\\\s\\\\S]*?manufacturerMrpCheckedAt\\\\s*:\\\\s*)\\\\\\"[^\\\\\\"\\\\n]*\\\\\\"");
-        curatedText = curatedText.replace(sourcePattern, `$1"${update.url}"`).replace(checkedPattern, `$1"${date}"`);
+        const sourcePattern = new RegExp('(model\\s*:\\s*"' + model + '"[\\s\\S]*?manufacturerMrpSourceUrl\\s*:\\s*)"[^"]*"');
+        const checkedPattern = new RegExp('(model\\s*:\\s*"' + model + '"[\\s\\S]*?manufacturerMrpCheckedAt\\s*:\\s*)"[^"]*"');
+        curatedText = curatedText.replace(sourcePattern, '$1"' + update.url + '"').replace(checkedPattern, '$1"' + date + '"');
       }
     }
 
