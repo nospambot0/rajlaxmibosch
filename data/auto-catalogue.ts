@@ -2640,5 +2640,416 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
+  },
+  {
+    "id": "mp8515a1ki",
+    "name": "Mixer Grinder PureMixx Plus 800 W Dark grey metallicMP8515A1KI4.1 (16)",
+    "model": "MP8515A1KI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder PureMixx Plus 800 W Dark grey metallicMP8515A1KI4.1 (16). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/28121976_MP8514A1KI_MP8515A1KI_Detail_Lock_System_V1_packaging_def.webp",
+    "imageAlt": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallicMP8515A1KI4.1 (16)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
+    "highlights": [
+      "Connection rating: 800 W",
+      "Capacity: 2.0 l",
+      "Main colour of product: Black",
+      "Net weight: 5.5 kg"
+    ],
+    "specs": [
+      {
+        "label": "Connection rating",
+        "value": "800 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "2.0 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.5 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 16475,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8856bin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8856BIN4.2 (34)",
+    "model": "MGM8856BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8856BIN4.2 (34). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/22226352_MGM8856BIN_MG_Motor_Coupler_Heavy_Duty_v02_F39_def.webp",
+    "imageAlt": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8856BIN4.2 (34)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8856BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 13496,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8856BIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8842din",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W BlueMGM8842DIN4.5 (36)",
+    "model": "MGM8842DIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W BlueMGM8842DIN4.5 (36). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02713000_BO_U_16_other_TrueMixx_MGM8842MIN_picture_nKF_example_blender_blade_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W BlueMGM8842DIN4.5 (36)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Dark blue",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark blue"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 12686,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8842gin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 WMGM8842GIN3.6 (28)",
+    "model": "MGM8842GIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 WMGM8842GIN3.6 (28). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/15810587_BO_U_16_other_TrueMixx_Pro_MGM8842GIN_picture_KF1_front_ENG_010720_def.webp",
+    "imageAlt": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 WMGM8842GIN3.6 (28)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black grey",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black grey"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 12686,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8842bin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842BIN4.3 (8)",
+    "model": "MGM8842BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842BIN4.3 (8). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842BIN4.3 (8)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11975,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8842min",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842MIN4.0 (315)",
+    "model": "MGM8842MIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842MIN4.0 (315). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8842MIN4.0 (315)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11975,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8844bin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8844BIN4.6 (7)",
+    "model": "MGM8844BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8844BIN4.6 (7). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8844BIN4.6 (7)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11498,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8836bin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8836BIN3.3 (3)",
+    "model": "MGM8836BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8836BIN3.3 (3). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/26275967_MGM8836BIN_TrueMixxPro_MainUnit_FRONTAL_F39_def.webp",
+    "imageAlt": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallicMGM8836BIN3.3 (3)",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11399,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
   }
 ];
