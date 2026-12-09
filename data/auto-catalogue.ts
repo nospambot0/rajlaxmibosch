@@ -906,7 +906,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 148990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -970,7 +970,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 145990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1094,7 +1094,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 98490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1146,7 +1146,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 83990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1210,7 +1210,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 79990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1274,7 +1274,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 78990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1326,7 +1326,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 75990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1589,7 +1589,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 65490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1636,7 +1636,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 58990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1683,7 +1683,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 52990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1735,7 +1735,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 41990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-08",
+    "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3044,6 +3044,58 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11399,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dwkf68g60i",
+    "name": "Series 4 Wall-Mounted Cooker Hood 60 cm BlackDWKF68G60I0.0 (0)",
+    "model": "DWKF68G60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Series 4 Wall-Mounted Cooker Hood 60 cm BlackDWKF68G60I0.0 (0). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/19424625_DWKF68G60I_PGA3_def.webp",
+    "imageAlt": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm BlackDWKF68G60I0.0 (0)",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 60 cm",
+      "Dimensions: Width of the appliance",
+      "Net weight: 21.3 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "60 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Width of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "21.3 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 38490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
     "manufacturerMrpCheckedAt": "2026-12-09",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
