@@ -98,6 +98,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
   const product = findProduct(model);
   if (!product) notFound();
 
+  const isCtn29 = product.model.toUpperCase() === "CTN29S21VI";
   const galleryImages = await getBoschGallery(product);
   const verifiedSpecs = product.specs.length ? product.specs : [
     { label: "Appliance type", value: product.name },
