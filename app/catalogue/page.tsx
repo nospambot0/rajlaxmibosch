@@ -5,7 +5,7 @@ const siteUrl = "https://rajlaxmibosch.com";
 
 export const metadata: Metadata = {
   title: { absolute: "Bosch Home Appliances Catalogue | RAJLAXMI ENTERPRISES" },
-  description: "Browse Bosch washing machines, refrigerators, dishwashers, chimneys, gas hobs and cooking appliances at RAJLAXMI ENTERPRISES in Bhubaneswar, Odisha. Compare model details and verified Bosch MRP; enquire for current offers and availability in Bhubaneswar and Cuttack.",
+  description: "Explore Bosch appliances at Rajlaxmi Enterprises, Bhubaneswar. Compare models and verified MRP; enquire for current offers and availability in Cuttack.",
   alternates: { canonical: "/catalogue" },
   keywords: [
     "Bosch appliances catalogue Odisha",

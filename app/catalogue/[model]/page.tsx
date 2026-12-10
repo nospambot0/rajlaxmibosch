@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
           "Vacuum cleaners": "Vacuum Cleaner",
         }[product.category] || "Home Appliance");
   const title = `Bosch ${product.model} ${productType} | Rajlaxmi Enterprises`;
-  const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View model specifications and Bosch MRP; enquire for current offer price and availability in Cuttack too.`;
+  const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View specifications and MRP; enquire for offers and Cuttack delivery.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
