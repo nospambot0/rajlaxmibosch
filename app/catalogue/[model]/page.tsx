@@ -8,8 +8,8 @@ const siteUrl = "https://rajlaxmibosch.com";
 const specSections = [
  {title:"General",test:(s:string)=>!/(dimension|size|weight|cool|refriger|freez|connect|wifi|wi-fi|bluetooth|app|home.?connect|feature|function|technology|programme|program|mode)/i.test(s)},
  {title:"Size and weight",test:(s:string)=>/(dimension|size|weight|height|width|depth)/i.test(s)},
- {title:"Specific Features",test:(s:string)=>/(feature|function|technology|programme|program|mode)/i.test(s)},
- {title:"Cooling",test:(s:string)=>/(cool|refriger|freshness|temperature)/i.test(s)},
+ {title:"Specific Features",test:(s:string)=>/(feature|function|technology|programme|program|mode|compressor|cool.?extend|vario.?zone|super.?cooling|super.?freezing|no.?frost)/i.test(s)},
+ {title:"Cooling",test:(s:string)=>/(cool|refriger|freshness|temperature|compressor)/i.test(s)},
  {title:"Freezing",test:(s:string)=>/(freez|freezer)/i.test(s)},
  {title:"Connectivity",test:(s:string)=>/(connect|wifi|wi-fi|bluetooth|app|home.?connect)/i.test(s)},
 ];
@@ -40,10 +40,10 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
         }[product.category] || "Home Appliance");
   const isCtn29 = product.model.toUpperCase() === "CTN29S21VI";
   const title = isCtn29
-    ? "Bosch CTN29S21VI Refrigerator Price in Bhubaneswar | Rajlaxmi Bosch"
+    ? "Bosch CTN29S21VI Refrigerator | Bhubaneswar | Rajlaxmi"
     : `Bosch ${product.model} ${productType} | Rajlaxmi Enterprises`;
   const description = isCtn29
-    ? "Explore Bosch CTN29S21VI Series 4 264L top-freezer refrigerator. Check verified specifications and ₹48,040 MRP; enquire with Rajlaxmi Bosch for local offers and availability in Bhubaneswar and Cuttack."
+    ? "Bosch CTN29S21VI 264L refrigerator: verified specs and ₹48,040 MRP. Enquire with Rajlaxmi Bosch for offers and delivery in Bhubaneswar & Cuttack."
     : `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View specifications and MRP; enquire for offers and Cuttack delivery.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
