@@ -38,13 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
           "Ovens & cooking": "Cooking Appliance",
           "Vacuum cleaners": "Vacuum Cleaner",
         }[product.category] || "Home Appliance");
-  const isCtn29 = product.model.toUpperCase() === "CTN29S21VI";
-  const title = isCtn29
-    ? "Bosch CTN29S21VI Refrigerator | Bhubaneswar | Rajlaxmi"
-    : `Bosch ${product.model} ${productType} | Rajlaxmi Enterprises`;
-  const description = isCtn29
-    ? "Bosch CTN29S21VI 264L refrigerator: verified specs and ₹48,040 MRP. Enquire with Rajlaxmi Bosch for offers and delivery in Bhubaneswar & Cuttack."
-    : `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. View specifications and MRP; enquire for offers and Cuttack delivery.`;
+  const title = `Bosch ${product.model} ${productType} | Bhubaneswar & Cuttack | Rajlaxmi`;
+  const description = `Explore Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Bosch. Check official model specifications${product.manufacturerMrp != null ? ` and Bosch MRP ${formatRupees(product.manufacturerMrp)}` : ""}. Enquire for current offers and availability in Bhubaneswar & Cuttack.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -98,7 +93,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
   const product = findProduct(model);
   if (!product) notFound();
 
-  const isCtn29 = product.model.toUpperCase() === "CTN29S21VI";
   const galleryImages = await getBoschGallery(product);
   const verifiedSpecs = product.specs.length ? product.specs : [
     { label: "Appliance type", value: product.name },
@@ -177,13 +171,11 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
             <div><span>Series</span><strong>{product.series}</strong></div>
             <div><span>Product category</span><strong>{product.category}</strong></div>
           </section>
-          {isCtn29 && (
-            <section className="product-local-buying-note" aria-label="Local Bosch refrigerator information">
-              <h2>Buy Bosch CTN29S21VI in Bhubaneswar &amp; Cuttack</h2>
-              <p>Looking for the Bosch Series 4 CTN29S21VI top-freezer refrigerator? Rajlaxmi Enterprises helps customers compare the model's capacity, dimensions, cooling features and installation requirements before purchase. Contact our Bhubaneswar showroom to enquire about the current offer, stock and delivery to Bhubaneswar or Cuttack.</p>
-              <p><strong>Official Bosch MRP: ₹48,040.</strong> Rajlaxmi offer price and local availability are confirmed on enquiry.</p>
-            </section>
-          )}
+          <section className="product-local-buying-note" aria-label={`Local buying information for Bosch ${product.model}`}>
+            <h2>Buy Bosch {product.model} in Bhubaneswar &amp; Cuttack</h2>
+            <p>Explore the Bosch {product.series} {product.category.toLowerCase()} at Rajlaxmi Bosch. Review the model-specific features, dimensions and technical details published by Bosch before choosing the appliance. Our Bhubaneswar showroom can help with product comparisons, installation questions and local delivery enquiries.</p>
+            <p><strong>Bosch India MRP: {product.manufacturerMrp != null ? formatRupees(product.manufacturerMrp) : "MRP on enquiry"}.</strong> Contact Rajlaxmi Enterprises for the current offer price, stock status and delivery availability in Bhubaneswar or Cuttack.</p>
+          </section>
           <section className="product-detail-feature-section" aria-labelledby="product-features-title">
             <h2 id="product-features-title">Key features of Bosch {product.model}</h2>
             <ul className="product-highlights product-detail-highlights">{product.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
@@ -317,20 +309,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
         ) : <p className="product-data-note">More related models will appear as the verified catalogue expands.</p>}
       </section>
 
-{isCtn29 && (
-        <section className="product-model-faq" aria-labelledby="ctn29-faq-title">
-          <p className="eyebrow"><span className="eyebrow-line" /> MODEL INFORMATION</p>
-          <h2 id="ctn29-faq-title">Bosch CTN29S21VI – common questions</h2>
-          <div className="product-model-faq-list">
-            <article><h3>What is the capacity of Bosch CTN29S21VI?</h3><p>Bosch lists a total net capacity of 264 litres and a gross capacity of 290 litres.</p></article>
-            <article><h3>What are the dimensions of this refrigerator?</h3><p>The appliance measures 1680 × 605 × 660 mm (height × width × depth), according to Bosch's published specifications.</p></article>
-            <article><h3>Does CTN29S21VI have frost-free cooling?</h3><p>Yes. Bosch lists Total No Frost, SuperCooling and SuperFreezing for this model.</p></article>
-            <article><h3>What is the Bosch MRP of CTN29S21VI?</h3><p>The Bosch India product page lists an MRP of ₹48,040. Contact Rajlaxmi Enterprises for the current offer price and local availability.</p></article>
-            <article><h3>Can I enquire from Bhubaneswar or Cuttack?</h3><p>Yes. Contact Rajlaxmi Enterprises in Bhubaneswar to enquire about stock, offer price and delivery availability in Bhubaneswar and Cuttack.</p></article>
-          </div>
-          <p className="product-source-note">Specifications and MRP checked against the official Bosch India product page on 10 December 2026. Product features and prices may change; confirm before purchase.</p>
-        </section>
-      )}
+<section className="product-model-faq" aria-labelledby="product-model-faq-title">
+        <p className="eyebrow"><span className="eyebrow-line" /> MODEL INFORMATION</p>
+        <h2 id="product-model-faq-title">Bosch {product.model} – common questions</h2>
+        <div className="product-model-faq-list">
+          <article><h3>What type of appliance is Bosch {product.model}?</h3><p>It is a {product.series} {product.name.toLowerCase()} in the {product.category.toLowerCase()} category. Refer to the official Bosch product information for the model's intended use and compatibility.</p></article>
+          <article><h3>What are the key features of this model?</h3><p>{product.highlights.length ? product.highlights.join("; ") + "." : "Review the verified model specifications shown above and the official Bosch product page."}</p></article>
+          <article><h3>Where can I check the technical specifications?</h3><p>The specifications on this page are referenced from the Bosch India product catalogue for model {product.model}. {verifiedSpecs.slice(0,4).map((spec) => spec.label + ": " + spec.value).join("; ")}.</p></article>
+          <article><h3>What is the Bosch MRP for {product.model}?</h3><p>{product.manufacturerMrp != null ? `The Bosch India catalogue lists an MRP of ${formatRupees(product.manufacturerMrp)}.` : "A verified manufacturer MRP is not currently available in this catalogue record. Please enquire for the latest MRP."} Rajlaxmi's current offer price is available on enquiry.</p></article>
+          <article><h3>Can I buy this Bosch appliance in Bhubaneswar or Cuttack?</h3><p>Contact Rajlaxmi Enterprises, Bosch Brand Store in Bhubaneswar, to check current stock, offer price, delivery options and installation guidance for Bhubaneswar and Cuttack.</p></article>
+        </div>
+        <p className="product-source-note">Product details are referenced from Bosch Home Appliances India. Catalogue record last checked: {product.sourceChecked}. Specifications, MRP and availability can change; confirm before purchase.</p>
+      </section>
             <section className="product-warranty-note"><div><p className="eyebrow">BOSCH MANUFACTURER WARRANTY</p><h2>Warranty coverage, clearly explained.</h2><p>Warranty duration and covered components depend on the appliance category and, in some cases, the exact model. Confirm coverage against the product warranty card and Bosch’s current terms.</p></div><a className="text-link" href="/warranty">View Bosch warranty information →</a></section>
       <footer className="catalogue-footer"><a href="/">rajlaxmi<span>.</span> ENTERPRISES</a><span>Bosch Brand Store · Serving Bhubaneswar & Cuttack</span><div className="catalogue-footer-links"><a href="/terms">Terms &amp; Conditions</a><a href="/warranty">Warranty Information</a><a href={product.officialUrl} target="_blank" rel="noreferrer">Official Bosch details ↗</a></div></footer>
     </main>
