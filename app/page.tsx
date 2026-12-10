@@ -133,7 +133,7 @@ export default function HomePage() {
       <section className="location-section" id="about">
         <div className="location-inner">
           <div><p className="eyebrow"><span className="eyebrow-line" /> ROOTED IN ODISHA</p><h2>Your home.<br /><em>Our neighbourhood.</em></h2></div>
-          <div className="location-copy"><p>Visit Rajlaxmi Enterprises in Bhubaneswar for a more personal way to explore Bosch home appliances. We serve customers in Bhubaneswar and Cuttack.</p><a className="button button-light" href="#contact">Connect with Rajlaxmi <span aria-hidden="true">↗</span></a></div>
+          <div className="location-copy"><p>Visit Rajlaxmi Enterprises in Bhubaneswar for a more personal way to explore Bosch home appliances. We serve customers in Bhubaneswar and Cuttack.</p><a className="button button-light" href="#contact">Connect with Rajlaxmi <span aria-hidden="true">↗</span></a><a className="text-link" href="/bosch-appliances-cuttack">Explore Bosch appliances in Cuttack <span aria-hidden="true">→</span></a></div>
           <div className="location-city"><span>BHUBANESWAR</span><i /> <span>CUTTACK</span><i /> <span>ODISHA</span></div>
         </div>
       </section>
