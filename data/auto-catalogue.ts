@@ -460,9 +460,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 89190,
+    "manufacturerMrp": 91490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -516,9 +516,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 75790,
+    "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -568,9 +568,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 74790,
+    "manufacturerMrp": 76690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -624,9 +624,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 79890,
+    "manufacturerMrp": 81890,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -676,9 +676,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 69690,
+    "manufacturerMrp": 71490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -732,9 +732,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 75790,
+    "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -788,9 +788,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 67590,
+    "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -840,9 +840,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-02",
-    "manufacturerMrp": 67590,
+    "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
-    "manufacturerMrpCheckedAt": "2026-12-02",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1376,9 +1376,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-04",
-    "manufacturerMrp": 67590,
+    "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1432,9 +1432,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-04",
-    "manufacturerMrp": 70690,
+    "manufacturerMrp": 72490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1484,9 +1484,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-04",
-    "manufacturerMrp": 66590,
+    "manufacturerMrp": 68290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3508,6 +3508,62 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 60290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
     "manufacturerMrpCheckedAt": "2026-12-12",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga242irin",
+    "name": "Series 6 washing machine, front loader 9 kg , Cast iron greyWGA242IRIN4.0 (1)",
+    "model": "WGA242IRIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Series 6 washing machine, front loader 9 kg , Cast iron greyWGA242IRIN4.0 (1). Explore verified model specifications and enquire with Rajlaxmi Bosch Brand Store for current price and availability.",
+    "image": "https://media3.bsh-group.com/Product_Shots/28305302_WGA242IRIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg , Cast iron greyWGA242IRIN4.0 (1)",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Main colour of product: Cast iron grey",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Cast iron grey"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-13",
+    "manufacturerMrp": 70490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
+    "manufacturerMrpCheckedAt": "2026-12-13",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
