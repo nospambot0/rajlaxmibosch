@@ -462,7 +462,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 91490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -518,7 +518,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -570,7 +570,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 76690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -626,7 +626,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 81890,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -678,7 +678,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 71490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -734,7 +734,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -790,7 +790,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -842,7 +842,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1378,7 +1378,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1434,7 +1434,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 72490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1486,7 +1486,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 68290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1540,9 +1540,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-04",
-    "manufacturerMrp": 68690,
+    "manufacturerMrp": 70490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
-    "manufacturerMrpCheckedAt": "2026-12-04",
+    "manufacturerMrpCheckedAt": "2026-12-14",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
