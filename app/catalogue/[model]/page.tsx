@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
           "Ovens & cooking": "Cooking Appliance",
           "Vacuum cleaners": "Vacuum Cleaner",
         }[product.category] || "Home Appliance");
-  const title = `Bosch ${product.model} ${productType} | Bhubaneswar & Cuttack | Rajlaxmi`;
-  const description = `Explore Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Bosch. Check official model specifications${product.manufacturerMrp != null ? ` and Bosch MRP ${formatRupees(product.manufacturerMrp)}` : ""}. Enquire for current offers and availability in Bhubaneswar & Cuttack.`;
+  const title = `Bosch ${product.model} ${productType} | Rajlaxmi`;
+  const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Bosch, Bhubaneswar. View model specifications and MRP; enquire for current offers and Cuttack delivery.`;
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -122,7 +122,13 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
     ? { href: "/bosch/gas-hobs-bhubaneswar", label: "Explore Bosch gas hobs and gas stoves in Bhubaneswar & Cuttack" }
     : product.officialUrl.includes("/built-in-hoods/")
       ? { href: "/bosch/chimneys-bhubaneswar", label: "Explore Bosch kitchen chimneys and cooker hoods in Bhubaneswar & Cuttack" }
-      : null;
+      : ({
+          "Washing machines": { href: "/bosch/washing-machines-bhubaneswar", label: "Explore Bosch washing machines in Bhubaneswar & Cuttack" },
+          "Refrigerators": { href: "/bosch/refrigerators-bhubaneswar", label: "Explore Bosch refrigerators in Bhubaneswar & Cuttack" },
+          "Dishwashers": { href: "/bosch/dishwashers-bhubaneswar", label: "Explore Bosch dishwashers in Bhubaneswar & Cuttack" },
+          "Ovens & cooking": { href: "/bosch/ovens-cooking-bhubaneswar", label: "Explore Bosch ovens and cooking appliances in Bhubaneswar & Cuttack" },
+          "Vacuum cleaners": { href: "/bosch/vacuum-cleaners-bhubaneswar", label: "Explore Bosch vacuum cleaners in Bhubaneswar & Cuttack" },
+        }[product.category] || null);
 
   const productUrl = `${siteUrl}/catalogue/${product.model.toLowerCase()}`;
   const structuredData = [
