@@ -139,6 +139,40 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
       { question: "How can I confirm Bosch dishwasher price and availability?", answer: "Use the model details on this page and enquire with RAJLAXMI ENTERPRISES for the current offer price, stock and delivery information." }
     ]
   }
+  ,
+  "Ovens & cooking": {
+    heading: "Compare Bosch ovens and cooking appliances by the job they do",
+    intro: "The cooking category can include built-in ovens and microwaves with different installation formats and functions. Start by identifying whether you need a conventional oven, a microwave or a combination of cooking functions, then compare the exact model's cavity capacity, dimensions, power and programmes.",
+    points: [
+      "Check whether the product is a built-in oven or a built-in microwave; these appliances serve different cooking needs.",
+      "Measure the available cabinet opening and compare it with the exact model's installation dimensions before ordering.",
+      "For microwaves, compare cavity capacity, microwave output and grill or automatic-programme functions where listed.",
+      "For ovens, review the available heating modes, cleaning method and electrical requirements in the official model documentation.",
+      "Use each product detail page for the model-specific specifications; do not assume features are shared across the Bosch range."
+    ],
+    faqs: [
+      { question: "Where can I enquire about Bosch built-in ovens in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar, for current price, stock and delivery enquiries serving Bhubaneswar and Cuttack." },
+      { question: "Are Bosch built-in ovens and microwaves the same appliance?", answer: "No. A built-in oven and a built-in microwave have different functions and installation requirements. Check the exact product type and model specifications before choosing." },
+      { question: "What should I measure before buying a built-in cooking appliance?", answer: "Measure the cabinet opening and compare it with the manufacturer's installation dimensions for the exact model. Confirm ventilation, electrical and clearance requirements from Bosch documentation before installation." }
+    ]
+  },
+  "Vacuum cleaners": {
+    heading: "Choose a Bosch vacuum cleaner for your cleaning routine",
+    intro: "Compare the vacuum cleaners listed in the catalogue by their intended format, cleaning surfaces, handling and the accessories supplied with the exact model. Product specifications and included accessories can vary, so use the individual model details rather than assuming every feature applies to the full range.",
+    points: [
+      "Check the exact vacuum type and whether it suits floors, rugs, upholstery or above-floor cleaning in your home.",
+      "Review the model's stated power, filtration and dust-container or bag details where these specifications are published.",
+      "Check which floor heads, crevice tools and other accessories are included with the exact model.",
+      "Consider storage space, cord or battery arrangements and the weight of the appliance where those details are available.",
+      "Confirm the model's current availability and warranty details with RAJLAXMI ENTERPRISES before purchase."
+    ],
+    faqs: [
+      { question: "Where can I buy Bosch vacuum cleaners in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar serving customers in Bhubaneswar and Cuttack." },
+      { question: "What should I compare when choosing a Bosch vacuum cleaner?", answer: "Compare the exact model's vacuum format, cleaning accessories, filtration, dust collection and weight where published. Match these details to the surfaces and cleaning tasks in your home." },
+      { question: "Can I confirm Bosch vacuum cleaner price and stock before visiting?", answer: "Yes. Contact RAJLAXMI ENTERPRISES with the model number to confirm current offer price, stock and delivery availability." }
+    ]
+  }
+
 };
 
 const formatRupees = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
