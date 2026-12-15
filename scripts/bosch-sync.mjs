@@ -100,9 +100,11 @@ async function readProduct(page, item, category) {
     const image =
       exactModelImages.find((url) => new RegExp(model + "_STP_D_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
       exactModelImages.find((url) => new RegExp(model + "_STP_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      exactModelImages.find((url) => new RegExp(model + "_PGA1_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      exactModelImages.find((url) => /_STP_D_def\.(?:webp|jpg|png)$/i.test(url)) ||
+      exactModelImages.find((url) => /_STP_def\.(?:webp|jpg|png)$/i.test(url)) ||
       exactModelImages[0] ||
-      meta('meta[property="og:image"]') ||
-      document.querySelector('img[src*="media3.bsh-group.com"]')?.getAttribute("src") || "";
+      "";
     const description = meta('meta[name="description"]') || meta('meta[property="og:description"]') || "";
     return { h1, image, description, text };
   });
