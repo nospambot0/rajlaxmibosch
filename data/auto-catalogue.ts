@@ -2748,7 +2748,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "https://media3.bsh-group.com/Product_Shots/MCSA02713000_BO_U_16_other_TrueMixx_MGM8842MIN_picture_nKF_example_blender_blade_ENG_290518_def.webp",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/20839438_MGM8842DIN_STP_D_def.webp",
     "imageAlt": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
     "highlights": [
