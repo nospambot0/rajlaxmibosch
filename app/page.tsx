@@ -42,7 +42,8 @@ export default function HomePage() {
           </a>
         </div>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="/catalogue">Catalogue</a>\n          <a href="/blog">Guides &amp; advice</a>
+          <a href="/catalogue">Catalogue</a>
+          <a href="/blog">Guides &amp; advice</a>
           <a href="#collections">Collections</a>
           <a href="#experience">The experience</a>
           <a href="#about">About us</a>
@@ -53,6 +54,7 @@ export default function HomePage() {
           <summary>Menu <span aria-hidden="true">⌄</span></summary>
           <nav aria-label="Mobile navigation">
             <a href="/catalogue">Catalogue</a>
+            <a href="/blog">Guides &amp; advice</a>
             <a href="/#collections">Collections</a>
             <a href="/#experience">The experience</a>
             <a href="/#about">About us</a>
