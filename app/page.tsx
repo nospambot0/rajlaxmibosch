@@ -5,13 +5,13 @@ import { catalogueProducts } from "@/data/catalogue";
 const productImage = (model: string) => catalogueProducts.find((product) => product.model === model)?.image ?? "";
 
 const categories = [
-  { number: "01", name: "Washing machines", detail: "Care for every fabric", image: productImage("WGA254ZSIN") },
-  { number: "02", name: "Refrigerators", detail: "Freshness, thoughtfully kept", image: productImage("CMC36K23VI") },
-  { number: "03", name: "Dishwashers", detail: "A smarter way to clean", image: productImage("SMS66GB01I") },
-  { number: "04", name: "Ovens & cooking", detail: "Made for inspired kitchens", image: productImage("HJG852YB0I") },
-  { number: "05", name: "Kitchen chimneys", detail: "A clearer, considered kitchen", image: productImage("DWK98IJ60I") },
-  { number: "06", name: "Gas hobs", detail: "Built around your kitchen", image: productImage("PNF9B6F20I") },
-  { number: "07", name: "Vacuum cleaners", detail: "A cleaner kind of home", image: productImage("BCS71PETIN") },
+  { number: "01", name: "Washing machines", detail: "Care for every fabric", image: productImage("WGA254ZSIN"), href: "/bosch/washing-machines-bhubaneswar" },
+  { number: "02", name: "Refrigerators", detail: "Freshness, thoughtfully kept", image: productImage("CMC36K23VI"), href: "/bosch/refrigerators-bhubaneswar" },
+  { number: "03", name: "Dishwashers", detail: "A smarter way to clean", image: productImage("SMS66GB01I"), href: "/bosch/dishwashers-bhubaneswar" },
+  { number: "04", name: "Ovens & cooking", detail: "Made for inspired kitchens", image: productImage("HJG852YB0I"), href: "/bosch/ovens-cooking-bhubaneswar" },
+  { number: "05", name: "Kitchen chimneys", detail: "A clearer, considered kitchen", image: productImage("DWK98IJ60I"), href: "/bosch/chimneys-bhubaneswar" },
+  { number: "06", name: "Gas hobs", detail: "Built around your kitchen", image: productImage("PNF9B6F20I"), href: "/bosch/gas-hobs-bhubaneswar" },
+  { number: "07", name: "Vacuum cleaners", detail: "A cleaner kind of home", image: productImage("BCS71PETIN"), href: "/bosch/vacuum-cleaners-bhubaneswar" },
 ];
 
 const highlights = [
@@ -100,7 +100,7 @@ export default function HomePage() {
         </div>
         <div className="category-grid">
           {categories.map((category) => (
-            <a className="category-card" href={category.name === "Kitchen chimneys" ? "/bosch/chimneys-bhubaneswar" : category.name === "Gas hobs" ? "/bosch/gas-hobs-bhubaneswar" : `/catalogue?category=${encodeURIComponent(category.name)}`} key={category.number}>
+            <a className="category-card" href={category.href} key={category.number}>
               <img className="category-card-image" src={category.image} alt="" loading="lazy" decoding="async" /><div className="category-card-shade" /><div className="category-card-top"><span>{category.number} / 07</span><span className="category-icon" aria-hidden="true">↗</span></div>
               <div className="category-card-bottom"><div><h3>{category.name}</h3><p>{category.detail}</p></div><span className="circle-arrow" aria-hidden="true">↗</span></div>
             </a>
