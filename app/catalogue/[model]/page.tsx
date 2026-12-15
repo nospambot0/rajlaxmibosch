@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
           "Ovens & cooking": "Cooking Appliance",
           "Vacuum cleaners": "Vacuum Cleaner",
         }[product.category] || "Home Appliance");
-  const title = `Bosch ${product.model} ${productType} | Rajlaxmi`;
-  const description = `Bosch ${product.model} ${productType.toLowerCase()} at Rajlaxmi Bosch, Bhubaneswar. View model specifications and MRP; enquire for current offers and Cuttack delivery.`;
+  const title = `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
+  const description = `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -144,13 +144,13 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
       description: product.summary,
       image: galleryImages,
       url: productUrl,
-      ...(product.retailer.offerPrice != null || product.manufacturerMrp != null
+      ...(product.retailer.offerPrice != null
         ? {
             offers: {
               "@type": "Offer",
               url: productUrl,
               priceCurrency: "INR",
-              price: product.retailer.offerPrice ?? product.manufacturerMrp,
+              price: product.retailer.offerPrice,
               seller: {
                 "@type": "Organization",
                 name: "Rajlaxmi Enterprises",
