@@ -162,8 +162,12 @@ export async function generateMetadata({
   const page = getCategory(category);
   if (!page) return { title: "Category not found" };
 
-  const title = `${page.title.replace(" in Bhubaneswar", "")} Bhubaneswar | Rajlaxmi`;
-  const description = `Bosch ${page.category.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. Serving Cuttack too. Enquire for current price and availability.`;
+  const title = page.category === "Dishwashers"
+    ? "Bosch Dishwashers in Bhubaneswar & Cuttack | Rajlaxmi"
+    : `${page.title.replace(" in Bhubaneswar", "")} Bhubaneswar | Rajlaxmi`;
+  const description = page.category === "Dishwashers"
+    ? "Compare Bosch freestanding and built-in dishwashers at Rajlaxmi Enterprises. Check models, features and verified MRP. Enquire for price in Bhubaneswar & Cuttack."
+    : `Bosch ${page.category.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. Serving Cuttack too. Enquire for current price and availability.`;
   const canonical = `/bosch/${page.slug}`;
 
   return {
