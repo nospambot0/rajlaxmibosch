@@ -91,7 +91,17 @@ async function readProduct(page, item, category) {
     const text = document.body.innerText || "";
     const meta = (selector) => document.querySelector(selector)?.getAttribute("content") || "";
     const h1 = document.querySelector("h1")?.textContent?.trim() || "";
-    const image = meta('meta[property="og:image"]') ||
+    const model = (location.pathname.split("/").filter(Boolean).at(-1) || "").toUpperCase();
+    const imageCandidates = [
+      ...[...document.querySelectorAll('a[href*="media3.bsh-group.com/Product_Shots/"]')].map((el) => el.getAttribute("href")),
+      ...[...document.querySelectorAll('img[src*="media3.bsh-group.com/Product_Shots/"], img[data-src*="media3.bsh-group.com/Product_Shots/"]')].flatMap((el) => [el.getAttribute("src"), el.getAttribute("data-src")]),
+    ].filter(Boolean).map((url) => new URL(url, location.href).href);
+    const exactModelImages = [...new Set(imageCandidates)].filter((url) => url.toUpperCase().includes(model));
+    const image =
+      exactModelImages.find((url) => new RegExp(model + "_STP_D_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      exactModelImages.find((url) => new RegExp(model + "_STP_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      exactModelImages[0] ||
+      meta('meta[property="og:image"]') ||
       document.querySelector('img[src*="media3.bsh-group.com"]')?.getAttribute("src") || "";
     const description = meta('meta[name="description"]') || meta('meta[property="og:description"]') || "";
     return { h1, image, description, text };
