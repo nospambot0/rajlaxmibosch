@@ -77,7 +77,14 @@ async function getBoschGallery(product: (typeof catalogueProducts)[number]) {
     const matches = [...html.matchAll(/https?:\\?\/\\?\/media3\.bsh-group\.com\\?\/Product_Shots\\?\/5120x\\?\/[^"'<>]+?\.(?:webp|jpg|png)/gi)]
       .map((match) => match[0].replace(/\\/g, "/").replace(/&amp;/g, "&"));
     const gallery = [...new Set(matches)].filter((url) => url.includes(product.model));
-    const primary = gallery.find((url) => /_STP_def\.(?:webp|jpg|png)$/i.test(url)) || product.image;
+    // Bosch sometimes names the pack-shot image with the suffix _STP_D_def.
+    // Prefer the exact model's main pack shot over an unrelated OG/example image.
+    const primary =
+      gallery.find((url) => new RegExp(product.model + "_STP_D_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      gallery.find((url) => new RegExp(product.model + "_STP_def\\.(?:webp|jpg|png)$", "i").test(url)) ||
+      gallery.find((url) => /_STP_D_def\.(?:webp|jpg|png)$/i.test(url)) ||
+      gallery.find((url) => /_STP_def\.(?:webp|jpg|png)$/i.test(url)) ||
+      product.image;
     return [primary, ...gallery.filter((url) => url !== primary)];
   } catch {
     return [product.image];
