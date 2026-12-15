@@ -103,6 +103,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
   const dimensionAndCapacitySpecs = verifiedSpecs.filter((spec) =>
     /(dimension|size|weight|height|width|depth|capacity|volume|place settings|load)/i.test(spec.label)
   );
+  const modelAtAGlance = verifiedSpecs
+    .filter((spec) => spec.label && spec.value && !/^(not applicable|n\/a)$/i.test(spec.value.trim()))
+    .slice(0, 5);
+  const modelBuyingFocus: Record<string, string> = {
+    "Washing machines": "Compare this model's stated load capacity, spin speed and installation dimensions with your regular laundry volume and available space.",
+    "Refrigerators": "Check this model's dimensions, cooling system and compressor details against your kitchen space, storage needs and ventilation clearances.",
+    "Dishwashers": "Confirm this model's installation format, width, place settings and water connection requirements before planning a kitchen installation.",
+    "Ovens & cooking": "Confirm this appliance's exact type, cavity capacity, cooking functions and cabinet dimensions before planning a built-in installation.",
+    "Vacuum cleaners": "Compare this model's cleaning format, stated power, filtration and included accessories with the floor surfaces and cleaning tasks in your home."
+  };
+  const buyingFocus = modelBuyingFocus[product.category] || "Compare the exact model specifications, dimensions and included features with your installation space and intended use.";
+
   const energySpecs = verifiedSpecs.filter((spec) =>
     /(energy|star rating|efficien|consumption|kwh|electricity)/i.test(spec.label)
   );
@@ -200,6 +212,17 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
           <section className="product-detail-feature-section" aria-labelledby="product-features-title">
             <h2 id="product-features-title">Key features of Bosch {product.model}</h2>
             <ul className="product-highlights product-detail-highlights">{product.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
+          </section>
+          <section className="product-detail-feature-section" aria-labelledby="model-at-a-glance-title">
+            <h2 id="model-at-a-glance-title">Bosch {product.model}: model details at a glance</h2>
+            <p>{buyingFocus}</p>
+            {modelAtAGlance.length ? (
+              <dl className="product-extra-spec-grid">
+                {modelAtAGlance.map((spec) => <div key={spec.label}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
+              </dl>
+            ) : (
+              <p>Detailed values for this model are not yet available in the verified catalogue record. Please check the official Bosch product information before purchase.</p>
+            )}
           </section>
           <section className="detail-pricing" aria-label="Product pricing">
             <div className="detail-price-row"><span>Bosch MRP</span><strong>{product.manufacturerMrp != null ? formatRupees(product.manufacturerMrp) : "MRP on enquiry"}</strong></div>
