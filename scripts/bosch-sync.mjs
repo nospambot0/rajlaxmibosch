@@ -67,7 +67,7 @@ async function collectSpecs(page) {
 }
 
 function cleanProductName(model, rawName) {
-  let name = String(rawName || "").replace(new RegExp(model + "(?:\d+(?:\.\d+)?\s*\(\d+\))?$", "i"), "").trim();
+  let name = String(rawName || "").replace(new RegExp(model + "(?:\\d+(?:\\.\\d+)?\\s*\\(\\d+\\))?$", "i"), "").trim();
   name = name.replace(/^(Series\s*\d+)\s+Bosch\s+/i, "$1 ");
   name = name.replace(/\s+/g, " ").replace(/\s+,/g, ",").replace(/[,;:\s-]+$/, "").trim();
   return name || rawName;
