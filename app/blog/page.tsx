@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { blogArticles } from "./blog-data";
 
+// Ensure the journal landing page is emitted as a static route by Next.js/Vercel.
+export const dynamic = "force-static";
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: { absolute: "Bosch Appliance Guides & Buying Advice | Rajlaxmi Enterprises" },
   description: "Detailed Bosch appliance buying guides, comparisons and local advice for customers in Bhubaneswar and Cuttack, Odisha.",
