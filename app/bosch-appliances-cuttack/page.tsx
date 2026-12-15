@@ -22,6 +22,8 @@ const categories = [
   { label: "Washing machines", href: "/bosch/washing-machines-bhubaneswar", text: "Compare front-load models, capacities and product specifications." },
   { label: "Refrigerators", href: "/bosch/refrigerators-bhubaneswar", text: "Review refrigerator models, dimensions and available product features." },
   { label: "Dishwashers", href: "/bosch/dishwashers-bhubaneswar", text: "Explore freestanding and built-in dishwasher options." },
+  { label: "Ovens & cooking appliances", href: "/bosch/ovens-cooking-bhubaneswar", text: "Explore Bosch ovens and cooking appliances, model details and verified MRP information." },
+  { label: "Vacuum cleaners", href: "/bosch/vacuum-cleaners-bhubaneswar", text: "Compare Bosch vacuum cleaner models and enquire about local availability." },
 ];
 
 export default function CuttackBoschAppliancesPage() {
