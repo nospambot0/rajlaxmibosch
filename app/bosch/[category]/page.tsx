@@ -196,16 +196,39 @@ export async function generateMetadata({
   const page = getCategory(category);
   if (!page) return { title: "Category not found" };
 
-  const title = page.category === "Dishwashers"
-    ? "Bosch Dishwashers in Bhubaneswar & Cuttack | Rajlaxmi"
-    : page.category === "Chimneys"
-      ? "Bosch Chimneys in Bhubaneswar & Cuttack | Rajlaxmi"
-      : `${page.title.replace(" in Bhubaneswar", "")} Bhubaneswar | Rajlaxmi`;
-  const description = page.category === "Dishwashers"
-    ? "Compare Bosch freestanding and built-in dishwashers at Rajlaxmi Enterprises. Check models, features and verified MRP. Enquire for price in Bhubaneswar & Cuttack."
-    : page.category === "Chimneys"
-      ? "Explore Bosch kitchen chimneys and cooker hoods at Rajlaxmi Enterprises. Compare wall and island models, sizes and features. Enquire for price in Bhubaneswar & Cuttack."
-      : `Bosch ${page.category.toLowerCase()} at Rajlaxmi Enterprises, Bhubaneswar. Serving Cuttack too. Enquire for current price and availability.`;
+  const categoryMetadata: Record<string, { title: string; description: string }> = {
+    "Washing machines": {
+      title: "Bosch Washing Machines in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Compare Bosch front-load washing machines by capacity, spin speed and features at Rajlaxmi Enterprises. Enquire for current price and availability in Bhubaneswar and Cuttack."
+    },
+    "Refrigerators": {
+      title: "Bosch Refrigerators in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Explore Bosch refrigerators and fridge-freezers. Compare dimensions, cooling features and verified MRP at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
+    },
+    "Dishwashers": {
+      title: "Bosch Dishwashers in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Compare Bosch freestanding and built-in dishwashers at Rajlaxmi Enterprises. Check models, features and verified MRP. Enquire for price in Bhubaneswar & Cuttack."
+    },
+    "Ovens & cooking": {
+      title: "Bosch Ovens & Cooking Appliances in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Explore Bosch built-in ovens and cooking appliances. Compare appliance type, capacity, functions and installation dimensions. Enquire with Rajlaxmi Enterprises for Bhubaneswar and Cuttack."
+    },
+    "Chimneys": {
+      title: "Bosch Chimneys in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Explore Bosch kitchen chimneys and cooker hoods at Rajlaxmi Enterprises. Compare wall and island models, sizes and features. Enquire for price in Bhubaneswar & Cuttack."
+    },
+    "Gas hobs": {
+      title: "Bosch Gas Hobs in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Compare Bosch built-in gas hobs by width, burner layout and installation requirements. Enquire with Rajlaxmi Enterprises for current price and availability in Bhubaneswar and Cuttack."
+    },
+    "Vacuum cleaners": {
+      title: "Bosch Vacuum Cleaners in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Explore Bosch vacuum cleaners and compare model specifications, cleaning accessories and features. Enquire with Rajlaxmi Enterprises for price and availability in Bhubaneswar and Cuttack."
+    }
+  };
+  const metadata = categoryMetadata[page.category];
+  const title = metadata?.title || `${page.title.replace(" in Bhubaneswar", "")} in Bhubaneswar & Cuttack | Rajlaxmi`;
+  const description = metadata?.description || `Explore Bosch ${page.category.toLowerCase()} at Rajlaxmi Enterprises. Compare model details and verified specifications; enquire for current price and availability in Bhubaneswar and Cuttack.`;
   const canonical = `/bosch/${page.slug}`;
 
   return {
