@@ -144,6 +144,21 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
       description: product.summary,
       image: galleryImages,
       url: productUrl,
+      ...(product.retailer.offerPrice != null || product.manufacturerMrp != null
+        ? {
+            offers: {
+              "@type": "Offer",
+              url: productUrl,
+              priceCurrency: "INR",
+              price: product.retailer.offerPrice ?? product.manufacturerMrp,
+              seller: {
+                "@type": "Organization",
+                name: "Rajlaxmi Enterprises",
+                url: siteUrl,
+              },
+            },
+          }
+        : {}),
       additionalProperty: verifiedSpecs.map((spec) => ({
         "@type": "PropertyValue",
         name: spec.label,
