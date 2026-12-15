@@ -45,11 +45,11 @@ const businessStructuredData = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Bosch Home Appliances Bhubaneswar | RAJLAXMI ENTERPRISES",
+    default: "Bosch Appliances Bhubaneswar & Cuttack | Rajlaxmi",
     template: "%s | RAJLAXMI ENTERPRISES",
   },
   description:
-    "Shop BOSCH HOME appliances at RAJLAXMI ENTERPRISES in Bhubaneswar. Serving Cuttack too. Explore models and enquire for price and availability.",
+    "Explore Bosch home appliances at Rajlaxmi Enterprises, an authorised retailer with a showroom in Bhubaneswar serving Bhubaneswar and Cuttack. Compare models and enquire for price, stock and delivery.",
   alternates: { canonical: "/" },
   verification: { google: "97Q7YWUF2MzlQnEH-LH5F8VyE3Z2r1Y-3BhClkbL6MU" },
   robots: {
@@ -64,9 +64,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Bosch Home Appliances Bhubaneswar | RAJLAXMI ENTERPRISES",
+    title: "Bosch Appliances Bhubaneswar & Cuttack | Rajlaxmi",
     description:
-      "Explore BOSCH HOME appliances at RAJLAXMI ENTERPRISES in Bhubaneswar, serving Cuttack, Odisha.",
+      "Explore Bosch washing machines, refrigerators, dishwashers and kitchen appliances at Rajlaxmi Enterprises in Bhubaneswar, serving Cuttack, Odisha. Enquire for current price and availability.",
     url: siteUrl,
     siteName: "RAJLAXMI ENTERPRISES",
     locale: "en_IN",
@@ -74,9 +74,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Bosch Home Appliances Bhubaneswar | RAJLAXMI ENTERPRISES",
+    title: "Bosch Appliances Bhubaneswar & Cuttack | Rajlaxmi",
     description:
-      "Explore BOSCH HOME appliances at RAJLAXMI ENTERPRISES in Bhubaneswar, Odisha.",
+      "Explore Bosch home appliances at Rajlaxmi Enterprises in Bhubaneswar, serving Cuttack, Odisha.",
   },
 };
 
