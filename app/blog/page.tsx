@@ -35,7 +35,7 @@ export default function BlogIndexPage() {
         </div>
       </section>
       <section className="blog-cta"><div><p className="blog-eyebrow">NEED HELP CHOOSING?</p><h2>Talk to the<br/><em>Rajlaxmi team.</em></h2></div><div><p>Share a model number or tell us what you need. We can help you check current pricing, availability and delivery arrangements in Bhubaneswar and Cuttack.</p><a className="blog-button" href="https://wa.me/?text=Hello%20Rajlaxmi%20Enterprises%2C%20I%20would%20like%20help%20choosing%20a%20Bosch%20home%20appliance.">Enquire on WhatsApp ↗</a></div></section>
-      <footer className="blog-footer"><Link href="/">Rajlaxmi Enterprises</Link><span>Independent Bosch home-appliance retailer · Bhubaneswar, Odisha</span><Link href="/catalogue">Explore catalogue ↗</Link></footer>
+      <footer className="blog-footer"><Link href="/">Rajlaxmi Enterprises</Link><span>Bosch Brand Store · Bhubaneswar, Odisha</span><Link href="/catalogue">Explore catalogue ↗</Link></footer>
     </main>
   );
 }
