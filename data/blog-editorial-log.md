@@ -47,3 +47,20 @@
 - **Source changes:** `app/blog/blog-data.ts` adds the article; `app/sitemap.ts` includes its URL. Article template already provides canonical metadata, Open Graph, BlogPosting and BreadcrumbList structured data, FAQ, related links and table of contents.
 - **Commits:** Article `e7561e18af6444949158cc0afb861794daf8b862`; sitemap `d9389bcdee1d15d924cbda793f3ecbe202ff2770`.
 - **Publication status:** Source committed to `main`. A successful Vercel deployment and live URL response have not yet been confirmed. Do not report as live until verified.
+
+
+## 17 December 2026 — scheduled editorial review
+- **Decision:** Skipped; no article or sitemap change made.
+- **Candidate:** What Does “Added Steam” Mean on a Bosch Oven? A Buyer’s Guide to Added-Steam vs Full-Steam Cooking.
+- **Proposed slug:** `bosch-oven-added-steam-vs-steam-oven`.
+- **Search intent:** Buyers comparing a conventional built-in oven with an added-steam feature against a dedicated steam oven. This is distinct from the current blog inventory (washing-machine buying/comparison/troubleshooting, refrigerator buying/troubleshooting, dishwasher buying and local store discovery); no oven or steam-cooking explainer currently exists.
+- **Primary sources reviewed (17 December 2026):**
+  - Bosch India oven buying guide: https://www.bosch-home.in/products/cooking-baking/ovens/buying-guide — distinguishes a steam oven, which can steam-cook food, from an added-steam feature on some convection ovens that introduces steam during baking (for example, bread).
+  - Bosch India HUA716EG0I product page: https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I — lists Series 4, 60 × 60 cm, hotAir steam, 8 heating modes, 10 automatic programmes and hydrolytic cleaning; Bosch describes the added-steam feature as helping baked food become crispy outside and fluffy inside.
+  - Bosch India HUA716EA0I product page: https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EA0I — lists the same core added-steam concept and model-specific overview; exact finish/variant must be stated accurately.
+  - Bosch India HSG7361B1 product page: https://www.bosch-home.in/en/product/cooking-baking/steamappliances/HSG7361B1 — describes a dedicated steam function (Steam Function Plus 120°C). It is used only as an explanatory manufacturer example, not as a claim that Rajlaxmi currently lists this model.
+- **Proposed internal links:** `/bosch/ovens-cooking-bhubaneswar` and `/catalogue/hua716eg0i`; both corresponding category/product records/routes are present in the current repository source. Live destination response could not be verified.
+- **Media plan:** Use the existing Bosch HUA716EG0I product image already paired with that exact model in the Rajlaxmi catalogue; alt text would identify the model and product, not imply a cooking-result photograph.
+- **Quality-gate scores (A–I):** A Originality/distinct intent **2/2**; B Buyer usefulness **2/2**; C Factual accuracy **2/2**; D Trust/brand positioning **2/2**; E SEO structure **2/2**; F Working contextual internal links **1/2**; G Relevant model-matched media **2/2**; H Technical quality **1/2**; I Editorial quality **2/2**. **Total: 16/18.**
+- **Mandatory failures:** F and H must each be 2/2. Do not publish. The live category/product destinations could not be fetched, and the live blog index, sitemap and robots response could not be verified. No successful project build/test or deployment verification was available in this run.
+- **Required evidence/fix before reconsideration:** Restore or establish reliable live access to the Rajlaxmi site; verify the two internal destinations return the intended pages; run the project build/tests; verify the rendered blog index and candidate article route, canonical, BlogPosting/BreadcrumbList schema, robots/indexability, image load and sitemap entry. Then rescore F and H. No source article was committed.
