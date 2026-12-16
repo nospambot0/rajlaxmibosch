@@ -59,7 +59,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           </div>
         </div>
       </article>
-      <footer className="blog-footer"><Link href="/">Rajlaxmi Enterprises</Link><span>Independent Bosch home-appliance retailer · Bhubaneswar, Odisha</span><Link href="/blog">More buying guides ↗</Link></footer>
+      <footer className="blog-footer"><Link href="/">Rajlaxmi Enterprises</Link><span>Bosch Brand Store · Bhubaneswar, Odisha</span><Link href="/blog">More buying guides ↗</Link></footer>
     </main>
   );
 }
