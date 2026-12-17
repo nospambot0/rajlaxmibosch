@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     template: "%s | RAJLAXMI ENTERPRISES",
   },
   description:
-    "Explore Bosch home appliances at Rajlaxmi Enterprises, an authorised retailer with a showroom in Bhubaneswar serving Bhubaneswar and Cuttack. Compare models and enquire for price, stock and delivery.",
+    "Explore Bosch home appliances at Rajlaxmi Enterprises, a BOSCH BRAND STORE with a showroom in Bhubaneswar serving Bhubaneswar and Cuttack. Compare models and enquire for price, stock and delivery.",
   alternates: { canonical: "/" },
   verification: { google: "97Q7YWUF2MzlQnEH-LH5F8VyE3Z2r1Y-3BhClkbL6MU" },
   robots: {
