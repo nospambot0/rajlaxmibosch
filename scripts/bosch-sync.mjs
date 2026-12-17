@@ -75,8 +75,8 @@ function cleanProductName(model, rawName) {
 
 function normaliseProduct(product) {
   const name = cleanProductName(product.model, product.name);
-  const summary = \`Bosch \${product.model} \${name}. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.\`;
-  const imageAlt = \`Bosch \${product.model} \${name}\`;
+  const summary = `Bosch ${product.model} ${name}. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.`;
+  const imageAlt = `Bosch ${product.model} ${name}`;
   const changed = product.name !== name || product.summary !== summary || product.imageAlt !== imageAlt;
   product.name = name;
   product.summary = summary;
