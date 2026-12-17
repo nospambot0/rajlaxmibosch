@@ -1,6 +1,11 @@
 name: Bosch catalogue sync
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/bosch-sync.mjs"
+      - ".github/workflows/bosch-catalogue-sync.yml"
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
@@ -26,6 +31,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Validate sync script syntax
+        run: node --check scripts/bosch-sync.mjs
       - name: Install browser automation
         run: |
           npm install --no-save playwright
