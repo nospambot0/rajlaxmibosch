@@ -198,150 +198,148 @@ export const blogArticles: BlogArticle[] = [
   {label:"Bosch: E18 error guidance",href:"https://www.bosch-home.in/service/get-support/e18-in-display"},
   {label:"Bosch: Washing machine support",href:"https://www.bosch-home.in/service/get-support/washing-machines"}
  ]
+},
+{
+  "slug": "bosch-vacuum-cleaner-losing-suction-safe-checks",
+  "title": "Why Is My Bosch Vacuum Cleaner Losing Suction? Safe Checks to Try",
+  "shortTitle": "Bosch Vacuum Cleaner Losing Suction",
+  "description": "Is your Bosch vacuum cleaner picking up less dust? Check the dust container or bag, filter, floor head, tube and hose safely, and learn when to contact Bosch support.",
+  "keyword": "Bosch vacuum cleaner losing suction",
+  "category": "Troubleshooting",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-17",
+  "image": "https://media3.bsh-group.com/Product_Shots/5120x/22966880__BCS71PETIN_def.webp",
+  "imageAlt": "Bosch Unlimited 7 ProAnimal cordless vacuum cleaner, model BCS71PETIN",
+  "intro": "When a vacuum cleaner starts leaving dust behind, the cause is often an interruption to airflow rather than an immediate motor failure. A full dust container or bag, a dirty or blocked filter, or an obstruction in the floor head, tube or hose can all reduce pick-up. Work through the checks below in order, using the instructions for your exact model. Stop if you notice damage, an unusual burning smell or signs of an electrical or battery fault.",
+  "sections": [
+    {
+      "heading": "1. Switch the vacuum off before inspecting it",
+      "paragraphs": [
+        "Turn the appliance off and disconnect it from the charger or mains before removing the dust container, filter, floor head, tube or hose. If your cordless model has a removable battery, remove it only if the user manual says this is part of the safe cleaning procedure. Let any moving brush roll come to a complete stop before touching it.",
+        "Do not open the motor housing, attempt electrical testing or dismantle sealed components. The checks in this guide are limited to user-accessible parts described in Bosch's care guidance. If your manual gives a different procedure, follow the manual."
+      ],
+      "note": "Never handle a damaged battery, exposed wiring or a frayed power cord. Stop using the appliance and arrange professional support."
+    },
+    {
+      "heading": "2. Empty the dust container or replace a full bag",
+      "paragraphs": [
+        "A full dust container or dust bag can restrict the air path and reduce pick-up. Check the fill indicator if your model has one, then empty the container or replace the bag as directed in the user manual. Avoid shaking dust into the room; empty it carefully and refit the container or bag securely.",
+        "On a bagless model, check that the container, lid and seals are correctly seated after emptying. A container that is not fitted properly can affect airflow. Do not run the vacuum with a missing filter or dust container."
+      ],
+      "bullets": [
+        "Switch the vacuum off first.",
+        "Empty the container or change the bag using the model's instructions.",
+        "Check for dust build-up around the container opening and accessible seals.",
+        "Refit all parts fully before testing."
+      ]
+    },
+    {
+      "heading": "3. Check the filter — and let a washable filter dry completely",
+      "paragraphs": [
+        "A dirty or clogged filter can restrict airflow. Remove and inspect the filter only as described in the manual. Some filters are washable; others are not. Do not rinse a filter unless Bosch identifies that exact filter as washable for your model.",
+        "Bosch's cleaning guidance says a washable vacuum filter should be cleaned with water only, without detergent, and allowed to air-dry for at least 24 hours. It must be completely dry before it goes back into a bagless vacuum cleaner. Reinstalling a damp filter can damage the appliance. If the filter is not washable, use the cleaning or replacement method specified in the manual."
+      ],
+      "note": "Filter designs and cleaning intervals vary by model. Check the E-Nr-specific user manual before washing, tapping or replacing any filter."
+    },
+    {
+      "heading": "4. Inspect the floor head and brush for tangled debris",
+      "paragraphs": [
+        "Hair, thread, lint and larger debris can collect around a floor attachment or brush and interfere with pick-up. With the appliance switched off and isolated from power, inspect the accessible underside of the floor head. Remove visible debris only in the way described in the manual; do not force open a brush cover or cut near bristles, belts or wiring.",
+        "If your floor head has a powered brush, make sure it is correctly reassembled before switching the vacuum on. A damaged or jammed powered head should be checked by a service professional."
+      ],
+      "bullets": [
+        "Look for hair or thread wrapped around the brush.",
+        "Check the nozzle opening for a visible obstruction.",
+        "Do not use water on a powered floor head unless the manual explicitly permits it.",
+        "Check that the floor head clicks securely back into place."
+      ]
+    },
+    {
+      "heading": "5. Look for a blockage in the tube or hose",
+      "paragraphs": [
+        "Detach the tube or hose only if your model is designed for user removal. Look through the detached part for a visible obstruction and check the connectors. Bosch's troubleshooting guidance recommends checking the floor attachment, telescopic tube and hose when a vacuum no longer picks up properly.",
+        "If the manual permits clearing a detachable tube or hose, use a careful, non-sharp method and do not force an object through a bend or narrow section. Do not puncture, stretch or sharply bend a flexible hose. If the blockage cannot be removed easily, stop and contact support."
+      ]
+    },
+    {
+      "heading": "6. Reassemble carefully and test the vacuum",
+      "paragraphs": [
+        "Before testing, confirm that the dust container or bag, filter, hose, tube and floor head are correctly fitted and completely dry where washing was permitted. A loose connection or a missing component can prevent the appliance from working as intended.",
+        "Switch the vacuum on and test it briefly on a suitable floor surface. If pick-up is still weak, the appliance makes an unusual noise, or the problem returns quickly, do not keep repeating the test. A persistent fault needs model-specific diagnosis."
+      ]
+    },
+    {
+      "heading": "7. Cordless vacuum: distinguish low battery from restricted airflow",
+      "paragraphs": [
+        "On a cordless vacuum, check that the battery is charged and fitted correctly, and select an operating mode suitable for the surface. A low charge affects available running time; it does not by itself prove that the suction path is clear or blocked. Continue to check the dust container, filter, nozzle and tube if pick-up remains poor.",
+        "For example, Bosch lists the BCS71PETIN as an Unlimited 7 ProAnimal cordless model with a replaceable 3.0 Ah battery, Flex Tube and Quick Stand. These are features of that specific model, not specifications that should be assumed for every Bosch cordless vacuum. Use the BCS71PETIN manual for its exact care and operating steps."
+      ]
+    },
+    {
+      "heading": "8. When should you contact Bosch support?",
+      "paragraphs": [
+        "Stop troubleshooting and arrange professional help if the vacuum still has weak suction after the user-level checks, if a blockage is inaccessible, or if a component is cracked, loose or damaged. Do not open the motor or attempt to repair electrical, charging or battery components yourself.",
+        "Before contacting support, note the complete E-Nr/model number and FD number from the rating plate, describe when the problem started, and list the checks already completed. Bosch India's support site provides current contact, repair-booking and manual options."
+      ]
+    },
+    {
+      "heading": "Compare Bosch vacuum cleaners at Rajlaxmi Bosch",
+      "paragraphs": [
+        "If you are comparing models, start with the floor types in your home, the need to clean stairs or furniture, whether you prefer a cordless or corded format, and how the dust container or bag is maintained. Compare the exact model's accessories, battery information, filter-care instructions and dimensions rather than relying on a series name alone.",
+        "Explore the vacuum-cleaner range in the Rajlaxmi Bosch catalogue or view the BCS71PETIN product listing as one model example. For current model details, price and availability, use the product enquiry route and confirm the exact model number."
+      ],
+      "note": "This guide covers basic user checks, not a diagnosis or repair procedure. Product features and maintenance steps vary by model. Bosch's official manual and support guidance take precedence."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why has my Bosch vacuum cleaner suddenly lost suction?",
+      "answer": "Common user-checkable causes include a full dust container or bag, a clogged filter, or a blockage in the floor head, tube or hose. Switch the appliance off and check these parts in the order described in the exact model manual."
+    },
+    {
+      "question": "Can I wash the filter of my Bosch vacuum cleaner?",
+      "answer": "Only if the filter for your exact model is identified as washable. Bosch's cleaning guidance says washable filters should be cleaned with water only, without detergent, and air-dried for at least 24 hours. Refit only when completely dry."
+    },
+    {
+      "question": "How do I check whether the vacuum hose is blocked?",
+      "answer": "If the hose is designed to detach, switch off and isolate the appliance, remove it as described in the manual and look for a visible obstruction. Do not force a sharp or rigid object through a flexible hose."
+    },
+    {
+      "question": "Will a full dust container reduce vacuum pick-up?",
+      "answer": "It can. Empty the container or replace the dust bag as directed by the manual, then make sure the container, lid and seals are correctly refitted."
+    },
+    {
+      "question": "When should I stop troubleshooting and book service?",
+      "answer": "Stop if you notice a burning smell, electrical or battery damage, unusual motor noise, a damaged hose or floor head, or if suction remains weak after the permitted user checks. Do not open the motor housing."
+    },
+    {
+      "question": "Where can I find the correct Bosch vacuum cleaner manual?",
+      "answer": "Use Bosch Home Appliances India's support and manual pages and search with the complete E-Nr/model number from your appliance's rating plate."
+    }
+  ],
+  "related": [
+    {
+      "label": "Bosch vacuum cleaners catalogue",
+      "href": "/bosch/vacuum-cleaners-bhubaneswar"
+    },
+    {
+      "label": "Bosch Unlimited 7 ProAnimal BCS71PETIN",
+      "href": "/catalogue/bcs71petin"
+    },
+    {
+      "label": "Bosch: Why won't my vacuum pick up?",
+      "href": "https://www.bosch-home.in/service/get-support/why-wont-my-vacuum-pick-up"
+    },
+    {
+      "label": "Bosch: Cleaning a vacuum cleaner",
+      "href": "https://www.bosch-home.in/service/get-support/cleaning-vacuum-cleaner"
+    },
+    {
+      "label": "Bosch vacuum cleaner support",
+      "href": "https://www.bosch-home.in/service/get-support/vacuum-cleaners"
+    }
+  ]
 }
-,
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- ,
 ];
 export function getBlogArticle(slug: string) {
   return blogArticles.find((article) => article.slug === slug);
