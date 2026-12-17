@@ -95,7 +95,7 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
   },
   "Washing machines": {
     heading: "How to choose a Bosch front-load washing machine",
-    intro: "Start with the drum capacity that matches your usual laundry load, then compare spin speed, wash programmes, dimensions and useful options on each exact model. The Rajlaxmi catalogue currently lists Bosch front-loading models in 8 kg and 9 kg capacities; check individual product pages for the verified specification of each model.",
+    intro: "Start with the drum capacity that matches your usual laundry load, then compare spin speed, wash programmes, dimensions and useful options on each exact model. The Rajlaxmi catalogue currently lists Bosch front-loading models in 8 kg, 9 kg and 10 kg capacities; check individual product pages for the verified specification of each model.",
     points: [
       "8 kg models: compare the listed 8 kg options if they suit your regular household laundry volume.",
       "9 kg models: consider the additional capacity if you often wash larger loads; check the model dimensions before choosing.",
