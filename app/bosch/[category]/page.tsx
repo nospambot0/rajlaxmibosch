@@ -9,8 +9,8 @@ const categoryPages = [
     slug: "washing-machines-bhubaneswar",
     category: "Washing machines",
     title: "Bosch Washing Machines in Bhubaneswar",
-    intro: "Explore Bosch front-loading washing machines at RAJLAXMI ENTERPRISES in Bhubaneswar. Compare verified model details, capacities and Bosch-published MRPs, then enquire for the current offer price and local availability.",
-    localCopy: "RAJLAXMI ENTERPRISES is a BOSCH BRAND STORE for BOSCH HOME appliances, with a showroom in Bhubaneswar and customer coverage across Bhubaneswar and Cuttack, Odisha. Contact the team for model guidance, offer pricing, stock confirmation and delivery details.",
+    intro: "Explore Bosch front-load washing machines at RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE in Bhubaneswar. Compare listed 8 kg, 9 kg and 10 kg models, wash programmes, spin speeds, dimensions and Bosch-published MRPs where verified. Enquire for the current Rajlaxmi offer price, stock and delivery in Bhubaneswar or Cuttack.",
+    localCopy: "Looking for a Bosch washing machine in Bhubaneswar or Cuttack? Visit or contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. Share your preferred capacity or model number to confirm the current offer price, stock, delivery and whether the appliance can be viewed at the showroom.",
   },
   {
     slug: "refrigerators-bhubaneswar",
@@ -94,19 +94,23 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
     ]
   },
   "Washing machines": {
-    heading: "Choose a Bosch washing machine with the right capacity",
-    intro: "Compare front-load Bosch washing machines by household load, spin speed, wash programmes and the features you will actually use. The models listed above include 8 kg, 9 kg and 10 kg options, subject to the current catalogue.",
+    heading: "How to choose a Bosch front-load washing machine",
+    intro: "Start with the drum capacity that matches your usual laundry load, then compare spin speed, wash programmes, dimensions and useful options on each exact model. The Rajlaxmi catalogue currently lists Bosch front-loading models in 8 kg and 9 kg capacities; check individual product pages for the verified specification of each model.",
     points: [
-      "8 kg: a useful starting point for smaller or average laundry loads",
-      "9 kg: consider this when you regularly wash larger loads or bulky garments",
-      "10 kg: useful when you want more capacity for larger weekly loads",
-      "Compare spin speed, dimensions, Reload, Anti Stain and SpeedPerfect across the individual model specifications"
+      "8 kg models: compare the listed 8 kg options if they suit your regular household laundry volume.",
+      "9 kg models: consider the additional capacity if you often wash larger loads; check the model dimensions before choosing.",
+      "Compare maximum spin speed and the wash functions actually listed for each model, such as Reload, Anti Stain or SpeedPerfect.",
+      "Measure the installation space and check the exact height, width and depth on the product detail page before arranging delivery.",
+      "Use the model number to compare specifications accurately. Features and capacities can differ across Bosch Series and models.",
+      "Check the Bosch-published MRP where verified; Rajlaxmi's current offer price, stock and delivery are confirmed on enquiry."
     ],
     faqs: [
-      { question: "Where can I buy Bosch washing machines in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and delivery before visiting." },
-      { question: "Which Bosch washing machine capacity should I choose?", answer: "The catalogue includes 8 kg, 9 kg and 10 kg front-loading options. Compare your usual laundry load and the dimensions of the installation space; the product pages list model-specific specifications." },
-      { question: "Can I get the current price of a Bosch washing machine in Bhubaneswar?", answer: "Verified Bosch-published MRP is shown where available. RAJLAXMI ENTERPRISES confirms its current offer price, stock and delivery details directly on enquiry." },
-      { question: "Do you serve Cuttack for Bosch washing machine enquiries?", answer: "Yes. RAJLAXMI ENTERPRISES is based in Bhubaneswar and serves customers in both Bhubaneswar and Cuttack. Confirm delivery and availability for your location with the team." }
+      { question: "Where can I buy a Bosch washing machine in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. The team can help compare listed models and confirm the current offer price, stock and delivery." },
+      { question: "Which Bosch washing machine capacities are listed by Rajlaxmi?", answer: "The current catalogue includes Bosch front-loading washing machines in 8 kg and 9 kg capacities. Check the product cards and individual model pages for the latest listed models and verified specifications." },
+      { question: "What should I compare before choosing a Bosch front-load washer?", answer: "Compare capacity, maximum spin speed, dimensions and the programmes or functions listed for the exact model. Check the installation space and the manufacturer's product information before purchase." },
+      { question: "What is the Bosch washing machine price in Bhubaneswar?", answer: "The page displays Bosch-published MRP where it has been verified. Contact RAJLAXMI ENTERPRISES for the current Rajlaxmi offer price, stock and delivery details." },
+      { question: "Can I enquire about Bosch washing machines in Cuttack?", answer: "Yes. RAJLAXMI ENTERPRISES serves customers in Bhubaneswar and Cuttack from its Bhubaneswar showroom. Confirm delivery and availability for your location with the team." },
+      { question: "Can I check a washing machine model before visiting the showroom?", answer: "Yes. Share the Bosch model number with RAJLAXMI ENTERPRISES to confirm whether it is available to view at the Bhubaneswar showroom before you travel." }
     ]
   },
   "Refrigerators": {
