@@ -35,7 +35,7 @@ export default function CataloguePage() {
     <main className="catalogue-page">
       <div className="catalogue-topline">
         <a className="catalogue-back" href="/">← Rajlaxmi Enterprises</a>
-        <span>AUTHORised BOSCH HOME APPLIANCES RETAILER</span>
+        <span>BOSCH BRAND STORE</span>
       </div>
       <section className="catalogue-hero">
         <p className="eyebrow"><span className="eyebrow-line" /> THE BOSCH COLLECTION</p>
