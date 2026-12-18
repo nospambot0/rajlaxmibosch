@@ -150,7 +150,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
     "Ovens & cooking": "Confirm this appliance's exact type, cavity capacity, cooking functions and cabinet dimensions before planning a built-in installation.",
     "Vacuum cleaners": "Compare this model's cleaning format, stated power, filtration and included accessories with the floor surfaces and cleaning tasks in your home."
   };
-  const buyingFocus = modelBuyingFocus[product.category] || "Compare the exact model specifications, dimensions and included features with your installation space and intended use.";
+  const buyingFocus = product.category === "Dishwashers"
+    ? "For everyday use, compare the stated water consumption, basket capacity or place settings where published, programme options, noise information where available and whether the model's finish suits your kitchen. Check the exact model details rather than assuming every Series 6 dishwasher has the same functions."
+    : modelBuyingFocus[product.category] || "Compare the exact model specifications, dimensions and included features with your installation space and intended use.";
+  const dishwasherDetails = product.category === "Dishwashers" ? verifiedSpecs.filter((spec) => /(water consumption|home connect|place settings|noise|dimensions|main colour)/i.test(spec.label)) : [];
 
   const energySpecs = verifiedSpecs.filter((spec) =>
     /(energy|star rating|efficien|consumption|kwh|electricity)/i.test(spec.label)
@@ -250,6 +253,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
             <h2 id="product-features-title">Key features of Bosch {product.model}</h2>
             <ul className="product-highlights product-detail-highlights">{product.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
+          {product.category === "Dishwashers" && (
+            <section className="product-detail-feature-section" aria-labelledby="dishwasher-use-title">
+              <h2 id="dishwasher-use-title">Using and comparing this Bosch dishwasher</h2>
+              <p>Before choosing, compare the verified model details below with your household's usual dish load and kitchen routine. Water consumption and connectivity are shown only when present in the Bosch catalogue record; unavailable specifications are not assumed.</p>
+              {dishwasherDetails.length > 0 ? (
+                <dl className="product-extra-spec-grid">
+                  {dishwasherDetails.map((spec) => <div key={spec.label}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
+                </dl>
+              ) : <p>Additional everyday-use details are not yet available in the verified catalogue record. Check the official Bosch product information for the complete programme and operating details.</p>}
+              <p>For the full range, compare other <a href="/bosch/dishwashers-bhubaneswar">Bosch dishwashers in Bhubaneswar and Cuttack</a>. Confirm current stock and offer price with Rajlaxmi Enterprises.</p>
+            </section>
+          )}
           <section className="product-detail-feature-section" aria-labelledby="model-at-a-glance-title">
             <h2 id="model-at-a-glance-title">Bosch {product.model}: model details at a glance</h2>
             <p>{buyingFocus}</p>
