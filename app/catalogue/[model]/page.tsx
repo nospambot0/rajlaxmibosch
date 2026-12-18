@@ -41,6 +41,9 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
   const capacity = product.specs.find((spec) => /^(capacity|load capacity)$/i.test(spec.label))?.value;
   const isWashingMachine = product.category === "Washing machines";
   const isDishwasher = product.category === "Dishwashers";
+  const isRefrigerator = product.category === "Refrigerators";
+  const isChimney = product.officialUrl.includes("/built-in-hoods/");
+  const isGasHob = product.officialUrl.includes("/gas-hobs/");
   const placeSettings = product.specs.find((spec) => /place settings/i.test(spec.label))?.value;
   const title = isWashingMachine && capacity
     ? `Bosch ${capacity} Front Load Washing Machine ${product.model} | Rajlaxmi`
@@ -75,6 +78,30 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
         ...(placeSettings ? [`Bosch ${placeSettings} place dishwasher`] : []),
         product.officialUrl.includes("/built-in-dishwashers/") ? "Bosch built in dishwasher" : "Bosch freestanding dishwasher",
         "Bosch dishwasher dimensions",
+      ] : []),
+      ...(isRefrigerator ? [
+        "Bosch refrigerator",
+        "Bosch fridge",
+        "Bosch refrigerator price",
+        "Bosch double door refrigerator",
+        "Bosch refrigerator Bhubaneswar",
+        "Bosch refrigerator Cuttack",
+      ] : []),
+      ...(isChimney ? [
+        "Bosch chimney",
+        "Bosch kitchen chimney",
+        "Bosch cooker hood",
+        "Bosch chimney price",
+        "Bosch chimney Bhubaneswar",
+        "Bosch chimney Cuttack",
+      ] : []),
+      ...(isGasHob ? [
+        "Bosch gas hob",
+        "Bosch built in gas hob",
+        "Bosch gas stove",
+        "Bosch hob price",
+        "Bosch gas hob Bhubaneswar",
+        "Bosch gas hob Cuttack",
       ] : []),
       `Bosch ${product.categoryLabel}`,
       "Bosch appliances Bhubaneswar",
@@ -285,6 +312,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
           <p className="product-source-note">Rajlaxmi stock &amp; delivery: {product.retailer.availability === "enquiry" ? "Please enquire for local availability." : product.retailer.availability}</p>
           <p className="product-source-note">Product information checked against Bosch Home Appliances India on {product.sourceChecked}. Specifications shown are those published for this model; contact Rajlaxmi for clarification or current availability.</p>
           {categoryLanding && <p className="product-source-note"><a href={categoryLanding.href}>{categoryLanding.label} →</a></p>}
+          <p className="product-source-note"><a href="/bosch-appliances-cuttack">Bosch appliance enquiries for Cuttack →</a></p>
         </div>
       </section>
       <section className="product-spec-section" aria-labelledby="product-specs-title">
