@@ -49,12 +49,24 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
     ? `Bosch ${capacity} Front Load Washing Machine ${product.model} | Rajlaxmi`
     : isDishwasher
       ? `Bosch Dishwasher ${product.model}${placeSettings ? ` ${placeSettings} Place` : ""} | Rajlaxmi Bhubaneswar`
-      : `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
+      : isRefrigerator
+      ? `Bosch Refrigerator ${product.model} | Rajlaxmi Bhubaneswar & Cuttack`
+      : isChimney
+        ? `Bosch Kitchen Chimney ${product.model} | Rajlaxmi Bhubaneswar & Cuttack`
+        : isGasHob
+          ? `Bosch Gas Hob ${product.model} | Rajlaxmi Bhubaneswar & Cuttack`
+          : `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
   const description = isWashingMachine && capacity
     ? `Bosch ${capacity} front-load washing machine ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
     : isDishwasher
       ? `Explore Bosch dishwasher ${product.model} at Rajlaxmi Enterprises. ${product.summary} Check Bosch MRP and enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
-      : `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
+      : isRefrigerator
+        ? `Explore Bosch refrigerator ${product.model} at Rajlaxmi Enterprises. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
+        : isChimney
+          ? `Explore Bosch kitchen chimney ${product.model} at Rajlaxmi Enterprises. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
+          : isGasHob
+            ? `Explore Bosch built-in gas hob ${product.model} at Rajlaxmi Enterprises. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
+            : `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
