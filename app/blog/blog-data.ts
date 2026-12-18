@@ -339,6 +339,162 @@ export const blogArticles: BlogArticle[] = [
       "href": "https://www.bosch-home.in/service/get-support/vacuum-cleaners"
     }
   ]
+},
+{
+  "slug": "bosch-built-in-oven-cutout-measurement-guide",
+  "title": "How to Measure a Kitchen Cabinet for a Bosch Built-In Oven",
+  "shortTitle": "Measure for a Bosch Built-In Oven",
+  "description": "Planning a built-in oven? Learn how to measure cabinet height, width and depth, check ventilation and electrical requirements, and use the Bosch HJG852YG0I as a model-specific example.",
+  "keyword": "Bosch built-in oven installation dimensions",
+  "category": "Buying & installation",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-18",
+  "image": "https://media3.bsh-group.com/Product_Shots/5120x/25497376_HJG852YG0I_STP_def.webp",
+  "imageAlt": "Bosch Series 6 HJG852YG0I 60 x 60 cm built-in oven in dark grey metallic",
+  "intro": "A built-in oven should be selected only after the cabinet opening and installation conditions have been checked. The advertised 60 x 60 cm format is a product category, not a substitute for the exact niche dimensions in the installation instructions. Measure the clear opening, check the available depth and ventilation, and confirm the electrical connection before ordering or cutting cabinetry. This guide uses the Bosch HJG852YG0I as a worked example; other models can have different requirements.",
+  "sections": [
+    {
+      "heading": "1. Measure the cabinet opening, not just the old oven",
+      "paragraphs": [
+        "If you are replacing an existing oven, do not assume that the new appliance will fit simply because both are described as 60 x 60 cm. Remove or open the cabinet trim as appropriate and measure the actual clear installation space. Record the height, width and depth in millimetres.",
+        "Measure the opening at more than one point: near the front and back, and at the top and bottom where accessible. Older cabinetry can be slightly out of square. Use the smallest clear measurement when checking whether the appliance's permitted installation range will fit. Do not include decorative trim or a removable fascia as usable cabinet space."
+      ],
+      "bullets": [
+        "Clear opening height: measure from the bottom support surface to the underside of the cabinet above.",
+        "Clear opening width: measure between the inside faces of the cabinet sides.",
+        "Available depth: measure from the front reference edge to the back obstruction, including any rear panel or service space.",
+        "Check whether the cabinet is level and securely fixed."
+      ]
+    },
+    {
+      "heading": "2. Example: Bosch HJG852YG0I installation dimensions",
+      "paragraphs": [
+        "Bosch lists the HJG852YG0I as a Series 6 built-in oven in the 60 x 60 cm format. Its published appliance dimensions are 595 mm high, 594 mm wide and 548 mm deep. The permitted installation niche is different: 585–595 mm high, 560–568 mm wide and 550 mm deep.",
+        "That distinction matters. The appliance's external width is not the same as the required cabinet opening width. For this model, a cabinet opening that is narrower than 560 mm or wider than 568 mm is outside the stated installation range. Likewise, the required installation depth is 550 mm, even though the appliance body is 548 mm deep.",
+        "These measurements apply to HJG852YG0I only. Confirm the current installation drawing and product documentation for the exact E-Nr/model being purchased before modifying cabinetry."
+      ],
+      "table": {
+        "headers": [
+          "HJG852YG0I measurement",
+          "Bosch specification"
+        ],
+        "rows": [
+          [
+            "Appliance height × width × depth",
+            "595 × 594 × 548 mm"
+          ],
+          [
+            "Required niche height",
+            "585–595 mm"
+          ],
+          [
+            "Required niche width",
+            "560–568 mm"
+          ],
+          [
+            "Required niche depth",
+            "550 mm"
+          ],
+          [
+            "Cavity volume",
+            "76 litres"
+          ]
+        ]
+      },
+      "note": "Do not use these dimensions as a universal template for every Bosch built-in oven. Check the exact model's installation instructions."
+    },
+    {
+      "heading": "3. Check cabinet material, support and ventilation",
+      "paragraphs": [
+        "The HJG852YG0I installation instructions specify that fitted units must be heat-resistant up to 95 °C and adjacent unit fronts up to 70 °C. The oven must be installed on a horizontal surface, and the cabinetry must be prepared in accordance with the supplied installation drawings.",
+        "Ventilation openings and clearances are part of the appliance installation, not optional finishing details. Bosch's instructions show ventilation requirements for under-counter and tall-unit installations. Do not block the ventilation path with a back panel, shelf, trim strip or stored items. The exact cut-outs depend on the installation arrangement and must be taken from the model's installation sheet.",
+        "If the oven is installed below a hob, check the installation instructions for both appliances. The hob may impose additional clearances or conditions, particularly where a gas connection is present. Do not assume that the oven's dimensions alone establish that the combination is safe."
+      ]
+    },
+    {
+      "heading": "4. Plan the electrical connection before the cabinet is closed",
+      "paragraphs": [
+        "For the HJG852YG0I, Bosch lists a 3,600 W connection rating, 220–240 V supply, 16 A fuse protection, a 120 cm supply cable and an India 16 A plug. These are model-specific technical details. Check the rating plate and current installation documentation for the appliance actually being installed.",
+        "Bosch's installation instructions require a suitable protective earth connection and warn against extension cables and multiple socket strips. The socket location must also follow the installation drawing; it should not be trapped behind the appliance where it cannot be accessed as required by the instructions.",
+        "Have a qualified electrician check that the existing circuit, protective earthing, socket and protection are suitable for the appliance. Do not adapt a plug, use an extension board or carry out electrical work yourself."
+      ],
+      "note": "Electrical requirements vary by model and local installation. The appliance rating plate and Bosch installation instructions take precedence."
+    },
+    {
+      "heading": "5. If you are replacing an old oven, check these points first",
+      "paragraphs": [
+        "A replacement may need more than a simple slide-in. Compare the old and new model's niche dimensions, cable and socket position, ventilation arrangement, door clearance and the condition of the cabinet support. If the old oven was installed incorrectly, do not copy its cut-out or wiring arrangement without checking the new model's instructions.",
+        "Before a carpenter or kitchen installer makes a cut-out, share the exact Bosch model number and its installation drawing. Ask the installer to confirm the final opening dimensions, ventilation route, heat resistance and access to the electrical connection. Keep the installation document available at the site."
+      ],
+      "bullets": [
+        "Exact model number and current installation drawing.",
+        "Measured cabinet opening in millimetres.",
+        "Cabinet depth and rear obstructions.",
+        "Ventilation openings and support surface.",
+        "Socket position, circuit rating and protective earth.",
+        "Clearance for the oven door and removal of accessories."
+      ]
+    },
+    {
+      "heading": "6. When should you get an installer or electrician involved?",
+      "paragraphs": [
+        "Use a qualified kitchen installer or competent professional when the cabinet opening needs modification, ventilation needs to be created, the oven is being installed under a hob, or the electrical connection needs checking. Gas-related work must be handled by appropriately qualified personnel.",
+        "Do not connect the appliance if it has been damaged in transit, if the cabinet is unstable, if ventilation requirements cannot be met or if the electrical supply is uncertain. Bosch's installation instructions state that safe operation depends on installation carried out to the required professional standard."
+      ]
+    },
+    {
+      "heading": "7. View the Bosch HJG852YG0I at Rajlaxmi Bosch",
+      "paragraphs": [
+        "The Rajlaxmi Bosch catalogue lists the Bosch HJG852YG0I Series 6 built-in oven. Use its product page to review the model information, then compare the official Bosch product page and installation instructions before finalising the kitchen cut-out.",
+        "If you are planning a new kitchen in Bhubaneswar or Cuttack, have the cabinet measurements and exact model number ready when making an enquiry with the Bosch Brand Store. This helps keep the discussion tied to the model you are considering rather than relying on generic 60 cm dimensions."
+      ],
+      "note": "Product details and installation specifications can change. Confirm the exact model and latest documents before purchase and installation."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are all Bosch 60 cm built-in ovens the same size?",
+      "answer": "No. The 60 x 60 cm description identifies a general format. Appliance dimensions and required niche dimensions can differ by model. Always use the installation drawing for the exact model."
+    },
+    {
+      "question": "What cabinet opening does the Bosch HJG852YG0I need?",
+      "answer": "Bosch lists a required niche of 585–595 mm height, 560–568 mm width and 550 mm depth for the HJG852YG0I. Confirm the current installation document for your appliance before cutting cabinetry."
+    },
+    {
+      "question": "Why is the cabinet opening width different from the oven width?",
+      "answer": "The appliance body and the cabinet niche are different measurements. The oven's body must fit within the specified opening and installation tolerances; the niche is not simply the same width as the front of the oven."
+    },
+    {
+      "question": "Can I install a Bosch built-in oven below a gas hob?",
+      "answer": "Do not assume that every oven-and-hob combination is suitable. Check the installation instructions for both exact models, including clearances and gas-connection requirements, and use qualified installation personnel."
+    },
+    {
+      "question": "Can I connect the oven using an extension board?",
+      "answer": "Bosch's HJG852YG0I installation instructions warn against extension cables and multiple socket strips. Have a qualified electrician verify a suitable, properly earthed supply and socket arrangement."
+    },
+    {
+      "question": "Can I use the HJG852YG0I measurements for another Bosch oven?",
+      "answer": "No. The figures in this article are specific to HJG852YG0I. Use the product-specific installation drawing and rating information for every other model."
+    }
+  ],
+  "related": [
+    {
+      "label": "Bosch ovens and cooking appliances catalogue",
+      "href": "/bosch/ovens-cooking-bhubaneswar"
+    },
+    {
+      "label": "Bosch HJG852YG0I Series 6 built-in oven",
+      "href": "/catalogue/hjg852ygoi"
+    },
+    {
+      "label": "Bosch HJG852YG0I official product specifications",
+      "href": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I"
+    },
+    {
+      "label": "Bosch HJG852YG0I installation instructions",
+      "href": "https://media3.bosch-home.com/Documents/9001969349_H.pdf"
+    }
+  ]
 }
 ];
 export function getBlogArticle(slug: string) {
