@@ -123,7 +123,7 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
     alternates: { canonical },
     openGraph: {
       type: "website",
-      url: canonical,
+      url: `${siteUrl}${canonical}`,
       title,
       description,
       siteName: "RAJLAXMI ENTERPRISES",
