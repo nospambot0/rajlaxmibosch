@@ -29,7 +29,7 @@ export default function BlogIndexPage() {
           {blogArticles.map((article, index) => (
             <article className={index === 0 ? "blog-card blog-card-featured" : "blog-card"} key={article.slug}>
               <Link href={`/blog/${article.slug}`} className="blog-card-image"><img src={article.image} alt={article.imageAlt} loading={index < 2 ? "eager" : "lazy"}/><span>{article.category}</span></Link>
-              <div className="blog-card-copy"><div className="blog-card-meta"><span>16 DEC 2026</span><span>{article.readTime}</span></div><h3><Link href={`/blog/${article.slug}`}>{article.title}</Link></h3><p>{article.description}</p><Link className="blog-read-link" href={`/blog/${article.slug}`}>Read the guide <span>↗</span></Link></div>
+              <div className="blog-card-copy"><div className="blog-card-meta"><span>{new Date(article.publishedAt).toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }).toUpperCase()}</span><span>{article.readTime}</span></div><h3><Link href={`/blog/${article.slug}`}>{article.title}</Link></h3><p>{article.description}</p><Link className="blog-read-link" href={`/blog/${article.slug}`}>Read the guide <span>↗</span></Link></div>
             </article>
           ))}
         </div>
