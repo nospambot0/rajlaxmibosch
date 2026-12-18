@@ -215,24 +215,24 @@ export async function generateMetadata({
       description: "Compare Bosch 8 kg, 9 kg and 10 kg front-load washing machines by Series, spin speed and features at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
     },
     "Refrigerators": {
-      title: "Bosch Refrigerators in Bhubaneswar & Cuttack | Rajlaxmi",
-      description: "Explore Bosch refrigerators and fridge-freezers. Compare dimensions, cooling features and verified MRP at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
+      title: "Bosch Refrigerators & Fridge-Freezers in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Compare listed Bosch refrigerators and fridge-freezers by layout, storage, dimensions and verified model details. Enquire for current price and delivery in Bhubaneswar or Cuttack."
     },
     "Dishwashers": {
-      title: "Bosch Dishwasher Price, Models & Showroom in Bhubaneswar | Rajlaxmi",
-      description: "Explore Bosch dishwasher models and prices at Rajlaxmi Enterprises. Compare Series 4 and 6, 14 and 15 place settings, freestanding and built-in models. Enquire in Bhubaneswar & Cuttack."
+      title: "Bosch Dishwasher Price & Models in Bhubaneswar and Cuttack | Rajlaxmi",
+      description: "Compare listed Bosch freestanding and built-in dishwashers by installation format, place settings and verified specifications. Enquire for current price in Bhubaneswar or Cuttack."
     },
     "Ovens & cooking": {
       title: "Bosch Ovens & Cooking Appliances in Bhubaneswar & Cuttack | Rajlaxmi",
       description: "Explore Bosch built-in ovens and cooking appliances. Compare appliance type, capacity, functions and installation dimensions. Enquire with Rajlaxmi Enterprises for Bhubaneswar and Cuttack."
     },
     "Chimneys": {
-      title: "Bosch Chimneys in Bhubaneswar & Cuttack | Rajlaxmi",
-      description: "Explore Bosch kitchen chimneys and cooker hoods at Rajlaxmi Enterprises. Compare wall and island models, sizes and features. Enquire for price in Bhubaneswar & Cuttack."
+      title: "Bosch Kitchen Chimneys & Cooker Hoods in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Explore listed Bosch kitchen chimneys and cooker hoods. Compare wall-mounted and island designs, model widths and verified details. Enquire for price in Bhubaneswar or Cuttack."
     },
     "Gas hobs": {
-      title: "Bosch Gas Hobs in Bhubaneswar & Cuttack | Rajlaxmi",
-      description: "Compare Bosch built-in gas hobs by width, burner layout and installation requirements. Enquire with Rajlaxmi Enterprises for current price and availability in Bhubaneswar and Cuttack."
+      title: "Bosch Gas Hobs & Built-In Cooktops in Bhubaneswar & Cuttack | Rajlaxmi",
+      description: "Compare listed Bosch built-in gas hobs by model, width and verified specifications. Check exact worktop and gas compatibility details, then enquire for price in Bhubaneswar or Cuttack."
     },
     "Vacuum cleaners": {
       title: "Bosch Vacuum Cleaners in Bhubaneswar & Cuttack | Rajlaxmi",
@@ -287,12 +287,57 @@ export async function generateMetadata({
       "Bosch dishwasher showroom",
       "RAJLAXMI ENTERPRISES",
       "BOSCH BRAND STORE",
+    ] : page.category === "Refrigerators" ? [
+      "Bosch refrigerator",
+      "Bosch fridge",
+      "Bosch refrigerator price",
+      "Bosch double door refrigerator",
+      "Bosch fridge freezer",
+      "Bosch frost free refrigerator",
+      "Bosch refrigerator Bhubaneswar",
+      "Bosch refrigerator Cuttack",
+      "Bosch fridge showroom Bhubaneswar",
+      "Bosch refrigerator price Cuttack",
+      "RAJLAXMI ENTERPRISES",
+      "BOSCH BRAND STORE",
+    ] : page.category === "Chimneys" ? [
+      "Bosch chimney",
+      "Bosch kitchen chimney",
+      "Bosch cooker hood",
+      "Bosch chimney price",
+      "Bosch wall mounted chimney",
+      "Bosch island chimney",
+      "Bosch chimney Bhubaneswar",
+      "Bosch chimney Cuttack",
+      "Bosch cooker hood Bhubaneswar",
+      "Bosch chimney showroom",
+      "RAJLAXMI ENTERPRISES",
+      "BOSCH BRAND STORE",
+    ] : page.category === "Gas hobs" ? [
+      "Bosch gas hob",
+      "Bosch hob",
+      "Bosch gas stove",
+      "Bosch built in gas hob",
+      "Bosch 4 burner gas hob",
+      "Bosch gas hob price",
+      "Bosch gas hob Bhubaneswar",
+      "Bosch gas hob Cuttack",
+      "Bosch hob showroom",
+      "RAJLAXMI ENTERPRISES",
+      "BOSCH BRAND STORE",
+    ] : page.category === "Ovens & cooking" ? [
+      "Bosch built in oven",
+      "Bosch microwave oven",
+      "Bosch cooking appliances",
+      "Bosch oven Bhubaneswar",
+      "Bosch oven Cuttack",
+      "RAJLAXMI ENTERPRISES",
+      "BOSCH BRAND STORE",
     ] : [
       `Bosch ${page.category.toLowerCase()} Bhubaneswar`,
       `Bosch ${page.category.toLowerCase()} Cuttack`,
-      `buy Bosch ${page.category.toLowerCase()} Odisha`,
       "RAJLAXMI ENTERPRISES",
-      "BOSCH HOME appliances",
+      "BOSCH BRAND STORE",
     ],
     alternates: { canonical },
     openGraph: {
