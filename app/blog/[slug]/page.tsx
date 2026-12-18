@@ -29,6 +29,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const article = getBlogArticle(slug);
   if (!article) notFound();
   const articleUrl = `${siteUrl}/blog/${article.slug}`;
+  const publishedDate = new Date(article.publishedAt).toLocaleDateString("en-IN", { day: "2-digit", month: "long", year: "numeric" }).toUpperCase();
   const structuredData = [
     { "@context": "https://schema.org", "@type": "BlogPosting", "@id": `${articleUrl}#article`, headline: article.title, description: article.description, image: [article.image], datePublished: new Date(article.publishedAt).toISOString(), dateModified: new Date(article.publishedAt).toISOString(), author: { "@type": "Organization", name: "Rajlaxmi Enterprises Editorial Team", url: siteUrl }, publisher: { "@type": "Organization", name: "Rajlaxmi Enterprises", url: siteUrl }, mainEntityOfPage: { "@type": "WebPage", "@id": articleUrl }, inLanguage: "en-IN", keywords: article.keyword },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: siteUrl }, { "@type": "ListItem", position: 2, name: "Blog", item: `${siteUrl}/blog` }, { "@type": "ListItem", position: 3, name: article.shortTitle, item: articleUrl }] }
@@ -39,7 +40,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
       <header className="blog-topbar"><Link href="/" className="blog-brand">rajlaxmi<span>.</span><small>ENTERPRISES · BOSCH HOME APPLIANCES</small></Link><nav><Link href="/catalogue">Catalogue</Link><Link href="/blog">Guides &amp; advice</Link><Link href="/#contact">Enquire</Link></nav></header>
       <article className="blog-article">
         <div className="blog-breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/blog">Blog</Link><span>/</span><span>{article.shortTitle}</span></div>
-        <header className="blog-article-header"><p className="blog-eyebrow">{article.category.toUpperCase()} · RAJLAXMI ENTERPRISES</p><h1>{article.title}</h1><p className="blog-article-intro">{article.intro}</p><div className="blog-card-meta"><span>16 DECEMBER 2026</span><span>{article.readTime}</span><span>BHUBANESWAR · CUTTACK · ODISHA</span></div></header>
+        <header className="blog-article-header"><p className="blog-eyebrow">{article.category.toUpperCase()} · RAJLAXMI ENTERPRISES</p><h1>{article.title}</h1><p className="blog-article-intro">{article.intro}</p><div className="blog-card-meta"><span>{publishedDate}</span><span>{article.readTime}</span><span>BHUBANESWAR · CUTTACK · ODISHA</span></div></header>
         <figure className="blog-article-hero"><img src={article.image} alt={article.imageAlt}/><figcaption>{article.imageAlt}. Image source: Bosch Home Appliances product imagery.</figcaption></figure>
         <div className="blog-article-layout">
           <aside className="blog-toc"><strong>IN THIS GUIDE</strong><ol>{article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index+1}`}>{section.heading.replace(/^\d+\.\s*/, "")}</a></li>)}<li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol><Link href="/catalogue" className="blog-toc-cta">Browse catalogue ↗</Link></aside>
