@@ -906,7 +906,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 148990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -968,9 +968,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-03",
-    "manufacturerMrp": 145990,
+    "manufacturerMrp": 135000,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1094,7 +1094,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 98490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1146,7 +1146,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 83990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1210,7 +1210,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 79990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1274,7 +1274,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 78990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1636,7 +1636,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 58990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1683,7 +1683,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 52990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1735,7 +1735,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 41990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3096,7 +3096,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 38490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
-    "manufacturerMrpCheckedAt": "2026-12-09",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3775,6 +3775,110 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-18",
     "manufacturerMrp": 52590,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dwk68ij60i",
+    "name": "Series 4 Wall-Mounted Cooker Hood 60 cm Black",
+    "model": "DWK68IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/26060196_DWK68IJ60I_STP_def.webp",
+    "imageAlt": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK68IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 60 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 14.6 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "60 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "14.6 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 37990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK68IJ60I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "dwb98ij60i",
+    "name": "Series 4 Wall-Mounted Cooker Hood 90 cm Black",
+    "model": "DWB98IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/25909184_DWB98IJ60I_STP_def.webp",
+    "imageAlt": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 14.2 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "14.2 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 35490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
     "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
