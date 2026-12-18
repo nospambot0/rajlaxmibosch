@@ -72,7 +72,7 @@ export const blogArticles: BlogArticle[] = [
   {label:"Rajlaxmi Bosch — Cuttack information",href:"/bosch-appliances-cuttack"},
   {label:"Contact Rajlaxmi Enterprises",href:"/#contact"}
  ]
-}
+},
 {
  slug:"bosch-front-load-vs-top-load-washing-machine", title:"Bosch Front Load vs Top Load Washing Machines: Which Should You Choose?", shortTitle:"Front Load vs Top Load",
  description:"Compare front-load and top-load washing machines by cleaning routine, ergonomics, space, water use, maintenance and cost before choosing a Bosch washer.",
