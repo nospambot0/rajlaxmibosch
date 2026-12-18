@@ -38,8 +38,14 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
           "Ovens & cooking": "Cooking Appliance",
           "Vacuum cleaners": "Vacuum Cleaner",
         }[product.category] || "Home Appliance");
-  const title = `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
-  const description = `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
+  const capacity = product.specs.find((spec) => /^(capacity|load capacity)$/i.test(spec.label))?.value;
+  const isWashingMachine = product.category === "Washing machines";
+  const title = isWashingMachine && capacity
+    ? `Bosch ${capacity} Front Load Washing Machine ${product.model} | Rajlaxmi`
+    : `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
+  const description = isWashingMachine && capacity
+    ? `Bosch ${capacity} front-load washing machine ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
+    : `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -48,6 +54,14 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
     keywords: [
       `Bosch ${product.model}`,
       product.name,
+      ...(isWashingMachine ? [
+        "Bosch washing machine",
+        "Bosch front load washing machine",
+        ...(capacity ? [`Bosch washing machine ${capacity.replace(/\s+/g, "")}`, `Bosch ${capacity} front load washing machine`] : []),
+        `Bosch ${product.series.toLowerCase()} washing machine`,
+        "Bosch washing machine price",
+        "Bosch washing machine specifications",
+      ] : []),
       `Bosch ${product.categoryLabel}`,
       "Bosch appliances Bhubaneswar",
       "RAJLAXMI ENTERPRISES",
