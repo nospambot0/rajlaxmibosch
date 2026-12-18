@@ -1812,7 +1812,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 142500,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1864,7 +1864,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 72390,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1916,7 +1916,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 71790,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1968,7 +1968,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 70190,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2020,7 +2020,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 67290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2072,7 +2072,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 66190,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2124,7 +2124,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-05",
     "manufacturerMrp": 64690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3351,7 +3351,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-12",
     "manufacturerMrp": 119890,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KGN56LB42I",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3403,7 +3403,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-12",
     "manufacturerMrp": 62990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S21VI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3455,7 +3455,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-12",
     "manufacturerMrp": 61390,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S33VI",
-    "manufacturerMrpCheckedAt": "2026-12-12",
+    "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3671,6 +3671,110 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-18",
     "manufacturerMrp": 65090,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320SIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc29s22vi",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost",
+    "model": "CTC29S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/28222197_CTC29S22VI_STP_def.webp",
+    "imageAlt": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
+    "highlights": [
+      "Main colour of product: Shiney Silver",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1680x605x660 mm",
+      "Net weight: 59.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Shiney Silver"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1680x605x660 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "59.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 52590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "ctc29k02vi",
+    "name": "Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm",
+    "model": "CTC29K02VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/28222193_CTC29K02VI_STP_def.webp",
+    "imageAlt": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm",
+    "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
+    "highlights": [
+      "Main colour of product: Smoky Steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1680x605x660 mm",
+      "Net weight: 59.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Smoky Steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1680x605x660 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "59.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 52590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
     "manufacturerMrpCheckedAt": "2026-12-18",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
