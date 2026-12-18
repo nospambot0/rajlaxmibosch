@@ -1110,7 +1110,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "https://media3.bsh-group.com/Product_Shots/MCSA01858395_DIB098G50I_ChimneyHood_Bosch_PGA1_def.webp",
+    "image": "https://media3.bsh-group.com/Product_Shots/MCSA01859865_DIB128G50I_ChimneyHood_Bosch_STP_def.webp",
     "imageAlt": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
     "highlights": [
