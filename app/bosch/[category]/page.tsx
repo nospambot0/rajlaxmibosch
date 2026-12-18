@@ -131,18 +131,25 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
     ]
   },
   "Dishwashers": {
-    heading: "Find the right Bosch dishwasher installation type",
-    intro: "Bosch dishwashers can differ by installation format, width, place settings and wash programmes. Compare the individual product specifications carefully, especially if you are planning a built-in kitchen.",
+    heading: "Compare Bosch dishwasher models, prices and place settings",
+    intro: "Looking for a Bosch dishwasher in India? Compare the Bosch models currently listed by Rajlaxmi Enterprises in Bhubaneswar. The catalogue includes Series 4 and Series 6 options, freestanding, fully integrated and semi-integrated formats, and models with 14 or 15 place settings. Check each model page for verified specifications and Bosch-published MRP, then enquire for Rajlaxmi's current offer price and availability.",
     points: [
-      "Freestanding models can be positioned independently where the required connections are available",
-      "Fully integrated and semi-integrated models are designed for fitted-kitchen installations",
-      "Check width, place settings, water connection and installation requirements before purchase",
-      "Ask the retailer about installation support and local availability for the exact model"
+      "Freestanding Bosch dishwashers: compare SMS6IKI01I (14 place settings), SMS6HMI01I (15 place settings), SMS46KI03I (15 place settings) and SMS6HVI01I (14 place settings).",
+      "Bosch Series 6 dishwasher options include freestanding models such as SMS6IKI01I, SMS6HMI01I, SMS6HVI01I and SMS66GB01I. Compare the features and place settings on each product page.",
+      "Built-in Bosch dishwasher choices in the listed range include fully integrated SMV6HMX01I and semi-integrated SMI4IKS00I. Confirm the cabinet format and installation requirements before purchase.",
+      "Most listed models are 60 cm wide. Check the exact product dimensions, installation format and kitchen fit in the model specifications.",
+      "Compare 14-place and 15-place dishwashers by household load, basket layout, programme options and water consumption where those details are published.",
+      "Use the exact model number when comparing Bosch dishwasher prices. The page shows Bosch-published MRP where verified; Rajlaxmi's offer price, stock and delivery are confirmed on enquiry."
     ],
     faqs: [
-      { question: "Where can I buy Bosch dishwashers in Bhubaneswar?", answer: "Contact RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar and service coverage for Bhubaneswar and Cuttack." },
-      { question: "What is the difference between freestanding and built-in Bosch dishwashers?", answer: "Freestanding dishwashers are designed to stand independently, while fully integrated and semi-integrated models are intended for fitted-kitchen cabinetry. Check each model's installation details before choosing." },
-      { question: "How can I confirm Bosch dishwasher price and availability?", answer: "Use the model details on this page and enquire with RAJLAXMI ENTERPRISES for the current offer price, stock and delivery information." }
+      { question: "Where can I buy a Bosch dishwasher in Bhubaneswar?", answer: "You can enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. Contact the team to confirm the model, current offer price, stock and whether it is available to view." },
+      { question: "What is the Bosch dishwasher price in India?", answer: "Bosch dishwasher prices vary by model, Series, place settings and installation format. This catalogue displays Bosch-published MRP where verified. Contact Rajlaxmi Enterprises for the current offer price and availability in Bhubaneswar or Cuttack." },
+      { question: "Which Bosch dishwasher models are listed by Rajlaxmi?", answer: "The current catalogue includes Series 4 and Series 6 models, including freestanding, fully integrated and semi-integrated dishwashers. Check the product cards for exact model numbers and specifications." },
+      { question: "Does Rajlaxmi have a Bosch Series 6 dishwasher?", answer: "Yes. The listed range includes several Series 6 dishwasher models. Compare the exact model number, place settings, functions and Bosch MRP on this page." },
+      { question: "Should I choose a 14-place or 15-place Bosch dishwasher?", answer: "Place settings indicate the dishwasher's rated loading capacity. Consider your household size, cookware and usual daily load, then compare the basket layout and dimensions of the exact model." },
+      { question: "Does Rajlaxmi list built-in Bosch dishwashers?", answer: "Yes. The catalogue includes fully integrated and semi-integrated Bosch dishwasher models as well as freestanding options. Confirm the required cabinetry, dimensions and installation details before purchase." },
+      { question: "What are the dimensions of a Bosch dishwasher?", answer: "Several listed models are 60 cm wide, but height and depth and installation details can vary. Open the individual product page and check its verified dimensions before planning the space." },
+      { question: "Can I enquire about Bosch dishwasher price in Cuttack?", answer: "Yes. RAJLAXMI ENTERPRISES serves customers in Bhubaneswar and Cuttack from its Bhubaneswar showroom. Share the model number to confirm the current offer price, stock and delivery." }
     ]
   }
   ,
@@ -212,8 +219,8 @@ export async function generateMetadata({
       description: "Explore Bosch refrigerators and fridge-freezers. Compare dimensions, cooling features and verified MRP at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
     },
     "Dishwashers": {
-      title: "Bosch Dishwashers in Bhubaneswar & Cuttack | Rajlaxmi",
-      description: "Compare Bosch freestanding and built-in dishwashers at Rajlaxmi Enterprises. Check models, features and verified MRP. Enquire for price in Bhubaneswar & Cuttack."
+      title: "Bosch Dishwasher Price, Models & Showroom in Bhubaneswar | Rajlaxmi",
+      description: "Explore Bosch dishwasher models and prices at Rajlaxmi Enterprises. Compare Series 4 and 6, 14 and 15 place settings, freestanding and built-in models. Enquire in Bhubaneswar & Cuttack."
     },
     "Ovens & cooking": {
       title: "Bosch Ovens & Cooking Appliances in Bhubaneswar & Cuttack | Rajlaxmi",
@@ -255,6 +262,29 @@ export async function generateMetadata({
       "Bosch washing machine specifications",
       "Bosch washing machine Bhubaneswar",
       "Bosch washing machine Cuttack",
+      "RAJLAXMI ENTERPRISES",
+      "BOSCH BRAND STORE",
+    ] : page.category === "Dishwashers" ? [
+      "Bosch dishwasher",
+      "Bosch dishwasher price",
+      "Bosch dishwasher price in India",
+      "Bosch dishwasher models and prices",
+      "Bosch dishwasher India",
+      "Bosch dishwasher machine",
+      "Bosch dishwashing machine",
+      "Bosch Series 6 dishwasher",
+      "Bosch Series 4 dishwasher",
+      "Bosch 14 place dishwasher",
+      "Bosch 15 place dishwasher",
+      "Bosch 14 place setting dishwasher",
+      "Bosch 15 place setting dishwasher",
+      "Bosch freestanding dishwasher",
+      "Bosch built in dishwasher",
+      "Bosch inbuilt dishwasher",
+      "Bosch dishwasher dimensions",
+      "Bosch dishwasher Bhubaneswar",
+      "Bosch dishwasher Cuttack",
+      "Bosch dishwasher showroom",
       "RAJLAXMI ENTERPRISES",
       "BOSCH BRAND STORE",
     ] : [
