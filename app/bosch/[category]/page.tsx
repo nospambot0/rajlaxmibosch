@@ -211,7 +211,7 @@ export async function generateMetadata({
 
   const categoryMetadata: Record<string, { title: string; description: string }> = {
     "Washing machines": {
-      title: "Bosch Washing Machine in Bhubaneswar & Cuttack | 8–10 kg Front Load | Rajlaxmi",
+      title: "Bosch Washing Machines in Bhubaneswar & Cuttack | 8–10 kg Front Load",
       description: "Compare Bosch 8 kg, 9 kg and 10 kg front-load washing machines by Series, spin speed and features at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
     },
     "Refrigerators": {
