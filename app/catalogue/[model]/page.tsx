@@ -40,12 +40,18 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
         }[product.category] || "Home Appliance");
   const capacity = product.specs.find((spec) => /^(capacity|load capacity)$/i.test(spec.label))?.value;
   const isWashingMachine = product.category === "Washing machines";
+  const isDishwasher = product.category === "Dishwashers";
+  const placeSettings = product.specs.find((spec) => /place settings/i.test(spec.label))?.value;
   const title = isWashingMachine && capacity
     ? `Bosch ${capacity} Front Load Washing Machine ${product.model} | Rajlaxmi`
-    : `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
+    : isDishwasher
+      ? `Bosch Dishwasher ${product.model}${placeSettings ? ` ${placeSettings} Place` : ""} | Rajlaxmi Bhubaneswar`
+      : `Bosch ${product.model} ${productType} in Bhubaneswar | Rajlaxmi`;
   const description = isWashingMachine && capacity
     ? `Bosch ${capacity} front-load washing machine ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
-    : `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
+    : isDishwasher
+      ? `Explore Bosch dishwasher ${product.model} at Rajlaxmi Enterprises. ${product.summary} Check Bosch MRP and enquire for price in Bhubaneswar or Cuttack.`.slice(0, 160)
+      : `Explore Bosch ${product.model} at Rajlaxmi Enterprises, Bhubaneswar. ${product.summary} Enquire for current price, stock and delivery in Bhubaneswar or Cuttack.`.slice(0, 160);
   const canonical = `/catalogue/${product.model.toLowerCase()}`;
 
   return {
@@ -61,6 +67,14 @@ export async function generateMetadata({ params }: { params: Promise<ProductPara
         `Bosch ${product.series.toLowerCase()} washing machine`,
         "Bosch washing machine price",
         "Bosch washing machine specifications",
+      ] : []),
+      ...(isDishwasher ? [
+        "Bosch dishwasher",
+        "Bosch dishwasher price",
+        `Bosch ${product.series.toLowerCase()} dishwasher`,
+        ...(placeSettings ? [`Bosch ${placeSettings} place dishwasher`] : []),
+        product.officialUrl.includes("/built-in-dishwashers/") ? "Bosch built in dishwasher" : "Bosch freestanding dishwasher",
+        "Bosch dishwasher dimensions",
       ] : []),
       `Bosch ${product.categoryLabel}`,
       "Bosch appliances Bhubaneswar",
