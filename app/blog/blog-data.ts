@@ -7,7 +7,7 @@ export type BlogSection = {
 };
 export type BlogArticle = {
   slug: string; title: string; shortTitle: string; description: string; keyword: string;
-  category: string; readTime: string; publishedAt: string; image: string; imageAlt: string;
+  category: string; readTime: string; publishedAt: string; updatedAt?: string; image: string; imageAlt: string;
   intro: string; sections: BlogSection[]; faqs: { question: string; answer: string }[];
   related: { label: string; href: string }[];
 };
