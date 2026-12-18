@@ -249,7 +249,6 @@ export async function generateMetadata({
       "Bosch 9kg washing machine",
       "Bosch washing machine 10kg",
       "Bosch washing machine 8kg front load",
-      "Bosch washing machine 7kg front load",
       "Bosch Series 2 washing machine",
       "Bosch Series 4 washing machine",
       "Bosch Series 6 washing machine",
