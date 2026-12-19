@@ -2680,7 +2680,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 16475,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2784,7 +2784,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 12686,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2836,7 +2836,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 12686,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2888,7 +2888,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11975,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2940,7 +2940,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11975,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2992,7 +2992,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11498,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3044,7 +3044,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11399,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3148,7 +3148,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-11",
     "manufacturerMrp": 10500,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG8714C4KI",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3200,7 +3200,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-11",
     "manufacturerMrp": 9900,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG6414A1KI",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3247,7 +3247,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-11",
     "manufacturerMrp": 9900,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MJ4412A1GI",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3880,6 +3880,110 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 35490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
     "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8642bin",
+    "name": "Mixer Grinder TrueMixx Pro 750 W Dark grey metallic",
+    "model": "MGM8642BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02849665_J2427_2177501_MGM8642BIN_korr_def.webp",
+    "imageAlt": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 750 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 4.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "4.8 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-19",
+    "manufacturerMrp": 11399,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mgm8842rin",
+    "name": "Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic",
+    "model": "MGM8842RIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/26915488_K5408_MGM8842RIN_STP_deep_red_black_tif_def.webp",
+    "imageAlt": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Deep red, Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Deep red, Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-19",
+    "manufacturerMrp": 10985,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
