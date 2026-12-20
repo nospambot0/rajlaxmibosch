@@ -509,3 +509,29 @@ body { font-size: 16px; line-height: 1.65; -webkit-font-smoothing: auto; }
 .blog-article-cta{margin-top:55px;padding:35px;background:#20221f;color:#f7f6f2}.blog-article-cta .blog-eyebrow{color:#b8bab1}.blog-article-cta h2{font-size:clamp(31px,4vw,45px);line-height:1.05;font-weight:500;letter-spacing:-.055em;margin:0 0 16px}.blog-article-cta>p:not(.blog-eyebrow){font-size:13px;line-height:1.85;color:#c0c1b9;margin:0 0 22px}
 @media(max-width:850px){.blog-article-layout{grid-template-columns:1fr;gap:30px}.blog-toc{position:static}.blog-toc ol{columns:2}.blog-card-featured{grid-template-columns:1fr}.blog-card-featured .blog-card-image{height:330px}.blog-cta{grid-template-columns:1fr;gap:25px}}
 @media(max-width:620px){.blog-topbar{height:72px;padding:0 6%}.blog-brand{font-size:24px}.blog-topbar nav{gap:13px;font-size:10px}.blog-topbar nav a:first-child{display:none}.blog-hero{padding:75px 7% 60px}.blog-hero-meta{flex-wrap:wrap;font-size:8px}.blog-listing{padding:60px 6% 75px}.blog-section-heading{display:block}.blog-section-heading>p{margin-top:18px}.blog-grid{grid-template-columns:1fr;gap:30px}.blog-card-featured{grid-column:auto}.blog-card-image,.blog-card-featured .blog-card-image{height:260px}.blog-card-featured .blog-card-copy{padding-top:18px}.blog-cta{padding:60px 7%}.blog-footer{padding:25px 6%;align-items:flex-start;flex-direction:column;gap:10px}.blog-article{padding-top:25px}.blog-breadcrumb{padding:0 6%;margin-bottom:28px}.blog-article-header{padding:0 6%}.blog-article-intro{font-size:15px}.blog-article-hero{margin:0 0 40px;padding:25px 6%}.blog-article-hero img{height:260px}.blog-article-layout{padding:0 6%}.blog-toc ol{columns:1}.blog-content-section p,.blog-faq details p{font-size:14px}.blog-related>div{grid-template-columns:1fr}.blog-article-cta{padding:27px 22px}}
+
+
+/* Shared Rajlaxmi + Bosch header on every route */
+.global-site-header{position:relative;z-index:30;background:#f3f3ef;color:#171816;border-bottom:1px solid #d5d5ce}
+.global-header-top{height:108px;padding:0 5.1%;display:flex;align-items:center;justify-content:space-between;background:#171816;color:#f4f3ef}
+.global-top-brand,.global-top-location{font-family:var(--mono);font-size:clamp(13px,1.8vw,23px);letter-spacing:.16em}
+.global-top-location span{margin-left:10px}
+.global-header-main{min-height:230px;padding:32px 5.1%;display:flex;align-items:center;justify-content:space-between;gap:28px;background:#f3f3ef}
+.global-brand-lockup{display:flex;align-items:center;gap:40px;min-width:0}
+.global-rajlaxmi{display:flex;flex-direction:column;gap:10px;white-space:nowrap}
+.global-rajlaxmi>span{font-size:clamp(42px,5.2vw,78px);font-weight:750;letter-spacing:-.095em;line-height:.95}
+.global-red-dot{color:#e30613}
+.global-rajlaxmi small,.global-bosch small{font-family:var(--mono);font-size:clamp(10px,1.35vw,17px);letter-spacing:.2em;color:#77786f}
+.global-brand-divider{height:96px;width:1px;background:#d2d2cb;flex:0 0 1px}
+.global-bosch{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.global-bosch img{display:block;width:clamp(150px,20vw,250px);height:auto}
+.global-menu{position:relative;flex:0 0 auto}
+.global-menu summary{list-style:none;cursor:pointer;border:2px solid #bfc0b9;min-width:248px;height:128px;padding:0 42px;display:flex;align-items:center;justify-content:space-between;font-size:clamp(22px,2.5vw,34px);background:#f3f3ef}
+.global-menu summary::-webkit-details-marker{display:none}
+.global-menu summary span{font-size:27px;margin-left:30px}
+.global-menu nav{position:absolute;right:0;top:calc(100% + 10px);width:min(320px,82vw);padding:10px;background:#f3f3ef;border:1px solid #c9c9c1;box-shadow:0 16px 40px #0002;display:flex;flex-direction:column}
+.global-menu nav a{padding:13px 15px;border-bottom:1px solid #deded7;font-size:15px}
+.global-menu nav a:last-child{border-bottom:0}
+.global-menu nav a:hover{color:#d71920;background:#e9e9e3}
+@media(max-width:680px){.global-header-top{height:62px;padding:0 5%}.global-top-brand,.global-top-location{font-size:10px;letter-spacing:.1em}.global-header-main{min-height:116px;padding:18px 5%;gap:12px}.global-brand-lockup{gap:13px}.global-rajlaxmi{gap:5px}.global-rajlaxmi>span{font-size:clamp(30px,8.5vw,43px)}.global-rajlaxmi small{font-size:7px;letter-spacing:.13em}.global-brand-divider{height:52px}.global-bosch{gap:4px}.global-bosch img{width:clamp(90px,24vw,125px)}.global-bosch small{font-size:6px;letter-spacing:.12em}.global-menu summary{min-width:88px;height:56px;padding:0 12px;font-size:16px;border-width:1px}.global-menu summary span{font-size:18px;margin-left:8px}}
+@media(max-width:390px){.global-brand-lockup{gap:9px}.global-brand-divider{height:44px}.global-rajlaxmi>span{font-size:29px}.global-bosch img{width:82px}.global-menu summary{min-width:76px;padding:0 9px;font-size:14px}}
