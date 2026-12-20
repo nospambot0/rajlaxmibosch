@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function BlogIndexPage() {
   return (
     <main className="blog-page">
-      <header className="blog-topbar"><Link href="/" className="blog-brand">rajlaxmi<span>.</span><small>ENTERPRISES · BOSCH HOME APPLIANCES</small></Link><nav><Link href="/catalogue">Catalogue</Link><Link href="/blog" aria-current="page">Guides &amp; advice</Link><Link href="/#contact">Enquire</Link></nav></header>
+      
       <section className="blog-hero">
         <p className="blog-eyebrow">THE RAJLAXMI JOURNAL · BHUBANESWAR &amp; CUTTACK</p>
         <h1>Choose with<br/><em>confidence.</em></h1>
