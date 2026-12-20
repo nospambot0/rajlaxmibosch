@@ -23,48 +23,6 @@ const highlights = [
 export default function HomePage() {
   return (
     <main id="top">
-      <div className="announcement">
-        <span>RAJLAXMI ENTERPRISES</span>
-        <span className="announcement-center">BOSCH BRAND STORE</span>
-        <a href="#contact">Bhubaneswar &amp; Cuttack <span aria-hidden="true">↗</span></a>
-      </div>
-
-      <header className="site-header">
-        <div className="header-brand">
-          <a className="wordmark" href="/" aria-label="Rajlaxmi Enterprises home">
-            <span className="wordmark-name">rajlaxmi<span>.</span></span>
-            <span className="wordmark-caption">ENTERPRISES</span>
-          </a>
-          <span className="brand-divider" aria-hidden="true" />
-          <a className="bosch-brand" href="https://www.bosch-home.in/" target="_blank" rel="noreferrer" aria-label="Bosch Home Appliances">
-            <img className="bosch-header-logo" src="/bosch-logo.svg" alt="Bosch" />
-            <span className="bosch-brand-caption">HOME APPLIANCES</span>
-          </a>
-        </div>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="/catalogue">Catalogue</a>
-          <a href="/bosch/washing-machines-bhubaneswar">Washing machines</a>
-          <a href="/blog">Guides &amp; advice</a>
-          <a href="#collections">Collections</a>
-          <a href="#experience">The experience</a>
-          <a href="#about">About us</a>
-          <a href="#contact">Visit & enquire</a>
-        </nav>
-        <a className="header-cta" href="#contact">Talk to our team <span aria-hidden="true">↗</span></a>
-        <details className="mobile-nav-dropdown">
-          <summary>Menu <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Mobile navigation">
-            <a href="/catalogue">Catalogue</a>
-            <a href="/bosch/washing-machines-bhubaneswar">Washing machines</a>
-            <a href="/blog">Guides &amp; advice</a>
-            <a href="/#collections">Collections</a>
-            <a href="/#experience">The experience</a>
-            <a href="/#about">About us</a>
-            <a href="/#contact">Visit &amp; enquire</a>
-          </nav>
-        </details>
-      </header>
-
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow"><span className="eyebrow-line" /> A BETTER WAY TO LIVE</p>
