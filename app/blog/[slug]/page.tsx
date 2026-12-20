@@ -38,7 +38,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   return (
     <main className="blog-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
-      <header className="blog-topbar"><Link href="/" className="blog-brand">rajlaxmi<span>.</span><small>ENTERPRISES · BOSCH HOME APPLIANCES</small></Link><nav><Link href="/catalogue">Catalogue</Link><Link href="/blog">Guides &amp; advice</Link><Link href="/#contact">Enquire</Link></nav></header>
+      
       <article className="blog-article">
         <div className="blog-breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/blog">Blog</Link><span>/</span><span>{article.shortTitle}</span></div>
         <header className="blog-article-header"><p className="blog-eyebrow">{article.category.toUpperCase()} · RAJLAXMI ENTERPRISES</p><h1>{article.title}</h1><p className="blog-article-intro">{article.intro}</p><div className="blog-card-meta"><span>{publishedDate}</span><span>{article.readTime}</span><span>BHUBANESWAR · CUTTACK · ODISHA</span></div></header>
