@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import SiteHeader from "@/components/SiteHeader";
 
 const siteUrl = "https://rajlaxmibosch.com";
 
@@ -94,6 +95,7 @@ export default function RootLayout({
             __html: JSON.stringify(businessStructuredData).replace(/</g, "\\u003c"),
           }}
         />
+        <SiteHeader />
         {children}
       </body>
     </html>
