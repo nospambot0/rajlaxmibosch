@@ -10,7 +10,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HMC00I Series 6 free-standing dishwasher 60 cm Brushed black steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS6HMC00I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS6HMC00I Series 6 free-standing dishwasher 60 cm Brushed black steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/24361104_SMS6HMC00I_PGA1_def.webp",
+    "imageAlt": "Bosch SMS6HMC00I Series 6 free-standing dishwasher 60 cm Brushed black steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMC00I",
+    "highlights": [
+      "Main colour of product: Brushed black steel anti-fingerprint",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 50.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed black steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "50.8 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 80990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMC00I",
+    "manufacturerMrpCheckedAt": "2026-12-01",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS6HMC00I Series 6 free-standing dishwasher 60 cm Brushed black steel anti-fingerprint",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMC00I",
     "highlights": [
@@ -62,7 +110,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 4",
     "summary": "Bosch SMS46KI03I Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS46KI03I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 4",
+    "summary": "Bosch SMS46KI03I Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23589994_SMS46KI03I_PGA1_def.webp",
+    "imageAlt": "Bosch SMS46KI03I Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS46KI03I",
+    "highlights": [
+      "Main colour of product: Brushed steel anti-fingerprint",
+      "Home Connect: No",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 52.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "52.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 73490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS46KI03I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS46KI03I Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS46KI03I",
     "highlights": [
@@ -114,7 +210,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6IKI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS6IKI01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS6IKI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23590230_SMS6IKI01I_PGA1_def.webp",
+    "imageAlt": "Bosch SMS6IKI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6IKI01I",
+    "highlights": [
+      "Main colour of product: Brushed steel anti-fingerprint",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 44.9 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "44.9 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 65490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6IKI01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS6IKI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6IKI01I",
     "highlights": [
@@ -166,7 +310,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GB01I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS66GB01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS66GB01I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/27591458_SMS66GB01I_PGA1_def.webp",
+    "imageAlt": "Bosch SMS66GB01I Series 6 free-standing dishwasher 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: No",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 44.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "44.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 64490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS66GB01I Series 6 free-standing dishwasher 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
     "highlights": [
@@ -218,7 +410,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS66GI01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS66GI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02680218_i7966_2030031_SMS66GI01I_PGA3_def.webp",
+    "imageAlt": "Bosch SMS66GI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GI01I",
+    "highlights": [
+      "Main colour of product: Brushed steel anti-fingerprint",
+      "Home Connect: No",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 44.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "44.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 61990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GI01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS66GI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GI01I",
     "highlights": [
@@ -270,7 +510,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 4",
     "summary": "Bosch SMV46KX01I Series 4 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMV46KX01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 4",
+    "summary": "Bosch SMV46KX01I Series 4 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02916473_J1049_2247743_SMV46KX01I_PGA3_def.webp",
+    "imageAlt": "Bosch SMV46KX01I Series 4 fully-integrated dishwasher 60 cm",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV46KX01I",
+    "highlights": [
+      "Main colour of product: Not applicable",
+      "Home Connect: No",
+      "Water consumption: 9.5 l",
+      "Dimensions: 815x598x550 mm",
+      "Net weight: 30.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Not applicable"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x550 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "30.8 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 77390,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV46KX01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMV46KX01I Series 4 fully-integrated dishwasher 60 cm",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV46KX01I",
     "highlights": [
@@ -322,7 +610,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HVI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS6HVI01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS6HVI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23586220_SMS6HVI01I_PGA1_def.webp",
+    "imageAlt": "Bosch SMS6HVI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HVI01I",
+    "highlights": [
+      "Main colour of product: Brushed steel anti-fingerprint",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 50.5 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "50.5 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 69690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HVI01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS6HVI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HVI01I",
     "highlights": [
@@ -374,7 +710,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GW01I Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS66GW01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS66GW01I Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02680221_i7968_2030034_SMS66GW01I_PGA3_def.webp",
+    "imageAlt": "Bosch SMS66GW01I Series 6 free-standing dishwasher 60 cm White",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GW01I",
+    "highlights": [
+      "Main colour of product: White",
+      "Home Connect: No",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 43.6 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "White"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "43.6 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-01",
+    "manufacturerMrp": 57990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GW01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS66GW01I Series 6 free-standing dishwasher 60 cm White",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GW01I",
     "highlights": [
@@ -426,7 +810,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA2740SIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28622194_WGA2740SIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 66 l",
+      "Net weight: 73.6 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "66 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.6 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 91490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA2740SIN",
     "highlights": [
@@ -478,7 +910,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA254IRIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/27234481_WGA254IRIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg, Cast iron grey",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Main colour of product: Cast iron grey",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Cast iron grey"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 77690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg, Cast iron grey",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
     "highlights": [
@@ -534,7 +1018,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA254ISIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/26943401_WGA254ISIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 76690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
     "highlights": [
@@ -586,7 +1118,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA254ZPIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25796552_WGA254ZPIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 81890,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
     "highlights": [
@@ -642,7 +1226,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA254ZSIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25838191_WGA254ZSIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 71490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
+    "manufacturerMrpCheckedAt": "2026-12-14",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
     "highlights": [
@@ -694,7 +1326,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA244ZPIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/24491170_WGA244ZPIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 77690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
     "highlights": [
@@ -750,7 +1434,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA244ZTIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/24511598_WGA244ZTIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 69290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
     "highlights": [
@@ -806,7 +1542,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA244ZSIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/24491172_WGA244ZSIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 60 l",
+      "Net weight: 73.8 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "60 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "73.8 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-02",
+    "manufacturerMrp": 69290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
     "highlights": [
@@ -858,7 +1642,67 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch HJG852YG0I Series 6 Built-in Oven 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "HJG852YG0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch HJG852YG0I Series 6 Built-in Oven 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25868807_HJG852YG0I_PGA3_def.webp",
+    "imageAlt": "Bosch HJG852YG0I Series 6 Built-in Oven 60 x 60 cm Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Number of automatic programmes: 30",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "30"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "35.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3600 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 148990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch HJG852YG0I Series 6 Built-in Oven 60 x 60 cm Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
     "highlights": [
@@ -922,7 +1766,67 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch HJG852YB0I Series 6 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "HJG852YB0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch HJG852YB0I Series 6 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25861894_HJG852YB0I_PGA_1_def.webp",
+    "imageAlt": "Bosch HJG852YB0I Series 6 Built-in Oven 60 x 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Number of automatic programmes: 30",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "30"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat, Hot air grilling"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "35.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3600 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 135000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch HJG852YB0I Series 6 Built-in Oven 60 x 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
     "highlights": [
@@ -986,7 +1890,67 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "HUA716EG0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25862471_HUA716EG0I_PGA_1_def.webp",
+    "imageAlt": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Number of automatic programmes: 10",
+      "Cooking method: Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 76 l",
+      "Dimensions: 595x594x548 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "10"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Air fry, Full width grill, Hotair gentle, Hot Air, Conventional heat, Pizza setting, Bottom heat"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "76 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "32.9 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3400 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 132990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I",
+    "manufacturerMrpCheckedAt": "2026-12-03",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HUA716EG0I",
     "highlights": [
@@ -1050,7 +2014,63 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 2",
     "summary": "Bosch HBF532BA0I Series 2 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "HBF532BA0I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 2",
+    "summary": "Bosch HBF532BA0I Series 2 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/16134473_HBF512BA0R_PGA1_def.webp",
+    "imageAlt": "Bosch HBF532BA0I Series 2 Built-in Oven 60 x 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Cooking method: Hotair gentle, Hot Air, Conventional heat, Hot air grilling, Full width variable grill",
+      "Usable volume (of cavity) - NEW (2010/30/EC): 66 l",
+      "Dimensions: 595x594x548 mm",
+      "Net weight: 31.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Hotair gentle, Hot Air, Conventional heat, Hot air grilling, Full width variable grill"
+      },
+      {
+        "label": "Usable volume (of cavity) - NEW (2010/30/EC)",
+        "value": "66 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "595x594x548 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "31.0 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "3300 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 98490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch HBF532BA0I Series 2 Built-in Oven 60 x 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HBF532BA0I",
     "highlights": [
@@ -1110,7 +2130,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DIB128G50I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA01859865_DIB128G50I_ChimneyHood_Bosch_STP_def.webp",
+    "imageAlt": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
+    "highlights": [
+      "Colour: Stainless Steel",
+      "Width: 120 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 29.4 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Width",
+        "value": "120 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "29.4 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 83990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
     "highlights": [
@@ -1162,7 +2230,67 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "BEL554MH2I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/26319482_BEL554MH2I_PGA1_def.webp",
+    "imageAlt": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
+    "highlights": [
+      "Main colour of product: Dark grey metallic",
+      "Cavity capacity: 25 l",
+      "Number of automatic programmes: 8",
+      "Cooking method: Microwave, Quartz grill",
+      "Dimensions: 382x594x388 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark grey metallic"
+      },
+      {
+        "label": "Cavity capacity",
+        "value": "25 l"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "8"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Microwave, Quartz grill"
+      },
+      {
+        "label": "Dimensions",
+        "value": "382x594x388 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.3 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1450 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 79990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
     "highlights": [
@@ -1226,7 +2354,67 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "BEL554MB2I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/26319480_BEL554MB2I_PGA1_def.webp",
+    "imageAlt": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Cavity capacity: 25 l",
+      "Number of automatic programmes: 8",
+      "Cooking method: Microwave, Quartz grill",
+      "Dimensions: 382x594x388 mm"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Cavity capacity",
+        "value": "25 l"
+      },
+      {
+        "label": "Number of automatic programmes",
+        "value": "8"
+      },
+      {
+        "label": "Cooking method",
+        "value": "Microwave, Quartz grill"
+      },
+      {
+        "label": "Dimensions",
+        "value": "382x594x388 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.3 kg"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1450 W"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 78990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB2I",
     "highlights": [
@@ -1290,7 +2478,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DIB098G50I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA01858395_DIB098G50I_ChimneyHood_Bosch_PGA1_def.webp",
+    "imageAlt": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless Steel",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
+    "highlights": [
+      "Colour: Stainless Steel",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 26.8 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "26.8 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-03",
+    "manufacturerMrp": 75990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless Steel",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB098G50I",
     "highlights": [
@@ -1342,7 +2578,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA242ISIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28764073_WGA242ISIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 69290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
     "highlights": [
@@ -1394,7 +2678,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA1420PIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23188982_WGA1420PIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 72490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
     "highlights": [
@@ -1450,7 +2786,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA1420SIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23143961_WGA1420SIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 68290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
     "highlights": [
@@ -1502,7 +2886,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA1420TIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/24731108_WGA1420TIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 70490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
     "highlights": [
@@ -1558,7 +2994,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "PNF9B6F20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/20630920_PNF9B6F20I_PGA1_def.webp",
+    "imageAlt": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 65490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
+    "manufacturerMrpCheckedAt": "2026-12-09",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I",
     "highlights": [
@@ -1605,7 +3084,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "PND7B6G20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/20790467_PND7B6G20I_PGA2_def.webp",
+    "imageAlt": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 75 cm",
+      "Dimensions: 45x752x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "75 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x752x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 58990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
     "highlights": [
@@ -1652,7 +3174,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "PND7B6F20I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/20790600_PND7B6F20I_PGA4_def.webp",
+    "imageAlt": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 75 cm",
+      "Dimensions: 45x752x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "75 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x752x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 52990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
     "highlights": [
@@ -1699,7 +3264,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DWK98IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/26060188_DWK98IJ60I_PGA3_def.webp",
+    "imageAlt": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 18.6 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "18.6 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-04",
+    "manufacturerMrp": 41990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
     "highlights": [
@@ -1751,7 +3364,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 8",
     "summary": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "KIF81HD31I",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 8",
+    "summary": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/22116782_KIF81HD31I_PGA1_def.webp",
+    "imageAlt": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridges/built-in-fridges/KIF81HD31I",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 190000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridges/built-in-fridges/KIF81HD31I",
+    "manufacturerMrpCheckedAt": "2026-12-12",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridges/built-in-fridges/KIF81HD31I",
     "highlights": [],
@@ -1776,7 +3410,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Bosch",
     "summary": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "KCP88E256I",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Bosch",
+    "summary": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28771632_KCP88E256I_PGA1_def.webp",
+    "imageAlt": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
+    "highlights": [
+      "Main colour of product: Dark lake",
+      "Home Connect: No",
+      "Noise level: 36 dB(A) re 1 pW",
+      "Dimensions: 1925x842x594 mm",
+      "Net weight: 105.7 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "36 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1925x842x594 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "105.7 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 142500,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KCP88E256I",
     "highlights": [
@@ -1828,7 +3510,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC39S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28043035_CTC39S22VI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
+    "highlights": [
+      "Main colour of product: Fine steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x678 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Fine steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x678 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 72390,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39S22VI",
     "highlights": [
@@ -1880,7 +3610,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC39K21AI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28043021_CTC39K21AI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
+    "highlights": [
+      "Main colour of product: Black pearl",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x678 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black pearl"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x678 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 71790,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC39K21AI",
     "highlights": [
@@ -1932,7 +3710,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CMC36K23VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 6",
+    "summary": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28465633_CMC36K23VI_PGA3_def.webp",
+    "imageAlt": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
+    "highlights": [
+      "Main colour of product: Black pearl",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1870x670x680 mm",
+      "Net weight: 78.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black pearl"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1870x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "78.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 70190,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI",
     "highlights": [
@@ -1984,7 +3810,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTN35L01PI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28043165_CTN35L01PI_PGA3_def.webp",
+    "imageAlt": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 67290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35L01PI",
     "highlights": [
@@ -2036,7 +3910,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC35U12AI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28779728_CTC35U12AI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
+    "highlights": [
+      "Main colour of product: Dark lake",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 66190,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35U12AI",
     "highlights": [
@@ -2088,7 +4010,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC35S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28043007_CTC35S22VI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
+    "highlights": [
+      "Main colour of product: Fine steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Fine steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-05",
+    "manufacturerMrp": 64690,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S22VI",
     "highlights": [
@@ -2140,7 +4110,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Floor care",
     "series": "Bosch",
     "summary": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "BCS71PETIN",
+    "category": "Vacuum cleaners",
+    "categoryLabel": "Floor care",
+    "series": "Bosch",
+    "summary": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23365338_BSH-EN-BO_HC_T17_BCS71PETIN_General_SecImg-07_plain_3200x1800_def.webp",
+    "imageAlt": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red",
+    "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS71PETIN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-06",
+    "manufacturerMrp": 58900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS71PETIN",
+    "manufacturerMrpCheckedAt": "2026-12-06",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red",
     "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS71PETIN",
     "highlights": [],
@@ -2165,7 +4156,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Floor care",
     "series": "Bosch",
     "summary": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "BCS711AIN",
+    "category": "Vacuum cleaners",
+    "categoryLabel": "Floor care",
+    "series": "Bosch",
+    "summary": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23587125_BSH-EN-BO_HC_T17_BCS711AIN_General_SecImg-13_plain_3200x1800_def.webp",
+    "imageAlt": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 Silver",
+    "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS711AIN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-06",
+    "manufacturerMrp": 41900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS711AIN",
+    "manufacturerMrpCheckedAt": "2026-12-06",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 Silver",
     "officialUrl": "https://www.bosch-home.in/en/product/vacuumcleaners/rechargeablefloorvacuumcleaners/unlimited/unlimited-7/BCS711AIN",
     "highlights": [],
@@ -2190,7 +4202,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMD6ZCX50E",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/15902188_SMD6ZCX50E_PGA1_def.webp",
+    "imageAlt": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cm",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
+    "highlights": [
+      "Main colour of product: Not applicable",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 815x598x550 mm",
+      "Net weight: 47.6 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Not applicable"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x550 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "47.6 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 163090,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cm",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
     "highlights": [
@@ -2242,7 +4302,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6ZCW37Q Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS6ZCW37Q",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS6ZCW37Q Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23587426_SMS6ZCW37Q_PGA1_def.webp",
+    "imageAlt": "Bosch SMS6ZCW37Q Series 6 free-standing dishwasher 60 cm White",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
+    "highlights": [
+      "Main colour of product: White",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 51.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "White"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "51.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 128490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS6ZCW37Q Series 6 free-standing dishwasher 60 cm White",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
     "highlights": [
@@ -2294,7 +4402,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMV6HMX01I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/23548829_SMV6HMX01I_PGA1_def.webp",
+    "imageAlt": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cm",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
+    "highlights": [
+      "Main colour of product: Not applicable",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 815x598x550 mm",
+      "Net weight: 34.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Not applicable"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x550 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "34.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 92490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cm",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
     "highlights": [
@@ -2346,7 +4502,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS4HMB62T Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS4HMB62T",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS4HMB62T Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/27677670_SMS4HMB62T_PGA1_def.webp",
+    "imageAlt": "Bosch SMS4HMB62T Series 6 free-standing dishwasher 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS4HMB62T",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 53.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "53.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 93490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS4HMB62T",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS4HMB62T Series 6 free-standing dishwasher 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS4HMB62T",
     "highlights": [
@@ -2398,7 +4602,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HMB00I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "SMS6HMB00I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMS6HMB00I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/27731136_SMS6HMB00I_STP_def.webp",
+    "imageAlt": "Bosch SMS6HMB00I Series 6 free-standing dishwasher 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 50.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "50.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 93490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch SMS6HMB00I Series 6 free-standing dishwasher 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
     "highlights": [
@@ -2450,7 +4702,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 8",
     "summary": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTL7181B0",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 8",
+    "summary": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28967678_CTL7181B0_flatwhite_display_PGA-D_3200x1800_def.webp",
+    "imageAlt": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/built-in-fully-automatic-coffee-machines/CTL7181B0",
+    "highlights": [
+      "Home Connect: Yes",
+      "Main colour of product: Black",
+      "Connection rating: 1500 W",
+      "Dimensions: 455x594x385 mm",
+      "Net weight: 21.5 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1500 W"
+      },
+      {
+        "label": "Dimensions",
+        "value": "455x594x385 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "21.5 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 349990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/built-in-fully-automatic-coffee-machines/CTL7181B0",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine Black",
     "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/built-in-fully-automatic-coffee-machines/CTL7181B0",
     "highlights": [
@@ -2502,7 +4802,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "TIS65621IN",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25870535_BSH-EN_BO_FAEM_812_TIS65621IN_General_Sec_Img-04_plain_3200x1800px_def.webp",
+    "imageAlt": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 Silver",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series6verocafe/TIS65621IN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 175000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series6verocafe/TIS65621IN",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 Silver",
     "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series6verocafe/TIS65621IN",
     "highlights": [],
@@ -2527,7 +4848,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 2",
     "summary": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "TIE20301IN",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Series 2",
+    "summary": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/21861515_BSH-EN_BO_FAEM_812_TIE20301_General_SecImg-02_3200x1800px_def.webp",
+    "imageAlt": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk Silver",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series2verocafe/TIE20301IN",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 110000,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series2verocafe/TIE20301IN",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk Silver",
     "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/fullyautomaticcoffeemachines/series2verocafe/TIE20301IN",
     "highlights": [],
@@ -2552,7 +4894,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch TKA3A034 Coffee maker CompactClass Extra Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "TKA3A034",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch TKA3A034 Coffee maker CompactClass Extra Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/19070977_website_FP_K11_TKA3A034_SecondaryImage01_def.webp",
+    "imageAlt": "Bosch TKA3A034 Coffee maker CompactClass Extra Red",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA3A034",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 3209,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA3A034",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch TKA3A034 Coffee maker CompactClass Extra Red",
     "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA3A034",
     "highlights": [],
@@ -2577,7 +4940,28 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "TKA6A643",
+    "category": "Coffee machines",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA01743847_BO_K_11_KF6_ComfortLine_TKA6A643_picture_KF2_front_ENG_210416_def.webp",
+    "imageAlt": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
+    "highlights": [],
+    "specs": [],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-07",
+    "manufacturerMrp": 4299,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
+    "manufacturerMrpCheckedAt": "2026-12-07",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/filter-coffee-makers/filter-coffee-makers/TKA6A643",
     "highlights": [],
@@ -2602,7 +4986,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "PPQ9B6O90I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02415261_PPQ9B6O90_GasHob_build-in_Bosch_PGA1_def.webp",
+    "imageAlt": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPQ9B6O90I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-08",
+    "manufacturerMrp": 53490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPQ9B6O90I",
+    "manufacturerMrpCheckedAt": "2026-12-08",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPQ9B6O90I",
     "highlights": [
@@ -2649,7 +5076,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MP8515A1KI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28121976_MP8514A1KI_MP8515A1KI_Detail_Lock_System_V1_packaging_def.webp",
+    "imageAlt": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
+    "highlights": [
+      "Connection rating: 800 W",
+      "Capacity: 2.0 l",
+      "Main colour of product: Black",
+      "Net weight: 5.5 kg"
+    ],
+    "specs": [
+      {
+        "label": "Connection rating",
+        "value": "800 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "2.0 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.5 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 16475,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
     "highlights": [
@@ -2696,7 +5166,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8856BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/22226352_MGM8856BIN_MG_Motor_Coupler_Heavy_Duty_v02_F39_def.webp",
+    "imageAlt": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8856BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 13496,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8856BIN",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8856BIN",
     "highlights": [
@@ -2748,7 +5266,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8842DIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/20839438_MGM8842DIN_STP_D_def.webp",
+    "imageAlt": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Dark blue",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark blue"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 12686,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
     "highlights": [
@@ -2800,7 +5366,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 W. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8842GIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 W. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/15810587_BO_U_16_other_TrueMixx_Pro_MGM8842GIN_picture_KF1_front_ENG_010720_def.webp",
+    "imageAlt": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 W",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black grey",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black grey"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 12686,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 W",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
     "highlights": [
@@ -2852,7 +5466,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8842BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11975,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
     "highlights": [
@@ -2904,7 +5566,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8842MIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11975,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
     "highlights": [
@@ -2956,7 +5666,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8844BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCSA02712979_BO_U_16_other_TrueMixx_MGM8842MIN_picture_KF1_front_ENG_290518_def.webp",
+    "imageAlt": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11498,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
     "highlights": [
@@ -3008,7 +5766,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8836BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/26275967_MGM8836BIN_TrueMixxPro_MainUnit_FRONTAL_F39_def.webp",
+    "imageAlt": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 11399,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
     "highlights": [
@@ -3060,7 +5866,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DWKF68G60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/19424625_DWKF68G60I_PGA3_def.webp",
+    "imageAlt": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 60 cm",
+      "Dimensions: Width of the appliance",
+      "Net weight: 21.3 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "60 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Width of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "21.3 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-09",
+    "manufacturerMrp": 38490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWKF68G60I",
     "highlights": [
@@ -3112,7 +5966,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MG8714C4KI Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MG8714C4KI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MG8714C4KI Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/28054517_MG8714C4KI_STP_27802030_2025_12_15_def.webp",
+    "imageAlt": "Bosch MG8714C4KI Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG8714C4KI",
+    "highlights": [
+      "Dimensions: 264x200x185 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 6.0 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "264x200x185 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "6.0 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-11",
+    "manufacturerMrp": 10500,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG8714C4KI",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MG8714C4KI Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG8714C4KI",
     "highlights": [
@@ -3164,7 +6066,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MG6414A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MG6414A1KI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MG6414A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/25324868_MGxxxxA1KI_TrueMixx_frontal_def.webp",
+    "imageAlt": "Bosch MG6414A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG6414A1KI",
+    "highlights": [
+      "Dimensions: 495x214x248 mm",
+      "Connection rating: 750 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x214x248 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-11",
+    "manufacturerMrp": 9900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG6414A1KI",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MG6414A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG6414A1KI",
     "highlights": [
@@ -3216,7 +6166,50 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MJ4412A1GI Juicer Mixer Grinder TrueMixx 750 W Green. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MJ4412A1GI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MJ4412A1GI Juicer Mixer Grinder TrueMixx 750 W Green. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/26839359_K5402_MJ4412A1GI_STP_mintgreen_def.webp",
+    "imageAlt": "Bosch MJ4412A1GI Juicer Mixer Grinder TrueMixx 750 W Green",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MJ4412A1GI",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 750 W",
+      "Main colour of product: Ming green",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Ming green"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-11",
+    "manufacturerMrp": 9900,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MJ4412A1GI",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MJ4412A1GI Juicer Mixer Grinder TrueMixx 750 W Green",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MJ4412A1GI",
     "highlights": [
@@ -3263,7 +6256,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM6644BIN Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM6644BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM6644BIN Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/MCIM03236676_BO_U_16_other_TrueMixx_MGM6641BIN_picture_nKF_blender_ENG_110719.webp",
+    "imageAlt": "Bosch MGM6644BIN Mixer Grinder TrueMixx 750 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM6644BIN",
+    "highlights": [
+      "Dimensions: 280x370x360 mm",
+      "Connection rating: 750 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 4.9 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "280x370x360 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "4.9 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-11",
+    "manufacturerMrp": 9725,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM6644BIN",
+    "manufacturerMrpCheckedAt": "2026-12-11",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM6644BIN Mixer Grinder TrueMixx 750 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM6644BIN",
     "highlights": [
@@ -3315,7 +6356,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch KGN56LB42I Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "KGN56LB42I",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 6",
+    "summary": "Bosch KGN56LB42I Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/20834981_KGN56LB42I_PGA2_def.webp",
+    "imageAlt": "Bosch KGN56LB42I Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KGN56LB42I",
+    "highlights": [
+      "Main colour of product: Black",
+      "Home Connect: Yes",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1930x700x800 mm",
+      "Net weight: 105.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1930x700x800 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "105.1 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-12",
+    "manufacturerMrp": 119890,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KGN56LB42I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch KGN56LB42I Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-bottom-freezer/KGN56LB42I",
     "highlights": [
@@ -3367,7 +6456,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35S21VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC35S21VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC35S21VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28043000_CTC35S21VI_PGA3_def.webp",
+    "imageAlt": "Bosch CTC35S21VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S21VI",
+    "highlights": [
+      "Main colour of product: Fine steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 75.3 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Fine steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "75.3 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-12",
+    "manufacturerMrp": 62990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S21VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC35S21VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC35S21VI",
     "highlights": [
@@ -3419,7 +6556,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC33S33VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CMC33S33VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 6",
+    "summary": "Bosch CMC33S33VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28465625_CMC33S33VI_PGA3_def.webp",
+    "imageAlt": "Bosch CMC33S33VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S33VI",
+    "highlights": [
+      "Main colour of product: Shiney Silver",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 76.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Shiney Silver"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "76.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-12",
+    "manufacturerMrp": 61390,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S33VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CMC33S33VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S33VI",
     "highlights": [
@@ -3471,7 +6656,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC33S23VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CMC33S23VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 6",
+    "summary": "Bosch CMC33S23VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28465567_CMC33S23VI_PGA3_def.webp",
+    "imageAlt": "Bosch CMC33S23VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
+    "highlights": [
+      "Main colour of product: Shiney Silver",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1750x670x680 mm",
+      "Net weight: 76.4 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Shiney Silver"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1750x670x680 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "76.4 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-12",
+    "manufacturerMrp": 60290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
+    "manufacturerMrpCheckedAt": "2026-12-12",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CMC33S23VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
     "highlights": [
@@ -3523,7 +6756,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA242IRIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 6",
+    "summary": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/28305302_WGA242IRIN_PGA1_def.webp",
+    "imageAlt": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg, Cast iron grey",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Main colour of product: Cast iron grey",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Cast iron grey"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-13",
+    "manufacturerMrp": 70490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
+    "manufacturerMrpCheckedAt": "2026-12-13",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg, Cast iron grey",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
     "highlights": [
@@ -3579,7 +6864,59 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 2",
     "summary": "Bosch WAJ2826DIN Series 2 washing machine, front loader 8 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WAJ2826DIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 2",
+    "summary": "Bosch WAJ2826DIN Series 2 washing machine, front loader 8 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/26384240_WAJ2826DIN_STP_def.webp",
+    "imageAlt": "Bosch WAJ2826DIN Series 2 washing machine, front loader 8 kg 1400 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WAJ2826DIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-17",
+    "manufacturerMrp": 69290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WAJ2826DIN",
+    "manufacturerMrpCheckedAt": "2026-12-17",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WAJ2826DIN Series 2 washing machine, front loader 8 kg 1400 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WAJ2826DIN",
     "highlights": [
@@ -3635,7 +6972,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 4",
     "summary": "Bosch WGA1320SIN Series 4 washing machine, front loader 8 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "WGA1320SIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 4",
+    "summary": "Bosch WGA1320SIN Series 4 washing machine, front loader 8 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/21832652_WGA1320SIN_STP_def.webp",
+    "imageAlt": "Bosch WGA1320SIN Series 4 washing machine, front loader 8 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320SIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Silver",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg",
+      "Programmes: List of programmes"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Silver"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 65090,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320SIN",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch WGA1320SIN Series 4 washing machine, front loader 8 kg 1200 rpm",
     "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320SIN",
     "highlights": [
@@ -3687,7 +7072,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC29S22VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/28222197_CTC29S22VI_STP_def.webp",
+    "imageAlt": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost",
+    "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
+    "highlights": [
+      "Main colour of product: Shiney Silver",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1680x605x660 mm",
+      "Net weight: 59.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Shiney Silver"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1680x605x660 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "59.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 52590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost",
     "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
     "highlights": [
@@ -3739,7 +7172,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "CTC29K02VI",
+    "category": "Refrigerators",
+    "categoryLabel": "Cooling",
+    "series": "Series 4",
+    "summary": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/28222193_CTC29K02VI_STP_def.webp",
+    "imageAlt": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm",
+    "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
+    "highlights": [
+      "Main colour of product: Smoky Steel",
+      "Home Connect: No",
+      "Noise level: 42 dB(A) re 1 pW",
+      "Dimensions: 1680x605x660 mm",
+      "Net weight: 59.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Smoky Steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Noise level",
+        "value": "42 dB(A) re 1 pW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1680x605x660 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "59.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 52590,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm",
     "officialUrl": "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29K02VI",
     "highlights": [
@@ -3791,7 +7272,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DWK68IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/26060196_DWK68IJ60I_STP_def.webp",
+    "imageAlt": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK68IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 60 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 14.6 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "60 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "14.6 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 37990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK68IJ60I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK68IJ60I",
     "highlights": [
@@ -3843,7 +7372,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "DWB98IJ60I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/25909184_DWB98IJ60I_STP_def.webp",
+    "imageAlt": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
+    "highlights": [
+      "Colour: Black",
+      "Width: 90 cm",
+      "Dimensions: Height of the appliance",
+      "Net weight: 14.2 kg",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height of the appliance"
+      },
+      {
+        "label": "Net weight",
+        "value": "14.2 kg"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-18",
+    "manufacturerMrp": 35490,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
+    "manufacturerMrpCheckedAt": "2026-12-18",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black",
     "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
     "highlights": [
@@ -3895,7 +7472,55 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8642BIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02849665_J2427_2177501_MGM8642BIN_korr_def.webp",
+    "imageAlt": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 750 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 4.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "4.8 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-19",
+    "manufacturerMrp": 11399,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }",
     "imageAlt": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
     "highlights": [
@@ -3947,7 +7572,56 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "/api/decure-image?model=
+    "model": "MGM8842RIN",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/26915488_K5408_MGM8842RIN_STP_deep_red_black_tif_def.webp",
+    "imageAlt": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
+    "highlights": [
+      "Dimensions: 495x210x219 mm",
+      "Connection rating: 1000 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Deep red, Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x210x219 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "1000 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Deep red, Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-19",
+    "manufacturerMrp": 10985,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
+    "manufacturerMrpCheckedAt": "2026-12-19",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  }",
     "imageAlt": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic",
     "officialUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
     "highlights": [
