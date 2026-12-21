@@ -24,6 +24,84 @@ export type CatalogueProduct = {
 
 const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
+    id: "bel550ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL550MS0I",
+    category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
+    summary: "25 L built-in microwave with microwave and quartz-grill cooking, five microwave power levels and stainless-steel interior.", image: "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02032222_BEL550MS0_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL550MS0I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/microwave/builtinmicrowave/BEL550MS0I", highlights: ["25 L cavity","900 W maximum microwave power","1,200 W quartz grill","Five microwave power levels"],
+    specs: [{"label":"Capacity","value":"25 L"},{"label":"Maximum microwave power","value":"900 W"},{"label":"Grill power","value":"1,200 W"},{"label":"Dimensions","value":"382 × 594 × 388 mm"},{"label":"Interior","value":"Stainless steel"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 58990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "pnf9b6f20i", name: "Series 4 gas hob 90 cm", model: "PNF9B6F20I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "90 cm tempered-glass gas hob with four cooking positions, cast-iron pan supports and flame-failure safety on all burners.", image: "https://media3.bsh-group.com/Product_Shots/19898052_PNF9B6F20I_STP_def.webp", imageAlt: "Bosch PNF9B6F20I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I", highlights: ["90 cm tempered-glass surface","Four cooking positions","Cast-iron pan supports","Flame-failure safety device"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Cooking positions","value":"4"},{"label":"Surface","value":"Tempered glass"},{"label":"Pan supports","value":"Cast iron"},{"label":"Dimensions","value":"45 × 915 × 520 mm"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 76990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "prs9o6t20i", name: "Series 8 gas hob 90 cm", model: "PRS9O6T20I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
+    summary: "90 cm frameless tempered-glass gas hob with five cooking positions and separable cast-iron pan supports.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290277_PRS9O6T20I_STP_def.webp", imageAlt: "Bosch PRS9O6T20I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/PRS9O6T20I", highlights: ["90 cm width","Five cooking positions","Frameless tempered glass","Separable cast-iron pan supports"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Cooking positions","value":"5"},{"label":"Surface","value":"Tempered glass"},{"label":"Pan supports","value":"Separable cast iron"},{"label":"Frame","value":"Frameless"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 79990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "prh9o6t20i", name: "Series 8 gas hob 90 cm", model: "PRH9O6T20I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
+    summary: "90 cm frameless tempered-glass gas hob with four cooking positions, separable cast-iron pan supports and biomethane readiness.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290284_PRH9O6T20I_STP_def.webp", imageAlt: "Bosch PRH9O6T20I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PRH9O6T20I", highlights: ["90 cm width","Four cooking positions","Frameless tempered glass","Biomethane ready"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Cooking positions","value":"4"},{"label":"Surface","value":"Tempered glass"},{"label":"Pan supports","value":"Separable cast iron"},{"label":"Gas compatibility","value":"Natural gas and LPG (with included nozzle set)"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 70990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "ppe9o6f20i", name: "Series 6 gas hob 90 cm", model: "PPE9O6F20I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "90 cm frameless tempered-glass gas hob with three cooking positions and cast-iron pan supports.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290276_PPE9O6F20I_STP_def.webp", imageAlt: "Bosch PPE9O6F20I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPE9O6F20I", highlights: ["90 cm width","Three cooking positions","Frameless tempered glass","Cast-iron pan supports"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Cooking positions","value":"3"},{"label":"Surface","value":"Tempered glass"},{"label":"Pan supports","value":"Cast iron single"},{"label":"Frame","value":"Frameless"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 53490, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwb91cj60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWB91CJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "90 cm black wall-mounted cooker hood with touch controls, four speed settings plus intensive mode and LED lighting.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29458465_DWB91CJ60I_STP_def.webp", imageAlt: "Bosch DWB91CJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91CJ60I", highlights: ["90 cm wall-mounted design","Touch controls","Four speeds plus intensive mode","LED lighting"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Motor power","value":"180 W"},{"label":"Speed settings","value":"4-stage + 1 intensive"},{"label":"Noise level at max speed","value":"Not stated in checked overview"},{"label":"Dimensions","value":"470 × 895 × 450 mm"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 34690, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwa68ij60i", name: "Series 4 wall-mounted cooker hood 60 cm", model: "DWA68IJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "60 cm black wall-mounted cooker hood with automatic heat-cleaning technology and LED lighting.", image: "https://media3.bsh-group.com/Product_Shots/25909172_DWA68IJ60I_STP_def.webp", imageAlt: "Bosch DWA68IJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA68IJ60I", highlights: ["60 cm width","Automatic heat-cleaning technology","Black finish","LED lighting"],
+    specs: [{"label":"Width","value":"60 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Colour","value":"Black"},{"label":"Maximum sound power","value":"69 dB"},{"label":"Cleaning","value":"Automatic heat-cleaning"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 22990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+
+  {
     id: "wga254zsin", name: "Series 6 front-loading washing machine 10 kg", model: "WGA254ZSIN",
     manufacturerMrp: 71490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
