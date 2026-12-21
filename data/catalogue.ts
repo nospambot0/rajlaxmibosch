@@ -26,7 +26,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
     id: "sms6hmi00i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMS6HMI00I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
-    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, steam pre-treatment, Extra Clean Zone and Home Connect.", image: "/api/decure-image?model= model: "SMS6HMI00I",
+    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, steam pre-treatment, Extra Clean Zone and Home Connect.", image: "/api/decure-image?model=SMS6HMI00I"SMS6HMI00I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
     summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, steam pre-treatment, Extra Clean Zone and Home Connect.", image: "https://media3.bsh-group.com/Product_Shots/5120x/23349764_SMS6HMI00I_STP_def.webp", imageAlt: "Bosch SMS6HMI00I product image",
     officialUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMI00I", highlights: ["15 place settings","6 wash programmes","9 L water consumption per Eco cycle","42 dB noise level","Home Connect","Steam pre-treatment and Extra Clean Zone"],
@@ -41,11 +41,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 79490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMI00I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "smp6hmi00i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMP6HMI00I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
-    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, heat-exchanger drying, VarioFlex baskets and Home Connect.", image: "/api/decure-image?model= model: "SMP6HMI00I",
+    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, heat-exchanger drying, VarioFlex baskets and Home Connect.", image: "/api/decure-image?model=SMP6HMI00I"SMP6HMI00I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
     summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, heat-exchanger drying, VarioFlex baskets and Home Connect.", image: "https://media3.bsh-group.com/Product_Shots/5120x/25373937_SMP6HMI00I_STP_def.webp", imageAlt: "Bosch SMP6HMI00I product image",
     officialUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I", highlights: ["15 place settings","6 wash programmes","9 L water consumption per Eco cycle","42 dB noise level","Home Connect","Self-cleaning filter and VarioFlex baskets"],
@@ -60,12 +60,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 84990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "dwa91bj60i", name: "Series 2 wall-mounted cooker hood 90 cm", model: "DWA91BJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 2",
-    summary: "90 cm matt-black wall-mounted cooker hood with glass and coated-steel body, LED lighting and three speed settings.", image: "/api/decure-image?model= model: "DWA91BJ60I",
+    summary: "90 cm matt-black wall-mounted cooker hood with glass and coated-steel body, LED lighting and three speed settings.", image: "/api/decure-image?model=DWA91BJ60I"DWA91BJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 2",
     summary: "90 cm matt-black wall-mounted cooker hood with glass and coated-steel body, LED lighting and three speed settings.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29454469_DWA91BJ60I_STP_def.webp", imageAlt: "Bosch DWA91BJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA91BJ60I", highlights: ["90 cm width","Matt black finish","Wall-mounted design","69 dB sound power at max speed"],
@@ -80,11 +80,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 25990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA91BJ60I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwa98ij60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWA98IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "90 cm black wall-mounted glass cooker hood with touch control, three fan speeds, LED lighting and 65-degree inclined capture design.", image: "/api/decure-image?model= model: "DWA98IJ60I",
+    summary: "90 cm black wall-mounted glass cooker hood with touch control, three fan speeds, LED lighting and 65-degree inclined capture design.", image: "/api/decure-image?model=DWA98IJ60I"DWA98IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "90 cm black wall-mounted glass cooker hood with touch control, three fan speeds, LED lighting and 65-degree inclined capture design.", image: "https://media3.bsh-group.com/Product_Shots/25909175_DWA98IJ60I_STP_def.webp", imageAlt: "Bosch DWA98IJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA98IJ60I", highlights: ["90 cm width","Black glass body","Touch control","Three fan speeds","LED lighting"],
@@ -99,11 +99,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 25490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA98IJ60I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwb68ij60i", name: "Series 4 wall-mounted cooker hood 60 cm", model: "DWB68IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "60 cm black wall-mounted cooker hood with BLDC motor, touch control, three speed settings, LED lighting and heat auto-clean.", image: "/api/decure-image?model= model: "DWB68IJ60I",
+    summary: "60 cm black wall-mounted cooker hood with BLDC motor, touch control, three speed settings, LED lighting and heat auto-clean.", image: "/api/decure-image?model=DWB68IJ60I"DWB68IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "60 cm black wall-mounted cooker hood with BLDC motor, touch control, three speed settings, LED lighting and heat auto-clean.", image: "https://media3.bsh-group.com/Product_Shots/25909177_DWB68IJ60I_STP_def.webp", imageAlt: "Bosch DWB68IJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB68IJ60I", highlights: ["60 cm width","BLDC motor","1800 m³/h advertised maximum extraction","Heat auto-clean","LED lighting"],
@@ -118,11 +118,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 31490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB68IJ60I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwk91cj60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWK91CJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "90 cm black inclined wall-mounted cooker hood with touch controls, LED lighting and four speed settings plus intensive mode.", image: "/api/decure-image?model= model: "DWK91CJ60I",
+    summary: "90 cm black inclined wall-mounted cooker hood with touch controls, LED lighting and four speed settings plus intensive mode.", image: "/api/decure-image?model=DWK91CJ60I"DWK91CJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "90 cm black inclined wall-mounted cooker hood with touch controls, LED lighting and four speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29458760_DWK91CJ60I_STP_def.webp", imageAlt: "Bosch DWK91CJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91CJ60I", highlights: ["90 cm width","Black inclined glass design","Touch control","Four speeds plus intensive mode","69 dB maximum sound power"],
@@ -137,11 +137,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 39990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91CJ60I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwb91qk62i", name: "Series 6 wall-mounted cooker hood 90 cm", model: "DWB91QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "90 cm black glass wall-mounted cooker hood with BLDC motor, automatic suction adjustment, heat auto-clean and nine speed settings plus intensive mode.", image: "/api/decure-image?model= model: "DWB91QK62I",
+    summary: "90 cm black glass wall-mounted cooker hood with BLDC motor, automatic suction adjustment, heat auto-clean and nine speed settings plus intensive mode.", image: "/api/decure-image?model=DWB91QK62I"DWB91QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "90 cm black glass wall-mounted cooker hood with BLDC motor, automatic suction adjustment, heat auto-clean and nine speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29676509_DWB91QK62I_STP_def.webp", imageAlt: "Bosch DWB91QK62I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91QK62I", highlights: ["90 cm width","BLDC motor","Up to 1800 m³/h advertised extraction","Automatic suction adjustment","Heat auto-clean"],
@@ -156,11 +156,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 51990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91QK62I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwk91qk62i", name: "Series 6 inclined wall-mounted cooker hood 90 cm", model: "DWK91QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "90 cm black inclined wall-mounted cooker hood with BLDC motor, 65-degree capture design, heat auto-clean and four speeds plus intensive mode.", image: "/api/decure-image?model= model: "DWK91QK62I",
+    summary: "90 cm black inclined wall-mounted cooker hood with BLDC motor, 65-degree capture design, heat auto-clean and four speeds plus intensive mode.", image: "/api/decure-image?model=DWK91QK62I"DWK91QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "90 cm black inclined wall-mounted cooker hood with BLDC motor, 65-degree capture design, heat auto-clean and four speeds plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29676344_DWK91QK62I_STP_def.webp", imageAlt: "Bosch DWK91QK62I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91QK62I", highlights: ["90 cm width","Inclined glass design","BLDC motor","Up to 1800 m³/h advertised extraction","Heat auto-clean"],
@@ -175,11 +175,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 50690, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91QK62I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwb61qk62i", name: "Series 6 wall-mounted cooker hood 60 cm", model: "DWB61QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "60 cm black glass wall-mounted cooker hood with BLDC motor, heat sensor, automatic suction adjustment and nine speed settings plus intensive mode.", image: "/api/decure-image?model= model: "DWB61QK62I",
+    summary: "60 cm black glass wall-mounted cooker hood with BLDC motor, heat sensor, automatic suction adjustment and nine speed settings plus intensive mode.", image: "/api/decure-image?model=DWB61QK62I"DWB61QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "60 cm black glass wall-mounted cooker hood with BLDC motor, heat sensor, automatic suction adjustment and nine speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29675877_DWB61QK62I_STP_def.webp", imageAlt: "Bosch DWB61QK62I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB61QK62I", highlights: ["60 cm width","BLDC motor","Heat sensor","Automatic suction adjustment","Daylight Optimisation"],
@@ -194,11 +194,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 42690, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB61QK62I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwk61qk62i", name: "Series 6 inclined wall-mounted cooker hood 60 cm", model: "DWK61QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "60 cm black inclined wall-mounted cooker hood with BLDC motor, heat auto-clean, 65-degree capture design and four speed settings plus intensive mode.", image: "/api/decure-image?model= model: "DWK61QK62I",
+    summary: "60 cm black inclined wall-mounted cooker hood with BLDC motor, heat auto-clean, 65-degree capture design and four speed settings plus intensive mode.", image: "/api/decure-image?model=DWK61QK62I"DWK61QK62I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "60 cm black inclined wall-mounted cooker hood with BLDC motor, heat auto-clean, 65-degree capture design and four speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29675882_DWK61QK62I_STP_def.webp", imageAlt: "Bosch DWK61QK62I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK61QK62I", highlights: ["60 cm width","Inclined glass design","BLDC motor","Heat auto-clean","69 dB maximum sound power"],
@@ -213,13 +213,13 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 41390, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK61QK62I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "bel553ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL553MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels. Stainless-steel finish with stainless-steel interior.",
-    image: "/api/decure-image?model= model: "BEL553MS0I",
+    image: "/api/decure-image?model=BEL553MS0I"BEL553MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels. Stainless-steel finish with stainless-steel interior.",
     image: "https://media3.bsh-group.com/Product_Shots/MCSA02120299_BEL553MS0B_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL553MS0I built-in microwave product image",
@@ -237,12 +237,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 67990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL553MS0I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "bic7101b1", name: "Series 8 built-in warming drawer 60 × 14 cm", model: "BIC7101B1",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 8",
-    summary: "Black built-in warming drawer with electronic controls, space for up to 12 place settings and Home Connect connectivity.", image: "/api/decure-image?model= model: "BIC7101B1",
+    summary: "Black built-in warming drawer with electronic controls, space for up to 12 place settings and Home Connect connectivity.", image: "/api/decure-image?model=BIC7101B1"BIC7101B1",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 8",
     summary: "Black built-in warming drawer with electronic controls, space for up to 12 place settings and Home Connect connectivity.", image: "https://media3.bsh-group.com/Product_Shots/19882832_BIC7101B1_STP_def.webp", imageAlt: "Bosch BIC7101B1 product image",
     officialUrl: "https://www.bosch-home.in/en/product/platewarmerswarmingdrawers/BIC7101B1", highlights: ["60 × 14 cm built-in format","Electronic controls","Holds up to 12 plates","Home Connect"],
@@ -257,11 +257,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 109990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/platewarmerswarmingdrawers/BIC7101B1", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "bel554mb0i", name: "Series 6 built-in microwave with grill 25 L", model: "BEL554MB0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
-    summary: "Black 25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels.", image: "/api/decure-image?model= model: "BEL554MB0I",
+    summary: "Black 25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels.", image: "/api/decure-image?model=BEL554MB0I"BEL554MB0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
     summary: "Black 25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels.", image: "https://media3.bsh-group.com/Product_Shots/23599508_BEL554MB0_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL554MB0I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB0I", highlights: ["25 L capacity","900 W microwave power","1,200 W quartz grill","AutoPilot 8","Five power levels"],
@@ -276,11 +276,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 73990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB0I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "pie63kbb5e", name: "Series 4 induction hob 60 cm", model: "PIE63KBB5E",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
-    summary: "60 cm black induction hob with four cooking zones, TouchControl, Power Boost, Quick Start, Restart and a switch-off timer.", image: "/api/decure-image?model= model: "PIE63KBB5E",
+    summary: "60 cm black induction hob with four cooking zones, TouchControl, Power Boost, Quick Start, Restart and a switch-off timer.", image: "/api/decure-image?model=PIE63KBB5E"PIE63KBB5E",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "60 cm black induction hob with four cooking zones, TouchControl, Power Boost, Quick Start, Restart and a switch-off timer.", image: "https://media3.bsh-group.com/Product_Shots/5120x/17738451_PIE63KBB5E_STP_def.webp", imageAlt: "Bosch PIE63KBB5E product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/inductionandelectrohobs/induction-hobs/PIE63KBB5E", highlights: ["60 cm induction hob","Four cooking zones","Power Boost","17-stage power settings","TouchControl"],
@@ -295,11 +295,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 84990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/inductionandelectrohobs/induction-hobs/PIE63KBB5E", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "pph9o6f20i", name: "Series 6 gas hob 90 cm", model: "PPH9O6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "90 cm black frameless tempered-glass gas hob with four burners, cast-iron pan supports and flame-failure safety on all burners.", image: "/api/decure-image?model= model: "PPH9O6F20I",
+    summary: "90 cm black frameless tempered-glass gas hob with four burners, cast-iron pan supports and flame-failure safety on all burners.", image: "/api/decure-image?model=PPH9O6F20I"PPH9O6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "90 cm black frameless tempered-glass gas hob with four burners, cast-iron pan supports and flame-failure safety on all burners.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290283_PPH9O6F20I_STP_def.webp", imageAlt: "Bosch PPH9O6F20I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPH9O6F20I", highlights: ["90 cm width","Four cooking positions","Tempered-glass surface","Cast-iron pan supports","Flame-failure safety"],
@@ -314,12 +314,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 63490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPH9O6F20I", manufacturerMrpCheckedAt: "2026-12-21",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "bel550ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL550MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
-    summary: "25 L built-in microwave with microwave and quartz-grill cooking, five microwave power levels and stainless-steel interior.", image: "/api/decure-image?model= model: "BEL550MS0I",
+    summary: "25 L built-in microwave with microwave and quartz-grill cooking, five microwave power levels and stainless-steel interior.", image: "/api/decure-image?model=BEL550MS0I"BEL550MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "25 L built-in microwave with microwave and quartz-grill cooking, five microwave power levels and stainless-steel interior.", image: "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02032222_BEL550MS0_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL550MS0I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/microwave/builtinmicrowave/BEL550MS0I", highlights: ["25 L cavity","900 W maximum microwave power","1,200 W quartz grill","Five microwave power levels"],
@@ -334,11 +334,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 58990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "pnf9b6f20i", name: "Series 4 gas hob 90 cm", model: "PNF9B6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "90 cm tempered-glass gas hob with four cooking positions, cast-iron pan supports and flame-failure safety on all burners.", image: "/api/decure-image?model= model: "PNF9B6F20I",
+    summary: "90 cm tempered-glass gas hob with four cooking positions, cast-iron pan supports and flame-failure safety on all burners.", image: "/api/decure-image?model=PNF9B6F20I"PNF9B6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "90 cm tempered-glass gas hob with four cooking positions, cast-iron pan supports and flame-failure safety on all burners.", image: "https://media3.bsh-group.com/Product_Shots/19898052_PNF9B6F20I_STP_def.webp", imageAlt: "Bosch PNF9B6F20I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F20I", highlights: ["90 cm tempered-glass surface","Four cooking positions","Cast-iron pan supports","Flame-failure safety device"],
@@ -353,11 +353,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 76990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "prs9o6t20i", name: "Series 8 gas hob 90 cm", model: "PRS9O6T20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
-    summary: "90 cm frameless tempered-glass gas hob with five cooking positions and separable cast-iron pan supports.", image: "/api/decure-image?model= model: "PRS9O6T20I",
+    summary: "90 cm frameless tempered-glass gas hob with five cooking positions and separable cast-iron pan supports.", image: "/api/decure-image?model=PRS9O6T20I"PRS9O6T20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
     summary: "90 cm frameless tempered-glass gas hob with five cooking positions and separable cast-iron pan supports.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290277_PRS9O6T20I_STP_def.webp", imageAlt: "Bosch PRS9O6T20I product image",
     officialUrl: "https://www.bosch-home.in/en/product/PRS9O6T20I", highlights: ["90 cm width","Five cooking positions","Frameless tempered glass","Separable cast-iron pan supports"],
@@ -372,11 +372,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 79990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "prh9o6t20i", name: "Series 8 gas hob 90 cm", model: "PRH9O6T20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
-    summary: "90 cm frameless tempered-glass gas hob with four cooking positions, separable cast-iron pan supports and biomethane readiness.", image: "/api/decure-image?model= model: "PRH9O6T20I",
+    summary: "90 cm frameless tempered-glass gas hob with four cooking positions, separable cast-iron pan supports and biomethane readiness.", image: "/api/decure-image?model=PRH9O6T20I"PRH9O6T20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 8",
     summary: "90 cm frameless tempered-glass gas hob with four cooking positions, separable cast-iron pan supports and biomethane readiness.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290284_PRH9O6T20I_STP_def.webp", imageAlt: "Bosch PRH9O6T20I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PRH9O6T20I", highlights: ["90 cm width","Four cooking positions","Frameless tempered glass","Biomethane ready"],
@@ -391,11 +391,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 70990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ppe9o6f20i", name: "Series 6 gas hob 90 cm", model: "PPE9O6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
-    summary: "90 cm frameless tempered-glass gas hob with three cooking positions and cast-iron pan supports.", image: "/api/decure-image?model= model: "PPE9O6F20I",
+    summary: "90 cm frameless tempered-glass gas hob with three cooking positions and cast-iron pan supports.", image: "/api/decure-image?model=PPE9O6F20I"PPE9O6F20I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
     summary: "90 cm frameless tempered-glass gas hob with three cooking positions and cast-iron pan supports.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290276_PPE9O6F20I_STP_def.webp", imageAlt: "Bosch PPE9O6F20I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPE9O6F20I", highlights: ["90 cm width","Three cooking positions","Frameless tempered glass","Cast-iron pan supports"],
@@ -410,11 +410,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 53490, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwb91cj60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWB91CJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "90 cm black wall-mounted cooker hood with touch controls, four speed settings plus intensive mode and LED lighting.", image: "/api/decure-image?model= model: "DWB91CJ60I",
+    summary: "90 cm black wall-mounted cooker hood with touch controls, four speed settings plus intensive mode and LED lighting.", image: "/api/decure-image?model=DWB91CJ60I"DWB91CJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "90 cm black wall-mounted cooker hood with touch controls, four speed settings plus intensive mode and LED lighting.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29458465_DWB91CJ60I_STP_def.webp", imageAlt: "Bosch DWB91CJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91CJ60I", highlights: ["90 cm wall-mounted design","Touch controls","Four speeds plus intensive mode","LED lighting"],
@@ -429,11 +429,11 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 34690, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "dwa68ij60i", name: "Series 4 wall-mounted cooker hood 60 cm", model: "DWA68IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
-    summary: "60 cm black wall-mounted cooker hood with automatic heat-cleaning technology and LED lighting.", image: "/api/decure-image?model= model: "DWA68IJ60I",
+    summary: "60 cm black wall-mounted cooker hood with automatic heat-cleaning technology and LED lighting.", image: "/api/decure-image?model=DWA68IJ60I"DWA68IJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
     summary: "60 cm black wall-mounted cooker hood with automatic heat-cleaning technology and LED lighting.", image: "https://media3.bsh-group.com/Product_Shots/25909172_DWA68IJ60I_STP_def.webp", imageAlt: "Bosch DWA68IJ60I product image",
     officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA68IJ60I", highlights: ["60 cm width","Automatic heat-cleaning technology","Black finish","LED lighting"],
@@ -448,7 +448,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 22990, manufacturerMrpSourceUrl: null, manufacturerMrpCheckedAt: null,
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "wga254zsin", name: "Series 6 front-loading washing machine 10 kg", model: "WGA254ZSIN",
@@ -456,7 +456,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
     manufacturerMrpCheckedAt: "2026-12-14",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 6",
-    summary: "10 kg front-loading washer with 1400 rpm spin speed, Reload and SilentPowerDrive.", image: "/api/decure-image?model= model: "WGA254ZSIN",
+    summary: "10 kg front-loading washer with 1400 rpm spin speed, Reload and SilentPowerDrive.", image: "/api/decure-image?model=WGA254ZSIN"WGA254ZSIN",
     manufacturerMrp: 71490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZSIN",
     manufacturerMrpCheckedAt: "2026-12-14",
@@ -472,14 +472,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "wga244ztin", name: "Series 6 front-loading washing machine 9 kg", model: "WGA244ZTIN",
     manufacturerMrp: 69290,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
     manufacturerMrpCheckedAt: "2026-12-18",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 6",
-    summary: "9 kg front-loading washer with 1400 rpm spin speed, Anti Stain and SpeedPerfect.", image: "/api/decure-image?model= model: "WGA244ZTIN",
+    summary: "9 kg front-loading washer with 1400 rpm spin speed, Anti Stain and SpeedPerfect.", image: "/api/decure-image?model=WGA244ZTIN"WGA244ZTIN",
     manufacturerMrp: 69290,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZTIN",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -495,14 +495,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "cmc36k23vi", name: "Series 6 top-freezer fridge-freezer", model: "CMC36K23VI",
     manufacturerMrp: 70190,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CMC36K23VI",
     manufacturerMrpCheckedAt: "2026-12-18",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 6",
-    summary: "Top-freezer fridge-freezer with Total No Frost cooling and VarioInverter technology.", image: "https://cdn1.smartprix.com/rx-iSMDsCyI6-w420-h420/bosch-max-flex-cmc36.webp"CMC36K23VI",
+    summary: "Top-freezer fridge-freezer with Total No Frost cooling and VarioInverter technology.", image: "/api/decure-image?model=CMC36K23VI"CMC36K23VI",
     manufacturerMrp: 70190,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CMC36K23VI",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -518,14 +518,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc35s21vi", name: "Series 4 top-freezer fridge-freezer", model: "CTC35S21VI",
     manufacturerMrp: 62990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC35S21VI",
     manufacturerMrpCheckedAt: "2026-12-18",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
-    summary: "175 cm top-freezer fridge-freezer with Total No Frost and VitaFresh.", image: "/api/decure-image?model= model: "CTC35S21VI",
+    summary: "175 cm top-freezer fridge-freezer with Total No Frost and VitaFresh.", image: "/api/decure-image?model=CTC35S21VI"CTC35S21VI",
     manufacturerMrp: 62990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC35S21VI",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -541,14 +541,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "cmc33s23vi", name: "Series 6 top-freezer fridge-freezer", model: "CMC33S23VI",
     manufacturerMrp: 60290,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
     manufacturerMrpCheckedAt: "2026-12-12",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 6",
-    summary: "175 cm top-freezer fridge-freezer with Total No Frost cooling.", image: "/api/decure-image?model= model: "CMC33S23VI",
+    summary: "175 cm top-freezer fridge-freezer with Total No Frost cooling.", image: "/api/decure-image?model=CMC33S23VI"CMC33S23VI",
     manufacturerMrp: 60290,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC33S23VI",
     manufacturerMrpCheckedAt: "2026-12-12",
@@ -564,14 +564,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc29k22vi", name: "Series 4 top-freezer fridge-freezer", model: "CTC29K22VI",
     manufacturerMrp: 52440,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/CTC29K22VI",
     manufacturerMrpCheckedAt: "2026-11-06",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
-    summary: "168 cm top-freezer fridge-freezer with Total No Frost cooling.", image: "/api/decure-image?model= model: "CTC29K22VI",
+    summary: "168 cm top-freezer fridge-freezer with Total No Frost cooling.", image: "/api/decure-image?model=CTC29K22VI"CTC29K22VI",
     manufacturerMrp: 52440,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/CTC29K22VI",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -587,14 +587,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc29s22vi", name: "Series 4 top-freezer fridge-freezer", model: "CTC29S22VI",
     manufacturerMrp: 52590,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
     manufacturerMrpCheckedAt: "2026-12-18",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
-    summary: "168 cm top-freezer fridge-freezer with Total No Frost cooling and silver finish.", image: "/api/decure-image?model= model: "CTC29S22VI",
+    summary: "168 cm top-freezer fridge-freezer with Total No Frost cooling and silver finish.", image: "/api/decure-image?model=CTC29S22VI"CTC29S22VI",
     manufacturerMrp: 52590,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -610,14 +610,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "sms66gb01i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMS66GB01I",
     manufacturerMrp: 64490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
     manufacturerMrpCheckedAt: "2026-12-11",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
-    summary: "Black 60 cm freestanding dishwasher with six programmes and Bosch wash technology.", image: "/api/decure-image?model= model: "SMS66GB01I",
+    summary: "Black 60 cm freestanding dishwasher with six programmes and Bosch wash technology.", image: "/api/decure-image?model=SMS66GB01I"SMS66GB01I",
     manufacturerMrp: 64490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
     manufacturerMrpCheckedAt: "2026-12-11",
@@ -633,14 +633,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "smv6hmx01i", name: "Series 6 fully integrated dishwasher 60 cm", model: "SMV6HMX01I",
     manufacturerMrp: 92490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
     manufacturerMrpCheckedAt: "2026-12-11",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
-    summary: "Fully integrated 60 cm dishwasher designed for a seamless kitchen fit.", image: "/api/decure-image?model= model: "SMV6HMX01I",
+    summary: "Fully integrated 60 cm dishwasher designed for a seamless kitchen fit.", image: "/api/decure-image?model=SMV6HMX01I"SMV6HMX01I",
     manufacturerMrp: 92490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
     manufacturerMrpCheckedAt: "2026-12-11",
@@ -656,14 +656,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "smi4iks00i", name: "Series 4 semi-integrated dishwasher 60 cm", model: "SMI4IKS00I",
     manufacturerMrp: 83990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/SMI4IKS00I",
     manufacturerMrpCheckedAt: "2026-11-06",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 4",
-    summary: "Semi-integrated 60 cm dishwasher with stainless-steel front.", image: "/api/decure-image?model= model: "SMI4IKS00I",
+    summary: "Semi-integrated 60 cm dishwasher with stainless-steel front.", image: "/api/decure-image?model=SMI4IKS00I"SMI4IKS00I",
     manufacturerMrp: 83990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/SMI4IKS00I",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -679,14 +679,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "hjg852yb0i", name: "Series 6 built-in oven 60 × 60 cm", model: "HJG852YB0I",
     manufacturerMrp: 135000,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
     manufacturerMrpCheckedAt: "2026-12-18",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
-    summary: "Black Series 6 built-in oven for modern fitted kitchens.", image: "/api/decure-image?model= model: "HJG852YB0I",
+    summary: "Black Series 6 built-in oven for modern fitted kitchens.", image: "/api/decure-image?model=HJG852YB0I"HJG852YB0I",
     manufacturerMrp: 135000,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YB0I",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -702,14 +702,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "hua716eg0i", name: "Series 4 built-in oven with added steam function", model: "HUA716EG0I",
     manufacturerMrp: 132990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/HUA716EG0I",
     manufacturerMrpCheckedAt: "2026-11-06",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
-    summary: "Series 4 built-in oven with added steam function and dark grey metallic finish.", image: "/api/decure-image?model= model: "HUA716EG0I",
+    summary: "Series 4 built-in oven with added steam function and dark grey metallic finish.", image: "/api/decure-image?model=HUA716EG0I"HUA716EG0I",
     manufacturerMrp: 132990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/HUA716EG0I",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -725,14 +725,14 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "hua716ea0i", name: "Series 4 built-in oven with added steam function", model: "HUA716EA0I",
     manufacturerMrp: 130990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/HUA716EA0I",
     manufacturerMrpCheckedAt: "2026-11-06",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
-    summary: "Series 4 black built-in oven with added steam function.", image: "/api/decure-image?model= model: "HUA716EA0I",
+    summary: "Series 4 black built-in oven with added steam function.", image: "/api/decure-image?model=HUA716EA0I"HUA716EA0I",
     manufacturerMrp: 130990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/HUA716EA0I",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -748,7 +748,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "wga244zpin",
     name: "Series 6 front-loading washing machine 9 kg",
@@ -760,8 +760,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Laundry",
     series: "Series 6",
     summary: "9 kg front-loading washer with 1400 rpm spin speed, Anti Stain, SpeedPerfect and Reload.",
-    image: "/api/decure-image?model=
-    model: "WGA244ZPIN",
+    image: "/api/decure-image?model=WGA244ZPIN"WGA244ZPIN",
     manufacturerMrp: 77690,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -804,7 +803,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "sms6hmi01i",
     name: "Series 6 freestanding dishwasher 60 cm",
@@ -816,8 +815,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Kitchen",
     series: "Series 6",
     summary: "Freestanding 60 cm dishwasher with 15 place settings, six programmes, heat-exchanger drying and Home Connect.",
-    image: "/api/decure-image?model=
-    model: "SMS6HMI01I",
+    image: "/api/decure-image?model=SMS6HMI01I"SMS6HMI01I",
     manufacturerMrp: 77490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/SMS6HMI01I",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -860,7 +858,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc35s22vi",
     name: "Series 4 top-freezer fridge-freezer",
@@ -872,8 +870,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Cooling",
     series: "Series 4",
     summary: "Freestanding top-freezer fridge-freezer, 175 cm tall, with Total No Frost and VitaFresh.",
-    image: "/api/decure-image?model=
-    model: "CTC35S22VI",
+    image: "/api/decure-image?model=CTC35S22VI"CTC35S22VI",
     manufacturerMrp: 64690,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC35S22VI",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -914,7 +911,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "wga254irin",
@@ -927,8 +924,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Laundry",
     series: "Series 6",
     summary: "10 kg front-loading washing machine with a 1400 rpm maximum spin speed and Reload function.",
-    image: "/api/decure-image?model=
-    model: "WGA254IRIN",
+    image: "/api/decure-image?model=WGA254IRIN"WGA254IRIN",
     manufacturerMrp: 77690,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -967,7 +963,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "sms6iki01i",
     name: "Series 6 freestanding dishwasher 60 cm",
@@ -979,8 +975,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Kitchen",
     series: "Series 6",
     summary: "60 cm freestanding dishwasher with 14 place settings, six programmes and Home Connect.",
-    image: "/api/decure-image?model=
-    model: "SMS6IKI01I",
+    image: "/api/decure-image?model=SMS6IKI01I"SMS6IKI01I",
     manufacturerMrp: 65490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6IKI01I",
     manufacturerMrpCheckedAt: "2026-12-11",
@@ -1021,7 +1016,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc39l01pi",
     name: "Series 4 top-freezer fridge-freezer",
@@ -1033,8 +1028,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Cooling",
     series: "Series 4",
     summary: "Freestanding top-freezer fridge-freezer with Total No Frost, VitaFresh and VarioInverter compressor.",
-    image: "/api/decure-image?model=
-    model: "CTC39L01PI",
+    image: "/api/decure-image?model=CTC39L01PI"CTC39L01PI",
     manufacturerMrp: 74590,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/CTC39L01PI",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -1073,7 +1067,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "wga254zpin",
@@ -1086,8 +1080,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Laundry",
     series: "Series 6",
     summary: "10 kg front-loading washing machine with a 1400 rpm maximum spin speed, Anti Stain and Iron Steam Assist.",
-    image: "/api/decure-image?model=
-    model: "WGA254ZPIN",
+    image: "/api/decure-image?model=WGA254ZPIN"WGA254ZPIN",
     manufacturerMrp: 81890,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -1124,7 +1117,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "sms46ki03i",
     name: "Series 4 free-standing dishwasher 60 cm",
@@ -1136,8 +1129,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Kitchen",
     series: "Series 4",
     summary: "Freestanding 60 cm dishwasher in brushed steel anti-fingerprint finish, with 15 place settings and six programmes.",
-    image: "/api/decure-image?model=
-    model: "SMS46KI03I",
+    image: "/api/decure-image?model=SMS46KI03I"SMS46KI03I",
     manufacturerMrp: 73490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS46KI03I",
     manufacturerMrpCheckedAt: "2026-12-11",
@@ -1176,7 +1168,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc39k22ai",
     name: "Series 4 fridge-freezer with top freezer",
@@ -1188,8 +1180,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Cooling",
     series: "Series 4",
     summary: "Freestanding top-freezer fridge-freezer in dark grey metallic finish, with Total No Frost.",
-    image: "/api/decure-image?model=
-    model: "CTC39K22AI",
+    image: "/api/decure-image?model=CTC39K22AI"CTC39K22AI",
     manufacturerMrp: 72490,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/CTC39K22AI",
     manufacturerMrpCheckedAt: "2026-11-06",
@@ -1226,7 +1217,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "hjg852ygoi",
     name: "Series 6 built-in oven 60 × 60 cm",
@@ -1238,8 +1229,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Cooking",
     series: "Series 6",
     summary: "Built-in oven with AirFry function, 3D Hotair, eight heating modes and a 76 litre cavity.",
-    image: "/api/decure-image?model=
-    model: "HJG852YG0I",
+    image: "/api/decure-image?model=HJG852YG0I"HJG852YG0I",
     manufacturerMrp: 148990,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
     manufacturerMrpCheckedAt: "2026-12-18",
@@ -1276,7 +1266,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "bcs71petin",
     name: "Unlimited 7 ProAnimal cordless vacuum cleaner",
@@ -1288,8 +1278,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     categoryLabel: "Floor care",
     series: "Unlimited 7",
     summary: "Cordless ProAnimal vacuum cleaner with a bendable Flex Tube, Quick Stand and exchangeable battery.",
-    image: "/api/decure-image?model=
-    model: "BCS71PETIN",
+    image: "/api/decure-image?model=BCS71PETIN"BCS71PETIN",
     manufacturerMrp: null,
     manufacturerMrpSourceUrl: null,
     manufacturerMrpCheckedAt: null,
@@ -1324,13 +1313,13 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     sourceChecked: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 
   {
     id: "wga1320tin", name: "Series 4 front-loading washing machine 8 kg", model: "WGA1320TIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 4",
     summary: "8 kg front-loading washer with 1200 rpm spin speed, Reload and SpeedPerfect.",
-    image: "/api/decure-image?model= model: "WGA1320TIN",
+    image: "/api/decure-image?model=WGA1320TIN"WGA1320TIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 4",
     summary: "8 kg front-loading washer with 1200 rpm spin speed, Reload and SpeedPerfect.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/26417991_WGA1320TIN_STP_def.webp", imageAlt: "Bosch WGA1320TIN front-loading washing machine",
@@ -1348,12 +1337,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 64590, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320TIN", manufacturerMrpCheckedAt: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "wga1420tin", name: "Series 6 front-loading washing machine 9 kg", model: "WGA1420TIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 6",
     summary: "9 kg front-loading washer with 1200 rpm spin speed, Anti Stain Plus and SpeedPerfect.",
-    image: "/api/decure-image?model= model: "WGA1420TIN",
+    image: "/api/decure-image?model=WGA1420TIN"WGA1420TIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 6",
     summary: "9 kg front-loading washer with 1200 rpm spin speed, Anti Stain Plus and SpeedPerfect.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/24731107_WGA1420TIN_STP_def.webp", imageAlt: "Bosch WGA1420TIN front-loading washing machine",
@@ -1371,12 +1360,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 70490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN", manufacturerMrpCheckedAt: "2026-12-18",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "waj2826din", name: "Series 2 front-loading washing machine 8 kg", model: "WAJ2826DIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 2",
     summary: "8 kg front-loading washer with 1400 rpm spin speed, AntiVibration design and ActiveOxygen Refresh.",
-    image: "/api/decure-image?model= model: "WAJ2826DIN",
+    image: "/api/decure-image?model=WAJ2826DIN"WAJ2826DIN",
     category: "Washing machines", categoryLabel: "Laundry", series: "Series 2",
     summary: "8 kg front-loading washer with 1400 rpm spin speed, AntiVibration design and ActiveOxygen Refresh.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/26384240_WAJ2826DIN_STP_def.webp", imageAlt: "Bosch WAJ2826DIN front-loading washing machine",
@@ -1394,12 +1383,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 69290, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WAJ2826DIN", manufacturerMrpCheckedAt: "2026-12-17",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctn35s31vi", name: "Series 4 top-freezer fridge-freezer 175 cm", model: "CTN35S31VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "175 cm top-freezer fridge-freezer with Total No Frost, VitaFresh and VarioInverter compressor.",
-    image: "/api/decure-image?model= model: "CTN35S31VI",
+    image: "/api/decure-image?model=CTN35S31VI"CTN35S31VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "175 cm top-freezer fridge-freezer with Total No Frost, VitaFresh and VarioInverter compressor.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/28043135_CTN35S31VI_STP_def.webp", imageAlt: "Bosch CTN35S31VI silver top-freezer fridge-freezer",
@@ -1417,12 +1406,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 60390, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN35S31VI", manufacturerMrpCheckedAt: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctn29s21vi", name: "Series 4 free-standing fridge-freezer with freezer at top, 168 × 60.5 cm, Silver, Total No Frost", model: "CTN29S21VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "Bosch Series 4 264-litre free-standing top-freezer refrigerator in silver, measuring 168 × 60.5 × 66 cm. Features Total No Frost, VitaFresh near-0°C freshness drawers, a VarioInverter compressor and CoolExtend freezer temperature retention during power cuts.",
-    image: "/api/decure-image?model= model: "CTN29S21VI",
+    image: "/api/decure-image?model=CTN29S21VI"CTN29S21VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "Bosch Series 4 264-litre free-standing top-freezer refrigerator in silver, measuring 168 × 60.5 × 66 cm. Features Total No Frost, VitaFresh near-0°C freshness drawers, a VarioInverter compressor and CoolExtend freezer temperature retention during power cuts.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/28043123_CTN29S21VI_STP_def.webp", imageAlt: "Bosch CTN29S21VI Series 4 silver 264-litre top-freezer refrigerator",
@@ -1508,12 +1497,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 48040, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN29S21VI", manufacturerMrpCheckedAt: "2026-12-10",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "ctc27s22vi", name: "Series 4 top-freezer fridge-freezer 156 cm", model: "CTC27S22VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "156 cm silver top-freezer fridge-freezer with Total No Frost and VitaFresh.",
-    image: "/api/decure-image?model= model: "CTC27S22VI",
+    image: "/api/decure-image?model=CTC27S22VI"CTC27S22VI",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "156 cm silver top-freezer fridge-freezer with Total No Frost and VitaFresh.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/28222189_CTC27S22VI_STP_def.webp", imageAlt: "Bosch CTC27S22VI silver top-freezer fridge-freezer",
@@ -1531,12 +1520,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 43640, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC27S22VI", manufacturerMrpCheckedAt: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "sms6hvi01i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMS6HVI01I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
     summary: "Freestanding dishwasher with 14 place settings, six programmes, heat-exchanger drying and Home Connect.",
-    image: "/api/decure-image?model= model: "SMS6HVI01I",
+    image: "/api/decure-image?model=SMS6HVI01I"SMS6HVI01I",
     category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
     summary: "Freestanding dishwasher with 14 place settings, six programmes, heat-exchanger drying and Home Connect.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/17016139_SMS6HVI01I_STP_def.webp", imageAlt: "Bosch SMS6HVI01I freestanding dishwasher",
@@ -1554,12 +1543,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 69690, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HVI01I", manufacturerMrpCheckedAt: "2026-12-11",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "pib375fb5i", name: "Series 6 Domino induction hob 30 cm", model: "PIB375FB5I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
     summary: "30 cm two-zone Domino induction hob with touch controls, PowerBoost and child lock.",
-    image: "/api/decure-image?model= model: "PIB375FB5I",
+    image: "/api/decure-image?model=PIB375FB5I"PIB375FB5I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
     summary: "30 cm two-zone Domino induction hob with touch controls, PowerBoost and child lock.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02951098_PIB375FB5I_ElectricHob_Bosch_STP_def.webp", imageAlt: "Bosch PIB375FB5I Domino induction hob",
@@ -1577,12 +1566,12 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 64490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/PIB375FB5I", manufacturerMrpCheckedAt: "2026-11-06",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
   {
     id: "bel554mh2i", name: "Series 6 built-in microwave with grill", model: "BEL554MH2I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
     summary: "Built-in 25 litre microwave with grill, AutoPilot 8 programmes and hydrolytic cleaning assistance.",
-    image: "/api/decure-image?model= model: "BEL554MH2I",
+    image: "/api/decure-image?model=BEL554MH2I"BEL554MH2I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
     summary: "Built-in 25 litre microwave with grill, AutoPilot 8 programmes and hydrolytic cleaning assistance.",
     image: "https://media3.bsh-group.com/Product_Shots/5120x/25607446_BEL554MH2I_STP_def.webp", imageAlt: "Bosch BEL554MH2I built-in microwave with grill",
@@ -1600,7 +1589,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     manufacturerMrp: 79990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I", manufacturerMrpCheckedAt: "2026-12-18",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
-  },
+  }
 ];
 
 // Clean text fields from the scheduled Bosch sync before they reach pages or metadata.
