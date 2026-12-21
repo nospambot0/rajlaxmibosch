@@ -37,7 +37,8 @@ export async function GET(request: NextRequest) {
       const handle = (product.handle || "").toUpperCase();
       return title.includes(model) || handle.includes(model);
     });
-    const image = exact?.images?.map((item) => typeof item === "string" ? item : item.src || "").find(Boolean)\n      || (model === "CMC36K23VI" ? "https://cdn1.smartprix.com/rx-iSMDsCyI6-w420-h420/bosch-max-flex-cmc36.webp" : null);
+    const image = exact?.images?.map((item) => typeof item === "string" ? item : item.src || "").find(Boolean)
+      || (model === "CMC36K23VI" ? "https://cdn1.smartprix.com/rx-iSMDsCyI6-w420-h420/bosch-max-flex-cmc36.webp" : null);
     if (!image || !/^https:\/\//i.test(image)) {
       return NextResponse.json({ error: `No exact-model image found for ${model} on Decure or the verified Smartprix fallback.` }, { status: 404 });
     }
