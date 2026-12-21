@@ -183,14 +183,14 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
     .filter((spec) => spec.label && spec.value && !/^(not applicable|n\/a)$/i.test(spec.value.trim()))
     .slice(0, 5);
   const modelBuyingFocus: Record<string, string> = {
-    "Washing machines": "Compare this model's stated load capacity, spin speed and installation dimensions with your regular laundry volume and available space.",
-    "Refrigerators": "Check this model's dimensions, cooling system and compressor details against your kitchen space, storage needs and ventilation clearances.",
-    "Dishwashers": "Confirm this model's installation format, width, place settings and water connection requirements before planning a kitchen installation.",
-    "Ovens & cooking": "Confirm this appliance's exact type, cavity capacity, cooking functions and cabinet dimensions before planning a built-in installation.",
-    "Vacuum cleaners": "Compare this model's cleaning format, stated power, filtration and included accessories with the floor surfaces and cleaning tasks in your home."
+    "Washing machines": "Compare the capacity, spin speed and programmes listed for this model with your household's usual laundry needs.",
+    "Refrigerators": "Consider the stated capacity, dimensions and cooling features alongside your storage needs and available kitchen space.",
+    "Dishwashers": "Compare place settings, programmes, noise information and water consumption where these details are published.",
+    "Ovens & cooking": "Check the appliance type, capacity and cooking functions listed for this exact model.",
+    "Vacuum cleaners": "Consider the cleaning format, included accessories and filtration details in relation to your home."
   };
   const buyingFocus = product.category === "Dishwashers"
-    ? "For everyday use, compare the stated water consumption, basket capacity or place settings where published, programme options, noise information where available and whether the model's finish suits your kitchen. Check the exact model details rather than assuming every Series 6 dishwasher has the same functions."
+    ? "Compare the place settings, programmes, water consumption and noise information published for this exact model. Features can differ between models, even within the same Series."
     : modelBuyingFocus[product.category] || "Compare the exact model specifications, dimensions and included features with your installation space and intended use.";
   const dishwasherDetails = product.category === "Dishwashers" ? verifiedSpecs.filter((spec) => /(water consumption|home connect|place settings|noise|dimensions|main colour)/i.test(spec.label)) : [];
 
@@ -283,13 +283,13 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
             <div><span>Series</span><strong>{product.series}</strong></div>
             <div><span>Product category</span><strong>{product.category}</strong></div>
           </section>
-          <section className="product-local-buying-note" aria-label={`Local buying information for Bosch ${product.model}`}>
-            <h2>Buy Bosch {product.model} in Bhubaneswar &amp; Cuttack</h2>
-            <p>Explore the Bosch {product.series} {product.category.toLowerCase()} at Rajlaxmi Bosch. Review the model-specific features, dimensions and technical details published by Bosch before choosing the appliance. Our Bhubaneswar showroom can help with product comparisons, installation questions and local delivery enquiries.</p>
-            <p><strong>Bosch India MRP: {product.manufacturerMrp != null ? formatRupees(product.manufacturerMrp) : "MRP on enquiry"}.</strong> Contact Rajlaxmi Enterprises for the current offer price, stock status and delivery availability in Bhubaneswar or Cuttack.</p>
+          <section className="product-local-buying-note" aria-label={`Buying information for Bosch ${product.model}`}>
+            <h2>Enquire about this model</h2>
+            <p>Visit Rajlaxmi Bosch in Bhubaneswar for product guidance, or contact our team to check availability and delivery in Bhubaneswar and Cuttack.</p>
+            <p><strong>Bosch MRP: {product.manufacturerMrp != null ? formatRupees(product.manufacturerMrp) : "Available on enquiry"}.</strong> Rajlaxmi offer price is available on enquiry.</p>
           </section>
           <section className="product-detail-feature-section" aria-labelledby="product-features-title">
-            <h2 id="product-features-title">Key features of Bosch {product.model}</h2>
+            <h2 id="product-features-title">Key features</h2>
             <ul className="product-highlights product-detail-highlights">{product.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           {product.category === "Dishwashers" && (
@@ -305,7 +305,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
             </section>
           )}
           <section className="product-detail-feature-section" aria-labelledby="model-at-a-glance-title">
-            <h2 id="model-at-a-glance-title">Bosch {product.model}: model details at a glance</h2>
+            <h2 id="model-at-a-glance-title">Specifications</h2>
             <p>{buyingFocus}</p>
             {modelAtAGlance.length ? (
               <dl className="product-extra-spec-grid">
@@ -367,7 +367,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
         <section className="product-energy-section" aria-labelledby="product-energy-title">
           <div>
             <p className="eyebrow"><span className="eyebrow-line" /> EFFICIENCY INFORMATION</p>
-            <h2 id="product-energy-title">Energy<br /><em>rating.</em></h2>
+            <h2 id="product-energy-title">Energy information</h2>
           </div>
           {energySpecs.length ? (
             <dl className="product-extra-spec-grid">
@@ -382,7 +382,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
       <section className="product-documents-section" aria-labelledby="product-documents-title">
         <div>
           <p className="eyebrow"><span className="eyebrow-line" /> OFFICIAL PRODUCT DOCUMENTS</p>
-          <h2 id="product-documents-title">Guides for<br /><em>your appliance.</em></h2>
+          <h2 id="product-documents-title">Product information</h2>
           <p>Open the official Bosch product information and support resources for this exact model.</p>
         </div>
         <div className="product-document-links">
@@ -447,7 +447,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pr
 
 <section className="product-model-faq" aria-labelledby="product-model-faq-title">
         <p className="eyebrow"><span className="eyebrow-line" /> MODEL INFORMATION</p>
-        <h2 id="product-model-faq-title">Bosch {product.model} – common questions</h2>
+        <h2 id="product-model-faq-title">Frequently asked questions</h2>
         <div className="product-model-faq-list">
           <article><h3>What type of appliance is Bosch {product.model}?</h3><p>It is a {product.series} {product.name.toLowerCase()} in the {product.category.toLowerCase()} category. Refer to the official Bosch product information for the model's intended use and compatibility.</p></article>
           <article><h3>What are the key features of this model?</h3><p>{product.highlights.length ? product.highlights.join("; ") + "." : "Review the verified model specifications shown above and the official Bosch product page."}</p></article>
