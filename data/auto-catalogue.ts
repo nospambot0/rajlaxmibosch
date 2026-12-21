@@ -10,8 +10,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HMC00I Series 6 free-standing dishwasher 60 cm Brushed black steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS6HMC00I",
+    "image": "/api/decure-image?model=SMS6HMC00I"model": "SMS6HMC00I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -101,7 +100,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms46ki03i",
     "name": "Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
@@ -110,8 +109,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 4",
     "summary": "Bosch SMS46KI03I Series 4 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS46KI03I",
+    "image": "/api/decure-image?model=SMS46KI03I"model": "SMS46KI03I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 4",
@@ -201,7 +199,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms6iki01i",
     "name": "Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
@@ -210,8 +208,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6IKI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS6IKI01I",
+    "image": "/api/decure-image?model=SMS6IKI01I"model": "SMS6IKI01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -301,7 +298,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms66gb01i",
     "name": "Series 6 free-standing dishwasher 60 cm Black",
@@ -310,8 +307,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GB01I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS66GB01I",
+    "image": "/api/decure-image?model=SMS66GB01I"model": "SMS66GB01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -401,7 +397,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms66gi01i",
     "name": "Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
@@ -410,8 +406,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS66GI01I",
+    "image": "/api/decure-image?model=SMS66GI01I"model": "SMS66GI01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -501,7 +496,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "smv46kx01i",
     "name": "Series 4 fully-integrated dishwasher 60 cm",
@@ -510,8 +505,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 4",
     "summary": "Bosch SMV46KX01I Series 4 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMV46KX01I",
+    "image": "/api/decure-image?model=SMV46KX01I"model": "SMV46KX01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 4",
@@ -601,7 +595,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms6hvi01i",
     "name": "Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
@@ -610,8 +604,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HVI01I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS6HVI01I",
+    "image": "/api/decure-image?model=SMS6HVI01I"model": "SMS6HVI01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -701,7 +694,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms66gw01i",
     "name": "Series 6 free-standing dishwasher 60 cm White",
@@ -710,8 +703,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS66GW01I Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS66GW01I",
+    "image": "/api/decure-image?model=SMS66GW01I"model": "SMS66GW01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -801,7 +793,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga2740sin",
     "name": "Series 6 washing machine, front loader 12 kg 1400 rpm",
@@ -810,8 +802,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA2740SIN Series 6 washing machine, front loader 12 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA2740SIN",
+    "image": "/api/decure-image?model=WGA2740SIN"model": "WGA2740SIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -901,7 +892,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga254irin",
     "name": "Series 6 washing machine, front loader 10 kg, Cast iron grey",
@@ -910,8 +901,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254IRIN Series 6 washing machine, front loader 10 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA254IRIN",
+    "image": "/api/decure-image?model=WGA254IRIN"model": "WGA254IRIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1009,7 +999,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga254isin",
     "name": "Series 6 washing machine, front loader 10 kg 1400 rpm",
@@ -1018,8 +1008,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ISIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA254ISIN",
+    "image": "/api/decure-image?model=WGA254ISIN"model": "WGA254ISIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1109,7 +1098,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga254zpin",
     "name": "Series 6 washing machine, front loader 10 kg 1400 rpm",
@@ -1118,8 +1107,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ZPIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA254ZPIN",
+    "image": "/api/decure-image?model=WGA254ZPIN"model": "WGA254ZPIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1217,7 +1205,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga254zsin",
     "name": "Series 6 washing machine, front loader 10 kg 1400 rpm",
@@ -1226,8 +1214,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA254ZSIN Series 6 washing machine, front loader 10 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA254ZSIN",
+    "image": "/api/decure-image?model=WGA254ZSIN"model": "WGA254ZSIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1317,7 +1304,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga244zpin",
     "name": "Series 6 washing machine, front loader 9 kg 1400 rpm",
@@ -1326,8 +1313,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZPIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA244ZPIN",
+    "image": "/api/decure-image?model=WGA244ZPIN"model": "WGA244ZPIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1425,7 +1411,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga244ztin",
     "name": "Series 6 washing machine, front loader 9 kg 1400 rpm",
@@ -1434,8 +1420,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZTIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA244ZTIN",
+    "image": "/api/decure-image?model=WGA244ZTIN"model": "WGA244ZTIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1533,7 +1518,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga244zsin",
     "name": "Series 6 washing machine, front loader 9 kg 1400 rpm",
@@ -1542,8 +1527,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA244ZSIN Series 6 washing machine, front loader 9 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA244ZSIN",
+    "image": "/api/decure-image?model=WGA244ZSIN"model": "WGA244ZSIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -1633,7 +1617,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "hjg852yg0i",
     "name": "Series 6 Built-in Oven 60 x 60 cm Dark grey metallic",
@@ -1642,8 +1626,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch HJG852YG0I Series 6 Built-in Oven 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "HJG852YG0I",
+    "image": "/api/decure-image?model=HJG852YG0I"model": "HJG852YG0I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -1757,7 +1740,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "hjg852yb0i",
     "name": "Series 6 Built-in Oven 60 x 60 cm Black",
@@ -1766,8 +1749,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch HJG852YB0I Series 6 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "HJG852YB0I",
+    "image": "/api/decure-image?model=HJG852YB0I"model": "HJG852YB0I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -1881,7 +1863,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "hua716eg0i",
     "name": "Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic",
@@ -1890,8 +1872,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch HUA716EG0I Series 4 Built-in oven with added steam function 60 x 60 cm Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "HUA716EG0I",
+    "image": "/api/decure-image?model=HUA716EG0I"model": "HUA716EG0I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -2005,7 +1986,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "hbf532ba0i",
     "name": "Series 2 Built-in Oven 60 x 60 cm Black",
@@ -2014,8 +1995,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 2",
     "summary": "Bosch HBF532BA0I Series 2 Built-in Oven 60 x 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "HBF532BA0I",
+    "image": "/api/decure-image?model=HBF532BA0I"model": "HBF532BA0I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 2",
@@ -2121,7 +2101,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dib128g50i",
     "name": "Series 4 island cooker hood 120 cm Stainless Steel",
@@ -2130,8 +2110,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DIB128G50I Series 4 island cooker hood 120 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DIB128G50I",
+    "image": "/api/decure-image?model=DIB128G50I"model": "DIB128G50I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -2221,7 +2200,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "bel554mh2i",
     "name": "Series 6 Built-In Microwave with grill Dark grey metallic",
@@ -2230,8 +2209,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch BEL554MH2I Series 6 Built-In Microwave with grill Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "BEL554MH2I",
+    "image": "/api/decure-image?model=BEL554MH2I"model": "BEL554MH2I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -2345,7 +2323,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "bel554mb2i",
     "name": "Series 6 Built-In Microwave with grill Black",
@@ -2354,8 +2332,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch BEL554MB2I Series 6 Built-In Microwave with grill Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "BEL554MB2I",
+    "image": "/api/decure-image?model=BEL554MB2I"model": "BEL554MB2I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -2469,7 +2446,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dib098g50i",
     "name": "Series 4 island cooker hood 90 cm Stainless Steel",
@@ -2478,8 +2455,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DIB098G50I Series 4 island cooker hood 90 cm Stainless Steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DIB098G50I",
+    "image": "/api/decure-image?model=DIB098G50I"model": "DIB098G50I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -2569,7 +2545,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga242isin",
     "name": "Series 6 washing machine, front loader 9 kg 1200 rpm",
@@ -2578,8 +2554,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA242ISIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA242ISIN",
+    "image": "/api/decure-image?model=WGA242ISIN"model": "WGA242ISIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -2669,7 +2644,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga1420pin",
     "name": "Series 6 washing machine, front loader 9 kg 1200 rpm",
@@ -2678,8 +2653,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420PIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA1420PIN",
+    "image": "/api/decure-image?model=WGA1420PIN"model": "WGA1420PIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -2777,7 +2751,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga1420sin",
     "name": "Series 6 washing machine, front loader 9 kg 1200 rpm",
@@ -2786,8 +2760,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420SIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA1420SIN",
+    "image": "/api/decure-image?model=WGA1420SIN"model": "WGA1420SIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -2877,7 +2850,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga1420tin",
     "name": "Series 6 washing machine, front loader 9 kg 1200 rpm",
@@ -2886,8 +2859,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA1420TIN Series 6 washing machine, front loader 9 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA1420TIN",
+    "image": "/api/decure-image?model=WGA1420TIN"model": "WGA1420TIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -2985,7 +2957,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "pnf9b6f20i",
     "name": "Series 4 Gas hob 90 cm Tempered glass, Black",
@@ -2994,8 +2966,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch PNF9B6F20I Series 4 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "PNF9B6F20I",
+    "image": "/api/decure-image?model=PNF9B6F20I"model": "PNF9B6F20I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -3075,7 +3046,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "pnd7b6g20i",
     "name": "Series 6 Gas hob 75 cm Tempered glass, Black",
@@ -3084,8 +3055,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PND7B6G20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "PND7B6G20I",
+    "image": "/api/decure-image?model=PND7B6G20I"model": "PND7B6G20I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -3165,7 +3135,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "pnd7b6f20i",
     "name": "Series 6 Gas hob 75 cm Tempered glass, Black",
@@ -3174,8 +3144,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PND7B6F20I Series 6 Gas hob 75 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "PND7B6F20I",
+    "image": "/api/decure-image?model=PND7B6F20I"model": "PND7B6F20I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -3255,7 +3224,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dwk98ij60i",
     "name": "Series 4 Wall-Mounted Cooker Hood 90 cm Black",
@@ -3264,8 +3233,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWK98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DWK98IJ60I",
+    "image": "/api/decure-image?model=DWK98IJ60I"model": "DWK98IJ60I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -3355,7 +3323,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "kif81hd31i",
     "name": "Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge",
@@ -3364,8 +3332,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 8",
     "summary": "Bosch KIF81HD31I Series 8 built-in fridge 177.2 x 55.8 cm soft close flat hinge. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "KIF81HD31I",
+    "image": "/api/decure-image?model=KIF81HD31I"model": "KIF81HD31I",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 8",
@@ -3401,7 +3368,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "kcp88e256i",
     "name": "French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost",
@@ -3410,8 +3377,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Bosch",
     "summary": "Bosch KCP88E256I French Door Bottom freezer, multi door 192.5 x 84.2 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "KCP88E256I",
+    "image": "/api/decure-image?model=KCP88E256I"model": "KCP88E256I",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Bosch",
@@ -3501,7 +3467,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc39s22vi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost",
@@ -3510,8 +3476,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC39S22VI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC39S22VI",
+    "image": "/api/decure-image?model=CTC39S22VI"model": "CTC39S22VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -3601,7 +3566,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc39k21ai",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
@@ -3610,8 +3575,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC39K21AI Series 4 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC39K21AI",
+    "image": "/api/decure-image?model=CTC39K21AI"model": "CTC39K21AI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -3701,7 +3665,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "cmc36k23vi",
     "name": "Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost",
@@ -3710,8 +3674,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC36K23VI Series 6 free-standing fridge-freezer with freezer at top 187 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CMC36K23VI",
+    "image": "/api/decure-image?model=CMC36K23VI"model": "CMC36K23VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 6",
@@ -3801,7 +3764,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctn35l01pi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost",
@@ -3810,8 +3773,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTN35L01PI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTN35L01PI",
+    "image": "/api/decure-image?model=CTN35L01PI"model": "CTN35L01PI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -3901,7 +3863,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc35u12ai",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost",
@@ -3910,8 +3872,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35U12AI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Blue, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC35U12AI",
+    "image": "/api/decure-image?model=CTC35U12AI"model": "CTC35U12AI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -4001,7 +3962,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc35s22vi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
@@ -4010,8 +3971,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35S22VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC35S22VI",
+    "image": "/api/decure-image?model=CTC35S22VI"model": "CTC35S22VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -4101,7 +4061,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "bcs71petin",
     "name": "Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red",
@@ -4110,8 +4070,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Floor care",
     "series": "Bosch",
     "summary": "Bosch BCS71PETIN Cordless Vacuum Cleaner Unlimited 7 ProAnimal Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "BCS71PETIN",
+    "image": "/api/decure-image?model=BCS71PETIN"model": "BCS71PETIN",
     "category": "Vacuum cleaners",
     "categoryLabel": "Floor care",
     "series": "Bosch",
@@ -4147,7 +4106,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "bcs711ain",
     "name": "Cordless Vacuum Cleaner Unlimited 7 Silver",
@@ -4156,8 +4115,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Floor care",
     "series": "Bosch",
     "summary": "Bosch BCS711AIN Cordless Vacuum Cleaner Unlimited 7 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "BCS711AIN",
+    "image": "/api/decure-image?model=BCS711AIN"model": "BCS711AIN",
     "category": "Vacuum cleaners",
     "categoryLabel": "Floor care",
     "series": "Bosch",
@@ -4193,7 +4151,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "smd6zcx50e",
     "name": "Series 6 fully-integrated dishwasher 60 cm",
@@ -4202,8 +4160,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMD6ZCX50E Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMD6ZCX50E",
+    "image": "/api/decure-image?model=SMD6ZCX50E"model": "SMD6ZCX50E",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4293,7 +4250,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms6zcw37q",
     "name": "Series 6 free-standing dishwasher 60 cm White",
@@ -4302,8 +4259,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6ZCW37Q Series 6 free-standing dishwasher 60 cm White. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS6ZCW37Q",
+    "image": "/api/decure-image?model=SMS6ZCW37Q"model": "SMS6ZCW37Q",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4393,7 +4349,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "smv6hmx01i",
     "name": "Series 6 fully-integrated dishwasher 60 cm",
@@ -4402,8 +4358,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMV6HMX01I Series 6 fully-integrated dishwasher 60 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMV6HMX01I",
+    "image": "/api/decure-image?model=SMV6HMX01I"model": "SMV6HMX01I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4493,7 +4448,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms4hmb62t",
     "name": "Series 6 free-standing dishwasher 60 cm Black",
@@ -4502,8 +4457,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS4HMB62T Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS4HMB62T",
+    "image": "/api/decure-image?model=SMS4HMB62T"model": "SMS4HMB62T",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4593,7 +4547,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "sms6hmb00i",
     "name": "Series 6 free-standing dishwasher 60 cm Black",
@@ -4602,8 +4556,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch SMS6HMB00I Series 6 free-standing dishwasher 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "SMS6HMB00I",
+    "image": "/api/decure-image?model=SMS6HMB00I"model": "SMS6HMB00I",
     "category": "Dishwashers",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4693,7 +4646,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctl7181b0",
     "name": "Series 8 Built-In Fully Automatic Coffee Machine Black",
@@ -4702,8 +4655,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 8",
     "summary": "Bosch CTL7181B0 Series 8 Built-In Fully Automatic Coffee Machine Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTL7181B0",
+    "image": "/api/decure-image?model=CTL7181B0"model": "CTL7181B0",
     "category": "Coffee machines",
     "categoryLabel": "Kitchen",
     "series": "Series 8",
@@ -4793,7 +4745,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "tis65621in",
     "name": "Series 6 Fully automatic coffee machine Vero Barista 600 Silver",
@@ -4802,8 +4754,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 6",
     "summary": "Bosch TIS65621IN Series 6 Fully automatic coffee machine Vero Barista 600 Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "TIS65621IN",
+    "image": "/api/decure-image?model=TIS65621IN"model": "TIS65621IN",
     "category": "Coffee machines",
     "categoryLabel": "Kitchen",
     "series": "Series 6",
@@ -4839,7 +4790,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "tie20301in",
     "name": "Series 2 Fully automatic coffee machine VeroCafe Silk Silver",
@@ -4848,8 +4799,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Series 2",
     "summary": "Bosch TIE20301IN Series 2 Fully automatic coffee machine VeroCafe Silk Silver. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "TIE20301IN",
+    "image": "/api/decure-image?model=TIE20301IN"model": "TIE20301IN",
     "category": "Coffee machines",
     "categoryLabel": "Kitchen",
     "series": "Series 2",
@@ -4885,7 +4835,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "tka3a034",
     "name": "Coffee maker CompactClass Extra Red",
@@ -4894,8 +4844,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch TKA3A034 Coffee maker CompactClass Extra Red. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "TKA3A034",
+    "image": "/api/decure-image?model=TKA3A034"model": "TKA3A034",
     "category": "Coffee machines",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -4931,7 +4880,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "tka6a643",
     "name": "Coffee maker ComfortLine Dark grey metallic",
@@ -4940,8 +4889,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch TKA6A643 Coffee maker ComfortLine Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "TKA6A643",
+    "image": "/api/decure-image?model=TKA6A643"model": "TKA6A643",
     "category": "Coffee machines",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -4977,7 +4925,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ppq9b6o90i",
     "name": "Series 6 Gas hob 90 cm Tempered glass, Black",
@@ -4986,8 +4934,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 6",
     "summary": "Bosch PPQ9B6O90I Series 6 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "PPQ9B6O90I",
+    "image": "/api/decure-image?model=PPQ9B6O90I"model": "PPQ9B6O90I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 6",
@@ -5067,7 +5014,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mp8515a1ki",
     "name": "Mixer Grinder PureMixx Plus 800 W Dark grey metallic",
@@ -5076,8 +5023,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MP8515A1KI Mixer Grinder PureMixx Plus 800 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MP8515A1KI",
+    "image": "/api/decure-image?model=MP8515A1KI"model": "MP8515A1KI",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5157,7 +5103,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8856bin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5166,8 +5112,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8856BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8856BIN",
+    "image": "/api/decure-image?model=MGM8856BIN"model": "MGM8856BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5257,7 +5202,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8842din",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Blue",
@@ -5266,8 +5211,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842DIN Mixer Grinder TrueMixx Pro 1000 W Blue. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8842DIN",
+    "image": "/api/decure-image?model=MGM8842DIN"model": "MGM8842DIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5357,7 +5301,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8842gin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W",
@@ -5366,8 +5310,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842GIN Mixer Grinder TrueMixx Pro 1000 W. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8842GIN",
+    "image": "/api/decure-image?model=MGM8842GIN"model": "MGM8842GIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5457,7 +5400,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8842bin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5466,8 +5409,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8842BIN",
+    "image": "/api/decure-image?model=MGM8842BIN"model": "MGM8842BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5557,7 +5499,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8842min",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5566,8 +5508,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842MIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8842MIN",
+    "image": "/api/decure-image?model=MGM8842MIN"model": "MGM8842MIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5657,7 +5598,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8844bin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5666,8 +5607,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8844BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8844BIN",
+    "image": "/api/decure-image?model=MGM8844BIN"model": "MGM8844BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5757,7 +5697,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8836bin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5766,8 +5706,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8836BIN Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8836BIN",
+    "image": "/api/decure-image?model=MGM8836BIN"model": "MGM8836BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -5857,7 +5796,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dwkf68g60i",
     "name": "Series 4 Wall-Mounted Cooker Hood 60 cm Black",
@@ -5866,8 +5805,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWKF68G60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DWKF68G60I",
+    "image": "/api/decure-image?model=DWKF68G60I"model": "DWKF68G60I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -5957,7 +5895,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mg8714c4ki",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic",
@@ -5966,8 +5904,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MG8714C4KI Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MG8714C4KI",
+    "image": "/api/decure-image?model=MG8714C4KI"model": "MG8714C4KI",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -6057,7 +5994,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mg6414a1ki",
     "name": "Mixer Grinder TrueMixx 750 W Dark grey metallic",
@@ -6066,8 +6003,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MG6414A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MG6414A1KI",
+    "image": "/api/decure-image?model=MG6414A1KI"model": "MG6414A1KI",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -6157,7 +6093,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mj4412a1gi",
     "name": "Juicer Mixer Grinder TrueMixx 750 W Green",
@@ -6166,8 +6102,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MJ4412A1GI Juicer Mixer Grinder TrueMixx 750 W Green. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MJ4412A1GI",
+    "image": "/api/decure-image?model=MJ4412A1GI"model": "MJ4412A1GI",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -6247,7 +6182,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm6644bin",
     "name": "Mixer Grinder TrueMixx 750 W Dark grey metallic",
@@ -6256,8 +6191,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM6644BIN Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM6644BIN",
+    "image": "/api/decure-image?model=MGM6644BIN"model": "MGM6644BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -6347,7 +6281,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "kgn56lb42i",
     "name": "Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost",
@@ -6356,8 +6290,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch KGN56LB42I Series 6 free-standing fridge-freezer with freezer at bottom, glass door 193 x 70 cm Dark grey metallic, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "KGN56LB42I",
+    "image": "/api/decure-image?model=KGN56LB42I"model": "KGN56LB42I",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 6",
@@ -6447,7 +6380,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc35s21vi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
@@ -6456,8 +6389,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC35S21VI Series 4 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC35S21VI",
+    "image": "/api/decure-image?model=CTC35S21VI"model": "CTC35S21VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -6547,7 +6479,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "cmc33s33vi",
     "name": "Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
@@ -6556,8 +6488,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC33S33VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CMC33S33VI",
+    "image": "/api/decure-image?model=CMC33S33VI"model": "CMC33S33VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 6",
@@ -6647,7 +6578,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "cmc33s23vi",
     "name": "Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost",
@@ -6656,8 +6587,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 6",
     "summary": "Bosch CMC33S23VI Series 6 free-standing fridge-freezer with freezer at top 175 x 67 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CMC33S23VI",
+    "image": "/api/decure-image?model=CMC33S23VI"model": "CMC33S23VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 6",
@@ -6747,7 +6677,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga242irin",
     "name": "Series 6 washing machine, front loader 9 kg, Cast iron grey",
@@ -6756,8 +6686,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 6",
     "summary": "Bosch WGA242IRIN Series 6 washing machine, front loader 9 kg, Cast iron grey. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA242IRIN",
+    "image": "/api/decure-image?model=WGA242IRIN"model": "WGA242IRIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 6",
@@ -6855,7 +6784,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "waj2826din",
     "name": "Series 2 washing machine, front loader 8 kg 1400 rpm",
@@ -6864,8 +6793,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 2",
     "summary": "Bosch WAJ2826DIN Series 2 washing machine, front loader 8 kg 1400 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WAJ2826DIN",
+    "image": "/api/decure-image?model=WAJ2826DIN"model": "WAJ2826DIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 2",
@@ -6963,7 +6891,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "wga1320sin",
     "name": "Series 4 washing machine, front loader 8 kg 1200 rpm",
@@ -6972,8 +6900,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Laundry",
     "series": "Series 4",
     "summary": "Bosch WGA1320SIN Series 4 washing machine, front loader 8 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "WGA1320SIN",
+    "image": "/api/decure-image?model=WGA1320SIN"model": "WGA1320SIN",
     "category": "Washing machines",
     "categoryLabel": "Laundry",
     "series": "Series 4",
@@ -7063,7 +6990,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc29s22vi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost",
@@ -7072,8 +6999,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC29S22VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm Silver, Total No Frost. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC29S22VI",
+    "image": "/api/decure-image?model=CTC29S22VI"model": "CTC29S22VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -7163,7 +7089,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "ctc29k02vi",
     "name": "Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm",
@@ -7172,8 +7098,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooling",
     "series": "Series 4",
     "summary": "Bosch CTC29K02VI Series 4 free-standing fridge-freezer with freezer at top 168 x 60.5 cm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "CTC29K02VI",
+    "image": "/api/decure-image?model=CTC29K02VI"model": "CTC29K02VI",
     "category": "Refrigerators",
     "categoryLabel": "Cooling",
     "series": "Series 4",
@@ -7263,7 +7188,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dwk68ij60i",
     "name": "Series 4 Wall-Mounted Cooker Hood 60 cm Black",
@@ -7272,8 +7197,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWK68IJ60I Series 4 Wall-Mounted Cooker Hood 60 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DWK68IJ60I",
+    "image": "/api/decure-image?model=DWK68IJ60I"model": "DWK68IJ60I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -7363,7 +7287,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "dwb98ij60i",
     "name": "Series 4 Wall-Mounted Cooker Hood 90 cm Black",
@@ -7372,8 +7296,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Cooking",
     "series": "Series 4",
     "summary": "Bosch DWB98IJ60I Series 4 Wall-Mounted Cooker Hood 90 cm Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "DWB98IJ60I",
+    "image": "/api/decure-image?model=DWB98IJ60I"model": "DWB98IJ60I",
     "category": "Ovens & cooking",
     "categoryLabel": "Cooking",
     "series": "Series 4",
@@ -7463,7 +7386,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8642bin",
     "name": "Mixer Grinder TrueMixx Pro 750 W Dark grey metallic",
@@ -7472,8 +7395,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8642BIN Mixer Grinder TrueMixx Pro 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8642BIN",
+    "image": "/api/decure-image?model=MGM8642BIN"model": "MGM8642BIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
@@ -7563,7 +7485,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
       "offerPrice": null,
       "availability": "enquiry"
     }
-  },
+  }
   {
     "id": "mgm8842rin",
     "name": "Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic",
@@ -7572,8 +7494,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "categoryLabel": "Kitchen",
     "series": "Bosch",
     "summary": "Bosch MGM8842RIN Mixer Grinder TrueMixx Pro 1000 W Red, Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
-    "image": "/api/decure-image?model=
-    "model": "MGM8842RIN",
+    "image": "/api/decure-image?model=MGM8842RIN"model": "MGM8842RIN",
     "category": "Mixer grinders",
     "categoryLabel": "Kitchen",
     "series": "Bosch",
