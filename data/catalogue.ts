@@ -24,6 +24,20 @@ export type CatalogueProduct = {
 
 const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
+    id: "bel553ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL553MS0I",
+    category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
+    summary: "25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels. Stainless-steel finish with stainless-steel interior.",
+    image: "https://media3.bsh-group.com/Product_Shots/MCSA02120299_BEL553MS0B_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL553MS0I built-in microwave product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL553MS0I",
+    highlights: ["25 L cavity capacity", "900 W maximum microwave power", "1,200 W grill", "AutoPilot 8 automatic programmes", "Five power levels"],
+    specs: [{"label":"Capacity","value":"25 L"},{"label":"Maximum microwave power","value":"900 W"},{"label":"Grill power","value":"1,200 W"},{"label":"Automatic programmes","value":"8"},{"label":"Power levels","value":"5"},{"label":"Dimensions","value":"382 × 594 × 388 mm"},{"label":"Interior","value":"Stainless steel"}],
+    source: "Bosch Home Appliances India product page and official product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 67990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL553MS0I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+
+  {
     id: "bic7101b1", name: "Series 8 built-in warming drawer 60 × 14 cm", model: "BIC7101B1",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 8",
     summary: "Black built-in warming drawer with electronic controls, space for up to 12 place settings and Home Connect connectivity.", image: "https://media3.bsh-group.com/Product_Shots/19882832_BIC7101B1_STP_def.webp", imageAlt: "Bosch BIC7101B1 product image",
