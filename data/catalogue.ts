@@ -24,6 +24,95 @@ export type CatalogueProduct = {
 
 const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
+    id: "dwa91bj60i", name: "Series 2 wall-mounted cooker hood 90 cm", model: "DWA91BJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 2",
+    summary: "90 cm matt-black wall-mounted cooker hood with glass and coated-steel body, LED lighting and three speed settings.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29454469_DWA91BJ60I_STP_def.webp", imageAlt: "Bosch DWA91BJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA91BJ60I", highlights: ["90 cm width","Matt black finish","Wall-mounted design","69 dB sound power at max speed"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Colour","value":"Matt black"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Coil-coated steel and glass"},{"label":"Maximum sound power","value":"69 dB"},{"label":"Speed settings","value":"3-stage"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 25990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA91BJ60I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwa98ij60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWA98IJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "90 cm black wall-mounted glass cooker hood with touch control, three fan speeds, LED lighting and 65-degree inclined capture design.", image: "https://media3.bsh-group.com/Product_Shots/25909175_DWA98IJ60I_STP_def.webp", imageAlt: "Bosch DWA98IJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA98IJ60I", highlights: ["90 cm width","Black glass body","Touch control","Three fan speeds","LED lighting"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Glass"},{"label":"Speed settings","value":"3-stage"},{"label":"Noise level","value":"59–69 dB"},{"label":"Connected load","value":"182 W"},{"label":"Dimensions","value":"1500 × 895 × 420 mm"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 25490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA98IJ60I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwb68ij60i", name: "Series 4 wall-mounted cooker hood 60 cm", model: "DWB68IJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "60 cm black wall-mounted cooker hood with BLDC motor, touch control, three speed settings, LED lighting and heat auto-clean.", image: "https://media3.bsh-group.com/Product_Shots/25909177_DWB68IJ60I_STP_def.webp", imageAlt: "Bosch DWB68IJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB68IJ60I", highlights: ["60 cm width","BLDC motor","1800 m³/h advertised maximum extraction","Heat auto-clean","LED lighting"],
+    specs: [{"label":"Width","value":"60 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Glass"},{"label":"Motor power","value":"180 W"},{"label":"Speed settings","value":"3-stage"},{"label":"Sound power at max speed","value":"69 dB"},{"label":"Maximum extraction (IS 374)","value":"1300 m³/h"},{"label":"Dimensions","value":"470 × 600 × 450 mm"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 31490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB68IJ60I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwk91cj60i", name: "Series 4 wall-mounted cooker hood 90 cm", model: "DWK91CJ60I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 4",
+    summary: "90 cm black inclined wall-mounted cooker hood with touch controls, LED lighting and four speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29458760_DWK91CJ60I_STP_def.webp", imageAlt: "Bosch DWK91CJ60I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91CJ60I", highlights: ["90 cm width","Black inclined glass design","Touch control","Four speeds plus intensive mode","69 dB maximum sound power"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Colour","value":"Black"},{"label":"Body material","value":"Coil-coated steel and glass"},{"label":"Speed settings","value":"4-stage + 1 intensive"},{"label":"Sound power at max speed","value":"69 dB"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 39990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91CJ60I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwb91qk62i", name: "Series 6 wall-mounted cooker hood 90 cm", model: "DWB91QK62I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "90 cm black glass wall-mounted cooker hood with BLDC motor, automatic suction adjustment, heat auto-clean and nine speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29676509_DWB91QK62I_STP_def.webp", imageAlt: "Bosch DWB91QK62I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91QK62I", highlights: ["90 cm width","BLDC motor","Up to 1800 m³/h advertised extraction","Automatic suction adjustment","Heat auto-clean"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Glass"},{"label":"Motor power","value":"190 W"},{"label":"Speed settings","value":"9-stage + intensive"},{"label":"Sound power at max speed","value":"69 dB"},{"label":"Dimensions","value":"470 × 900 × 450 mm"},{"label":"LED power","value":"3 W"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 51990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB91QK62I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwk91qk62i", name: "Series 6 inclined wall-mounted cooker hood 90 cm", model: "DWK91QK62I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "90 cm black inclined wall-mounted cooker hood with BLDC motor, 65-degree capture design, heat auto-clean and four speeds plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29676344_DWK91QK62I_STP_def.webp", imageAlt: "Bosch DWK91QK62I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91QK62I", highlights: ["90 cm width","Inclined glass design","BLDC motor","Up to 1800 m³/h advertised extraction","Heat auto-clean"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Coil-coated steel and glass"},{"label":"Motor power","value":"180 W"},{"label":"Speed settings","value":"4-stage + 1 intensive"},{"label":"Sound power at max speed","value":"69 dB"},{"label":"Dimensions","value":"1100 × 895 × 340 mm"},{"label":"LED power","value":"3 W"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 50690, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK91QK62I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwb61qk62i", name: "Series 6 wall-mounted cooker hood 60 cm", model: "DWB61QK62I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "60 cm black glass wall-mounted cooker hood with BLDC motor, heat sensor, automatic suction adjustment and nine speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29675877_DWB61QK62I_STP_def.webp", imageAlt: "Bosch DWB61QK62I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB61QK62I", highlights: ["60 cm width","BLDC motor","Heat sensor","Automatic suction adjustment","Daylight Optimisation"],
+    specs: [{"label":"Width","value":"60 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Glass"},{"label":"Motor power","value":"190 W"},{"label":"Speed settings","value":"9-stage + intensive"},{"label":"Sound power at max speed","value":"69 dB"},{"label":"Dimensions","value":"470 × 600 × 450 mm"},{"label":"LED power","value":"3 W"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 42690, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB61QK62I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "dwk61qk62i", name: "Series 6 inclined wall-mounted cooker hood 60 cm", model: "DWK61QK62I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "60 cm black inclined wall-mounted cooker hood with BLDC motor, heat auto-clean, 65-degree capture design and four speed settings plus intensive mode.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29675882_DWK61QK62I_STP_def.webp", imageAlt: "Bosch DWK61QK62I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK61QK62I", highlights: ["60 cm width","Inclined glass design","BLDC motor","Heat auto-clean","69 dB maximum sound power"],
+    specs: [{"label":"Width","value":"60 cm"},{"label":"Installation","value":"Wall-mounted"},{"label":"Body material","value":"Coil-coated steel and glass"},{"label":"Motor power","value":"180 W"},{"label":"Speed settings","value":"4-stage + 1 intensive"},{"label":"Sound power at max speed","value":"69 dB"},{"label":"Dimensions","value":"810 × 595 × 340 mm"},{"label":"LED power","value":"3 W"}],
+    source: "Bosch Home Appliances India product page and product specification sheet; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 41390, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK61QK62I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+
+  {
     id: "bel553ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL553MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels. Stainless-steel finish with stainless-steel interior.",
