@@ -24,6 +24,51 @@ export type CatalogueProduct = {
 
 const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
+    id: "bic7101b1", name: "Series 8 built-in warming drawer 60 × 14 cm", model: "BIC7101B1",
+    category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 8",
+    summary: "Black built-in warming drawer with electronic controls, space for up to 12 place settings and Home Connect connectivity.", image: "https://media3.bsh-group.com/Product_Shots/19882832_BIC7101B1_STP_def.webp", imageAlt: "Bosch BIC7101B1 product image",
+    officialUrl: "https://www.bosch-home.in/en/product/platewarmerswarmingdrawers/BIC7101B1", highlights: ["60 × 14 cm built-in format","Electronic controls","Holds up to 12 plates","Home Connect"],
+    specs: [{"label":"Dimensions","value":"140 × 594 × 518 mm"},{"label":"Control type","value":"Electronic"},{"label":"Maximum number of plates","value":"12"},{"label":"Maximum number of espresso cups","value":"64"},{"label":"Connectivity","value":"Home Connect"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 109990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/platewarmerswarmingdrawers/BIC7101B1", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "bel554mb0i", name: "Series 6 built-in microwave with grill 25 L", model: "BEL554MB0I",
+    category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 6",
+    summary: "Black 25 L built-in microwave with grill, 900 W microwave power, eight automatic programmes and five power levels.", image: "https://media3.bsh-group.com/Product_Shots/23599508_BEL554MB0_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL554MB0I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB0I", highlights: ["25 L capacity","900 W microwave power","1,200 W quartz grill","AutoPilot 8","Five power levels"],
+    specs: [{"label":"Capacity","value":"25 L"},{"label":"Maximum microwave power","value":"900 W"},{"label":"Grill power","value":"1,200 W"},{"label":"Automatic programmes","value":"8"},{"label":"Dimensions","value":"382 × 594 × 388 mm"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 73990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MB0I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "pie63kbb5e", name: "Series 4 induction hob 60 cm", model: "PIE63KBB5E",
+    category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
+    summary: "60 cm black induction hob with four cooking zones, TouchControl, Power Boost, Quick Start, Restart and a switch-off timer.", image: "https://media3.bsh-group.com/Product_Shots/5120x/17738451_PIE63KBB5E_STP_def.webp", imageAlt: "Bosch PIE63KBB5E product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/inductionandelectrohobs/induction-hobs/PIE63KBB5E", highlights: ["60 cm induction hob","Four cooking zones","Power Boost","17-stage power settings","TouchControl"],
+    specs: [{"label":"Width","value":"60 cm"},{"label":"Cooking zones","value":"4"},{"label":"Zone diameters","value":"2 × 18 cm, 1 × 14.5 cm, 1 × 21 cm"},{"label":"Control","value":"TouchControl +/-"},{"label":"Power settings","value":"17-stage per zone"},{"label":"Dimensions","value":"51 × 592 × 522 mm"},{"label":"Connected load","value":"7,400 W"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 84990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/inductionandelectrohobs/induction-hobs/PIE63KBB5E", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "pph9o6f20i", name: "Series 6 gas hob 90 cm", model: "PPH9O6F20I",
+    category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 6",
+    summary: "90 cm black frameless tempered-glass gas hob with four burners, cast-iron pan supports and flame-failure safety on all burners.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29290283_PPH9O6F20I_STP_def.webp", imageAlt: "Bosch PPH9O6F20I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPH9O6F20I", highlights: ["90 cm width","Four cooking positions","Tempered-glass surface","Cast-iron pan supports","Flame-failure safety"],
+    specs: [{"label":"Width","value":"90 cm"},{"label":"Cooking positions","value":"4"},{"label":"Surface","value":"Tempered glass"},{"label":"Pan supports","value":"Cast iron"},{"label":"Dimensions","value":"45 × 900 × 520 mm"},{"label":"Gas connection rating","value":"8,300 W"},{"label":"Safety","value":"Flame-failure safety device"}],
+    source: "Bosch Home Appliances India product page; MRP from RajlaxmiDisplay spreadsheet", sourceChecked: "2026-12-21",
+    manufacturerMrp: 63490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PPH9O6F20I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+
+  {
     id: "bel550ms0i", name: "Series 4 built-in microwave with grill 25 L", model: "BEL550MS0I",
     category: "Ovens & cooking", categoryLabel: "Cooking", series: "Series 4",
     summary: "25 L built-in microwave with microwave and quartz-grill cooking, five microwave power levels and stainless-steel interior.", image: "https://media3.bsh-group.com/Product_Shots/5120x/MCSA02032222_BEL550MS0_CompactOven_Bosch_STP_def.webp", imageAlt: "Bosch BEL550MS0I product image",
