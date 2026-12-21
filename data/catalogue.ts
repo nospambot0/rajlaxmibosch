@@ -24,6 +24,29 @@ export type CatalogueProduct = {
 
 const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
   {
+    id: "sms6hmi00i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMS6HMI00I",
+    category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
+    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, steam pre-treatment, Extra Clean Zone and Home Connect.", image: "https://media3.bsh-group.com/Product_Shots/5120x/23349764_SMS6HMI00I_STP_def.webp", imageAlt: "Bosch SMS6HMI00I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMI00I", highlights: ["15 place settings","6 wash programmes","9 L water consumption per Eco cycle","42 dB noise level","Home Connect","Steam pre-treatment and Extra Clean Zone"],
+    specs: [{"label":"Installation","value":"Freestanding"},{"label":"Capacity","value":"15 place settings"},{"label":"Programmes","value":"6"},{"label":"Water consumption","value":"9.0 L per Eco cycle"},{"label":"Noise level","value":"42 dB"},{"label":"Drying system","value":"Heat exchanger"},{"label":"Dimensions (H × W × D)","value":"845 × 600 × 600 mm"},{"label":"Net weight","value":"50.4 kg"},{"label":"Connectivity","value":"Home Connect"},{"label":"Finish","value":"Brushed steel anti-fingerprint"}],
+    source: "Bosch Home Appliances India product page and official specification sheet; Decure.in cross-check", sourceChecked: "2026-12-21",
+    manufacturerMrp: 79490, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMI00I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+  {
+    id: "smp6hmi00i", name: "Series 6 freestanding dishwasher 60 cm", model: "SMP6HMI00I",
+    category: "Dishwashers", categoryLabel: "Kitchen", series: "Series 6",
+    summary: "60 cm Series 6 freestanding dishwasher in brushed steel anti-fingerprint finish, with 15 place settings, six programmes, heat-exchanger drying, VarioFlex baskets and Home Connect.", image: "https://media3.bsh-group.com/Product_Shots/5120x/25373937_SMP6HMI00I_STP_def.webp", imageAlt: "Bosch SMP6HMI00I product image",
+    officialUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I", highlights: ["15 place settings","6 wash programmes","9 L water consumption per Eco cycle","42 dB noise level","Home Connect","Self-cleaning filter and VarioFlex baskets"],
+    specs: [{"label":"Installation","value":"Freestanding"},{"label":"Capacity","value":"15 place settings"},{"label":"Programmes","value":"6"},{"label":"Water consumption","value":"9.0 L per Eco cycle"},{"label":"Noise level","value":"42 dB"},{"label":"Drying system","value":"Heat exchanger"},{"label":"Dimensions (H × W × D)","value":"845 × 600 × 600 mm"},{"label":"Net weight","value":"50.2 kg"},{"label":"Connectivity","value":"Home Connect"},{"label":"Finish","value":"Brushed steel anti-fingerprint"}],
+    source: "Bosch Home Appliances India product page and official specification sheet; Decure.in cross-check", sourceChecked: "2026-12-21",
+    manufacturerMrp: 84990, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I", manufacturerMrpCheckedAt: "2026-12-21",
+    documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
+    retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
+  },
+
+  {
     id: "dwa91bj60i", name: "Series 2 wall-mounted cooker hood 90 cm", model: "DWA91BJ60I",
     category: "Hobs & chimneys", categoryLabel: "Cooking", series: "Series 2",
     summary: "90 cm matt-black wall-mounted cooker hood with glass and coated-steel body, LED lighting and three speed settings.", image: "https://media3.bsh-group.com/Product_Shots/5120x/29454469_DWA91BJ60I_STP_def.webp", imageAlt: "Bosch DWA91BJ60I product image",
