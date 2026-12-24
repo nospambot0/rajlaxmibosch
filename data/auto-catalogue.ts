@@ -98,7 +98,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 73490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS46KI03I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -150,7 +150,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 65490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6IKI01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -202,7 +202,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 64490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GB01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -254,7 +254,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 61990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GI01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -306,7 +306,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 77390,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV46KX01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -410,7 +410,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-01",
     "manufacturerMrp": 57990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS66GW01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2226,7 +2226,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-07",
     "manufacturerMrp": 163090,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMD6ZCX50E",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2278,7 +2278,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-07",
     "manufacturerMrp": 128490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6ZCW37Q",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2330,7 +2330,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-07",
     "manufacturerMrp": 92490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60-cm/SMV6HMX01I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2434,7 +2434,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-07",
     "manufacturerMrp": 93490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMS6HMB00I",
-    "manufacturerMrpCheckedAt": "2026-12-11",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4036,6 +4036,110 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 11250,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MG8724A1KI",
     "manufacturerMrpCheckedAt": "2026-12-21",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "smp6hmi00i",
+    "name": "Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "model": "SMP6HMI00I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 6",
+    "summary": "Bosch SMP6HMI00I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/25373937_SMP6HMI00I_STP_def.webp",
+    "imageAlt": "Bosch SMP6HMI00I Series 6 free-standing dishwasher 60 cm Brushed steel anti-fingerprint",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I",
+    "highlights": [
+      "Main colour of product: Brushed steel anti-fingerprint",
+      "Home Connect: Yes",
+      "Water consumption: 9.0 l",
+      "Dimensions: 845x600x600 mm",
+      "Net weight: 50.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Brushed steel anti-fingerprint"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.0 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "845x600x600 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "50.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-24",
+    "manufacturerMrp": 84990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/free-standing-dishwashers/free-standing-dishwashers-with-60cm-width/SMP6HMI00I",
+    "manufacturerMrpCheckedAt": "2026-12-24",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "smi4iks00i",
+    "name": "Series 4 semi-integrated dishwasher 60 cm Stainless steel",
+    "model": "SMI4IKS00I",
+    "category": "Dishwashers",
+    "categoryLabel": "Kitchen",
+    "series": "Series 4",
+    "summary": "Bosch SMI4IKS00I Series 4 semi-integrated dishwasher 60 cm Stainless steel. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/23353200_SMI4IKS00I_STP_def.webp",
+    "imageAlt": "Bosch SMI4IKS00I Series 4 semi-integrated dishwasher 60 cm Stainless steel",
+    "officialUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/semi-integrated-dishwasher-60-cm/SMI4IKS00I",
+    "highlights": [
+      "Main colour of product: Stainless steel",
+      "Home Connect: Yes",
+      "Water consumption: 9.5 l",
+      "Dimensions: 815x598x573 mm",
+      "Net weight: 31.8 kg"
+    ],
+    "specs": [
+      {
+        "label": "Main colour of product",
+        "value": "Stainless steel"
+      },
+      {
+        "label": "Home Connect",
+        "value": "Yes"
+      },
+      {
+        "label": "Water consumption",
+        "value": "9.5 l"
+      },
+      {
+        "label": "Dimensions",
+        "value": "815x598x573 mm"
+      },
+      {
+        "label": "Net weight",
+        "value": "31.8 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-24",
+    "manufacturerMrp": 83990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/dishwashers/built-in-dishwashers/semi-integrated-dishwasher-60-cm/SMI4IKS00I",
+    "manufacturerMrpCheckedAt": "2026-12-24",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
