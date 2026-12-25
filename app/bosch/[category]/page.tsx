@@ -9,7 +9,7 @@ const categoryPages = [
     slug: "washing-machines-bhubaneswar",
     category: "Washing machines",
     title: "Bosch Washing Machines in Bhubaneswar",
-    intro: "Compare Bosch front-load washing machines by capacity and model. The current selection includes 8 kg, 9 kg and 10 kg options across selected Bosch Series. Review each model's specifications and Bosch MRP where verified, then contact Rajlaxmi for the current offer price and availability.",
+    intro: "Explore Bosch front-load washing machines at Rajlaxmi Enterprises. Compare selected 8 kg, 9 kg, 10 kg and 12 kg models by capacity, Series, spin speed and wash functions. Check model-specific specifications and Bosch-published MRP where verified, then enquire for the current offer price, stock and delivery in Bhubaneswar or Cuttack.",
     localCopy: "Visit Rajlaxmi Bosch in Bhubaneswar for help comparing models. Our team can confirm current pricing, stock and delivery to Bhubaneswar and Cuttack."
   },
   {
@@ -94,19 +94,20 @@ const categoryGuides: Record<string, { heading: string; intro: string; points: s
     ]
   },
   "Washing machines": {
-    heading: "Compare Bosch front-load washing machines by capacity, Series and price",
-    intro: "Choosing a Bosch washing machine starts with the load size you regularly wash. The Rajlaxmi catalogue currently lists front-load models in 8 kg, 9 kg and 10 kg capacities across Series 2, Series 4 and Series 6. Compare the exact model's spin speed, wash functions, dimensions and verified Bosch MRP before enquiring about the current Rajlaxmi price.",
+    heading: "Compare Bosch washing machine models, capacities and prices",
+    intro: "Choosing a Bosch washing machine starts with the load size you regularly wash. The Rajlaxmi catalogue currently lists selected front-load models in 8 kg, 9 kg, 10 kg and 12 kg capacities across Bosch Series 2, Series 4 and Series 6. Compare the exact model's spin speed, wash functions, dimensions and verified Bosch MRP before enquiring about the current Rajlaxmi price.",
     points: [
       "Bosch 8 kg front-load washing machines: the current catalogue lists WGA1320TIN (Series 4) and WAJ2826DIN (Series 2). Compare their spin speeds and listed wash functions.",
       "Bosch 9 kg washing machines: compare WGA1420TIN, WGA244ZTIN and WGA244ZPIN. These listed models include Series 6 options with different spin speeds and feature sets.",
       "Bosch 10 kg washing machines: compare WGA254ZSIN, WGA254ZPIN and WGA254IRIN. Check each product page for its verified specifications and finish.",
+      "Bosch 12 kg front-load washing machine: the catalogue lists WGA2740SIN. Review its model-specific dimensions, functions and verified specifications before enquiring.",
       "Compare Bosch Series 2, Series 4 and Series 6 by the features shown for the exact model; do not assume every Series has the same functions.",
       "The current Rajlaxmi washing-machine selection shown here is front-load. Check with the team if you are looking for a top-load model not listed in this catalogue.",
       "Check the Bosch-published MRP where verified. Rajlaxmi's current offer price, stock and delivery in Bhubaneswar or Cuttack are confirmed on enquiry."
     ],
     faqs: [
       { question: "Where can I buy a Bosch washing machine in Bhubaneswar?", answer: "Enquire with RAJLAXMI ENTERPRISES, a BOSCH BRAND STORE with a showroom in Bhubaneswar. The team can help compare listed models and confirm the current offer price, stock and delivery." },
-      { question: "Which Bosch washing machine capacities are listed by Rajlaxmi?", answer: "The current catalogue lists Bosch front-load washing machines in 8 kg, 9 kg and 10 kg capacities. Open each model page to compare its verified specifications and Bosch-published MRP where available." },
+      { question: "Which Bosch washing machine capacities are listed by Rajlaxmi?", answer: "The current catalogue includes selected Bosch front-load washing machines in 8 kg, 9 kg, 10 kg and 12 kg capacities. Open each model page to compare its verified specifications and Bosch-published MRP where available." },
       { question: "Does Rajlaxmi list Bosch top-load washing machines?", answer: "The washing-machine models currently displayed in this catalogue are front-load models. Contact RAJLAXMI ENTERPRISES if you are looking for a specific Bosch top-load model so the team can check its availability." },
       { question: "What is the price of a Bosch 8 kg or 9 kg washing machine?", answer: "The page shows Bosch-published MRP where verified. Rajlaxmi's current offer price, stock and delivery are confirmed on enquiry. Share the exact model number for an accurate quote." },
       { question: "What should I compare before choosing a Bosch front-load washer?", answer: "Compare capacity, maximum spin speed, dimensions and the programmes or functions listed for the exact model. Check the installation space and the manufacturer's product information before purchase." },
@@ -211,8 +212,8 @@ export async function generateMetadata({
 
   const categoryMetadata: Record<string, { title: string; description: string }> = {
     "Washing machines": {
-      title: "Bosch Washing Machines in Bhubaneswar & Cuttack | 8–10 kg Front Load",
-      description: "Compare Bosch 8 kg, 9 kg and 10 kg front-load washing machines by Series, spin speed and features at Rajlaxmi Enterprises. Enquire for price in Bhubaneswar and Cuttack."
+      title: "Bosch Washing Machines & Prices in Bhubaneswar | Rajlaxmi Enterprises",
+      description: "Explore Bosch front-load washing machine models and prices at Rajlaxmi Enterprises. Compare selected 8 kg, 9 kg, 10 kg and 12 kg capacities, Series, spin speeds and features. Enquire for current price, stock and delivery in Bhubaneswar or Cuttack."
     },
     "Refrigerators": {
       title: "Bosch Refrigerators & Fridge-Freezers in Bhubaneswar & Cuttack | Rajlaxmi",
@@ -255,7 +256,10 @@ export async function generateMetadata({
       "Bosch washing machine 9kg",
       "Bosch 9kg washing machine",
       "Bosch washing machine 10kg",
+      "Bosch washing machine 12kg",
       "Bosch washing machine 8kg front load",
+      "Bosch washing machine price in Bhubaneswar",
+      "Bosch front load washing machine price",
       "Bosch Series 2 washing machine",
       "Bosch Series 4 washing machine",
       "Bosch Series 6 washing machine",
