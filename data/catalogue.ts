@@ -302,7 +302,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     id: "cmc36k23vi", name: "Series 6 top-freezer fridge-freezer", model: "CMC36K23VI",
     manufacturerMrp: 70190,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CMC36K23VI",
-    manufacturerMrpCheckedAt: "2026-12-26",
+    manufacturerMrpCheckedAt: "2026-12-28",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 6",
     summary: "Top-freezer fridge-freezer with Total No Frost cooling and VarioInverter technology.", image: "https://media3.bsh-group.com/Product_Shots/5120x/28465636_CMC36K23VI_PGA4_def.webp", imageAlt: "Bosch CMC36K23VI product image",
     officialUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CMC36K23VI", highlights: ["Total No Frost","VarioInverter compressor","187 cm height","Made in India"],
@@ -354,7 +354,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     id: "ctc29s22vi", name: "Series 4 top-freezer fridge-freezer", model: "CTC29S22VI",
     manufacturerMrp: 52590,
     manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC29S22VI",
-    manufacturerMrpCheckedAt: "2026-12-26",
+    manufacturerMrpCheckedAt: "2026-12-28",
     category: "Refrigerators", categoryLabel: "Cooling", series: "Series 4",
     summary: "168 cm top-freezer fridge-freezer with Total No Frost cooling and silver finish.", image: "https://media3.bsh-group.com/Product_Shots/5120x/28222130_CTC29S22VI_PGA3_def.webp", imageAlt: "Bosch CTC29S22VI product image",
     officialUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC29S22VI", highlights: ["168 cm height","Total No Frost","Silver finish"],
@@ -848,7 +848,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
       {"label":"Country of manufacture","value":"India"}
     ],
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-12-10",
-    manufacturerMrp: 48040, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTN29S21VI", manufacturerMrpCheckedAt: "2026-12-10",
+    manufacturerMrp: 48790, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTN29S21VI", manufacturerMrpCheckedAt: "2026-12-28",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
   },
@@ -861,7 +861,7 @@ const manuallyCuratedCatalogueProducts: CatalogueProduct[] = [
     highlights: ["156 cm height","Total No Frost","VitaFresh","Silver finish"],
     specs: [{"label":"Type","value":"Freestanding top-freezer fridge-freezer"},{"label":"Dimensions","value":"156 × 60.5 cm"},{"label":"Cooling","value":"Total No Frost"},{"label":"Freshness system","value":"VitaFresh"},{"label":"Home Connect","value":"No"}],
     source: "Bosch Home Appliances India product page", sourceChecked: "2026-11-06",
-    manufacturerMrp: 43640, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/fridges-freezers/fridgefreezers/free-standing-top-freezers/CTC27S22VI", manufacturerMrpCheckedAt: "2026-11-06",
+    manufacturerMrp: 44390, manufacturerMrpSourceUrl: "https://www.bosch-home.in/en/product/free-standing-top-freezers/CTC27S22VI", manufacturerMrpCheckedAt: "2026-12-28",
     documentsUrl: "https://www.bosch-home.in/service/get-support/manual-search",
     retailer: { mrp: null, offerPrice: null, availability: "enquiry" }
   },
