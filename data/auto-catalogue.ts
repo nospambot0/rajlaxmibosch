@@ -518,7 +518,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254IRIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -570,7 +570,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 76690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -626,7 +626,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 81890,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA254ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -734,7 +734,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 77690,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZPIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -842,7 +842,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-02",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA244ZSIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1378,7 +1378,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242ISIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1434,7 +1434,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 72490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420PIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1486,7 +1486,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 68290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420SIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1542,7 +1542,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 70490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1420TIN",
-    "manufacturerMrpCheckedAt": "2026-12-18",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3563,7 +3563,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-13",
     "manufacturerMrp": 70490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA242IRIN",
-    "manufacturerMrpCheckedAt": "2026-12-13",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3619,7 +3619,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-17",
     "manufacturerMrp": 69290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WAJ2826DIN",
-    "manufacturerMrpCheckedAt": "2026-12-17",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4658,6 +4658,62 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": null,
     "manufacturerMrpSourceUrl": null,
     "manufacturerMrpCheckedAt": null,
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "wga1320tin",
+    "name": "Series 4 washing machine, front loader 8 kg 1200 rpm",
+    "model": "WGA1320TIN",
+    "category": "Washing machines",
+    "categoryLabel": "Laundry",
+    "series": "Series 4",
+    "summary": "Bosch WGA1320TIN Series 4 washing machine, front loader 8 kg 1200 rpm. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/26417991_WGA1320TIN_STP_def.webp",
+    "imageAlt": "Bosch WGA1320TIN Series 4 washing machine, front loader 8 kg 1200 rpm",
+    "officialUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320TIN",
+    "highlights": [
+      "Home Connect: No",
+      "Colour: Blue",
+      "Main colour of product: Dark lake",
+      "Drum volume: 53 l",
+      "Net weight: 72.1 kg"
+    ],
+    "specs": [
+      {
+        "label": "Home Connect",
+        "value": "No"
+      },
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Dark lake"
+      },
+      {
+        "label": "Drum volume",
+        "value": "53 l"
+      },
+      {
+        "label": "Net weight",
+        "value": "72.1 kg"
+      },
+      {
+        "label": "Programmes",
+        "value": "List of programmes"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2026-12-31",
+    "manufacturerMrp": 66290,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320TIN",
+    "manufacturerMrpCheckedAt": "2026-12-31",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
