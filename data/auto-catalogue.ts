@@ -904,9 +904,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-03",
-    "manufacturerMrp": 148990,
+    "manufacturerMrp": 151990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-ovens/built-in-oven/HJG852YG0I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1146,7 +1146,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-03",
     "manufacturerMrp": 83990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/island-hoods/DIB128G50I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1208,9 +1208,9 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     ],
     "source": "Bosch Home Appliances India product page",
     "sourceChecked": "2026-12-03",
-    "manufacturerMrp": 79990,
+    "manufacturerMrp": 81490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-microwaves/builtinmicrowave/BEL554MH2I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1636,7 +1636,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 58990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6G20I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1683,7 +1683,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 52990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-75-cm/PND7B6F20I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -1735,7 +1735,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-04",
     "manufacturerMrp": 41990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWK98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3879,7 +3879,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-18",
     "manufacturerMrp": 35490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWB98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4503,7 +4503,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-30",
     "manufacturerMrp": 25490,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA98IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4555,7 +4555,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-30",
     "manufacturerMrp": 22990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/cooking-baking/built-in-hoods/wall-mounted-hoods/DWA68IJ60I",
-    "manufacturerMrpCheckedAt": "2026-12-30",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4766,6 +4766,147 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 10990,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MG6415A1KI",
     "manufacturerMrpCheckedAt": "2027-01-01",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "pnf9b6f21i",
+    "name": "Series 4 Gas hob 90 cm Tempered glass, Black",
+    "model": "PNF9B6F21I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch PNF9B6F21I Series 4 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/28974050_PNF9B6F21I_STP_def.webp",
+    "imageAlt": "Bosch PNF9B6F21I Series 4 Gas hob 90 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNF9B6F21I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2027-01-01",
+    "manufacturerMrp": null,
+    "manufacturerMrpSourceUrl": null,
+    "manufacturerMrpCheckedAt": null,
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "pnv9b6f21i",
+    "name": "Series 4 Gas hob 90 cm Tempered glass, Black",
+    "model": "PNV9B6F21I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 4",
+    "summary": "Bosch PNV9B6F21I Series 4 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/28974032_PNV9B6F21I_STP_def.webp",
+    "imageAlt": "Bosch PNV9B6F21I Series 4 Gas hob 90 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNV9B6F21I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2027-01-01",
+    "manufacturerMrp": null,
+    "manufacturerMrpSourceUrl": null,
+    "manufacturerMrpCheckedAt": null,
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "pnv9b6g21i",
+    "name": "Series 6 Gas hob 90 cm Tempered glass, Black",
+    "model": "PNV9B6G21I",
+    "category": "Ovens & cooking",
+    "categoryLabel": "Cooking",
+    "series": "Series 6",
+    "summary": "Bosch PNV9B6G21I Series 6 Gas hob 90 cm Tempered glass, Black. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/28974033_PNV9B6G21I_STP_def.webp",
+    "imageAlt": "Bosch PNV9B6G21I Series 6 Gas hob 90 cm Tempered glass, Black",
+    "officialUrl": "https://www.bosch-home.in/en/product/cooking-baking/gas-hobs/gas-hobs-90-cm/PNV9B6G21I",
+    "highlights": [
+      "Installation: Gas type preset",
+      "Width: 90 cm",
+      "Dimensions: 45x915x520 mm",
+      "Home Connect: No"
+    ],
+    "specs": [
+      {
+        "label": "Installation",
+        "value": "Gas type preset"
+      },
+      {
+        "label": "Width",
+        "value": "90 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45x915x520 mm"
+      },
+      {
+        "label": "Home Connect",
+        "value": "No"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2027-01-01",
+    "manufacturerMrp": null,
+    "manufacturerMrpSourceUrl": null,
+    "manufacturerMrpCheckedAt": null,
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
