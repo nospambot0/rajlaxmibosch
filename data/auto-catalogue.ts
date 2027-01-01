@@ -2680,7 +2680,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 16475,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MP8515A1KI",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2784,7 +2784,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 12686,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842DIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2836,7 +2836,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 12686,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842GIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2888,7 +2888,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11975,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842BIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2940,7 +2940,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11975,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842MIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -2992,7 +2992,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11498,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8844BIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3044,7 +3044,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-09",
     "manufacturerMrp": 11399,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8836BIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3200,7 +3200,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-11",
     "manufacturerMrp": 9900,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MG6414A1KI",
-    "manufacturerMrpCheckedAt": "2026-12-19",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3931,7 +3931,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-19",
     "manufacturerMrp": 11399,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MGM8642BIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -3983,7 +3983,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-19",
     "manufacturerMrp": 10985,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/mixer-grinders/truemixx-pro/MGM8842RIN",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4035,7 +4035,7 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "sourceChecked": "2026-12-21",
     "manufacturerMrp": 11250,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MG8724A1KI",
-    "manufacturerMrpCheckedAt": "2026-12-21",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
@@ -4714,6 +4714,58 @@ export const autoCatalogueProducts: CatalogueProduct[] = [
     "manufacturerMrp": 66290,
     "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/washer-dryer/washing-machines/front-loading-washing-machines/WGA1320TIN",
     "manufacturerMrpCheckedAt": "2026-12-31",
+    "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
+    "retailer": {
+      "mrp": null,
+      "offerPrice": null,
+      "availability": "enquiry"
+    }
+  },
+  {
+    "id": "mg6415a1ki",
+    "name": "Mixer Grinder TrueMixx 750 W Dark grey metallic",
+    "model": "MG6415A1KI",
+    "category": "Mixer grinders",
+    "categoryLabel": "Kitchen",
+    "series": "Bosch",
+    "summary": "Bosch MG6415A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic. Explore model features and verified specifications. Enquire with Rajlaxmi Enterprises for current price, stock and delivery in Bhubaneswar and Cuttack.",
+    "image": "https://media3.bsh-group.com/Product_Shots/5120x/25107720_K4358_MG6415A1KI_STP_def.webp",
+    "imageAlt": "Bosch MG6415A1KI Mixer Grinder TrueMixx 750 W Dark grey metallic",
+    "officialUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MG6415A1KI",
+    "highlights": [
+      "Dimensions: 495x214x248 mm",
+      "Connection rating: 750 W",
+      "Capacity: 1.5 l",
+      "Main colour of product: Black",
+      "Net weight: 5.2 kg"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions",
+        "value": "495x214x248 mm"
+      },
+      {
+        "label": "Connection rating",
+        "value": "750 W"
+      },
+      {
+        "label": "Capacity",
+        "value": "1.5 l"
+      },
+      {
+        "label": "Main colour of product",
+        "value": "Black"
+      },
+      {
+        "label": "Net weight",
+        "value": "5.2 kg"
+      }
+    ],
+    "source": "Bosch Home Appliances India product page",
+    "sourceChecked": "2027-01-01",
+    "manufacturerMrp": 10990,
+    "manufacturerMrpSourceUrl": "https://www.bosch-home.in/en/product/kitchen-appliances/blenders/blenders/MG6415A1KI",
+    "manufacturerMrpCheckedAt": "2027-01-01",
     "documentsUrl": "https://www.bosch-home.in/service/get-support/manual-search",
     "retailer": {
       "mrp": null,
